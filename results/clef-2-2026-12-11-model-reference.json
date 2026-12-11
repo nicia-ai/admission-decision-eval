@@ -1,0 +1,12 @@
+{
+  "reviewedAt": "2026-12-11",
+  "releaseUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+  "sourceUrl": "https://github.com/cloudflare/cloudflare-docs/blob/production/src/content/changelog/workers-ai/2026-12-11-clef-2-workers-ai.mdx",
+  "sourceBlobSha": "459008fe3360447929095c5dba070db6e64c260f",
+  "modelId": "@cf/cloudflare/clef-2",
+  "bodyModelSelector": "clef-2",
+  "inputPricePerMillionTokensUsd": 0.24,
+  "outputTokenPriceUsd": 0,
+  "modelPage": "https://developers.cloudflare.com/workers-ai/models/clef-2/",
+  "note": "Release reference, not independent verification of Cloudflare benchmark claims. This eval measures only the existing text-admission task."
+}

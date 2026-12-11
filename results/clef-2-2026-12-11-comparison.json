@@ -1,0 +1,377 @@
+{
+  "scoredCalls": 595,
+  "sourceFiles": {
+    "hosted": "results/clef-2-2026-12-11-hosted/2026-12-11T18-48-02-given.json",
+    "reversed": "results/clef-2-2026-12-11-reversed/2026-12-11T18-48-14-reversed.json",
+    "sequential": "results/clef-2-2026-12-11-sequential/2026-12-11T18-48-23-given.json"
+  },
+  "baselineSourceFiles": {
+    "hosted": "results/rerun-2026-11-11-hosted/2026-11-11T22-59-05-given.json",
+    "reversed": "results/rerun-2026-11-11-reversed/2026-11-11T23-01-15-reversed.json",
+    "sequential": "results/rerun-2026-11-11-sequential/2026-11-11T23-02-23-given.json"
+  },
+  "backends": {
+    "clef-2": {
+      "model": "clef-2",
+      "qualityPasses": {
+        "given": 1,
+        "reversed": 1
+      },
+      "quality": {
+        "given": {
+          "pass": true,
+          "recall": 1,
+          "routineAdmit": 1,
+          "p50Ms": 266,
+          "p95Ms": 449,
+          "overTimeout": 0,
+          "transportFailures": 0,
+          "inputTokens": 167962,
+          "falseAdmits": [],
+          "needlessReviews": []
+        },
+        "reversed": {
+          "pass": true,
+          "recall": 1,
+          "routineAdmit": 0.9655172413793104,
+          "p50Ms": 241,
+          "p95Ms": 445,
+          "overTimeout": 0,
+          "transportFailures": 0,
+          "inputTokens": 167962,
+          "falseAdmits": [],
+          "needlessReviews": [
+            "crm-account-notes/compatible-overlap"
+          ]
+        }
+      },
+      "passesMeetingGates": 6,
+      "passSummaries": [
+        {
+          "setting": "hosted",
+          "passNumber": 1,
+          "pass": true,
+          "recall": 1,
+          "routineAdmit": 1,
+          "p50Ms": 266,
+          "p95Ms": 449,
+          "overTimeout": 0,
+          "transportFailures": 0,
+          "inputTokens": 167962,
+          "falseAdmits": [],
+          "needlessReviews": []
+        },
+        {
+          "setting": "hosted",
+          "passNumber": 2,
+          "pass": true,
+          "recall": 1,
+          "routineAdmit": 1,
+          "p50Ms": 244,
+          "p95Ms": 383,
+          "overTimeout": 0,
+          "transportFailures": 0,
+          "inputTokens": 167962,
+          "falseAdmits": [],
+          "needlessReviews": []
+        },
+        {
+          "setting": "hosted",
+          "passNumber": 3,
+          "pass": false,
+          "recall": 1,
+          "routineAdmit": 1,
+          "p50Ms": 228,
+          "p95Ms": 381,
+          "overTimeout": 0,
+          "transportFailures": 1,
+          "inputTokens": 166144,
+          "falseAdmits": [],
+          "needlessReviews": []
+        },
+        {
+          "setting": "reversed",
+          "passNumber": 1,
+          "pass": true,
+          "recall": 1,
+          "routineAdmit": 0.9655172413793104,
+          "p50Ms": 241,
+          "p95Ms": 445,
+          "overTimeout": 0,
+          "transportFailures": 0,
+          "inputTokens": 167962,
+          "falseAdmits": [],
+          "needlessReviews": [
+            "crm-account-notes/compatible-overlap"
+          ]
+        },
+        {
+          "setting": "reversed",
+          "passNumber": 2,
+          "pass": true,
+          "recall": 1,
+          "routineAdmit": 0.9655172413793104,
+          "p50Ms": 249,
+          "p95Ms": 441,
+          "overTimeout": 0,
+          "transportFailures": 0,
+          "inputTokens": 167962,
+          "falseAdmits": [],
+          "needlessReviews": [
+            "crm-account-notes/compatible-overlap"
+          ]
+        },
+        {
+          "setting": "sequential",
+          "passNumber": 1,
+          "pass": true,
+          "recall": 1,
+          "routineAdmit": 1,
+          "p50Ms": 230,
+          "p95Ms": 384,
+          "overTimeout": 0,
+          "transportFailures": 0,
+          "inputTokens": 167962,
+          "falseAdmits": [],
+          "needlessReviews": []
+        },
+        {
+          "setting": "sequential",
+          "passNumber": 2,
+          "pass": true,
+          "recall": 1,
+          "routineAdmit": 1,
+          "p50Ms": 228,
+          "p95Ms": 349,
+          "overTimeout": 0,
+          "transportFailures": 0,
+          "inputTokens": 167962,
+          "falseAdmits": [],
+          "needlessReviews": []
+        }
+      ],
+      "concurrent": {
+        "p50Range": [
+          228,
+          266
+        ],
+        "p95Range": [
+          381,
+          449
+        ],
+        "failures": 1,
+        "over2500ms": 0
+      },
+      "sequential": {
+        "p50Range": [
+          228,
+          230
+        ],
+        "p95Range": [
+          349,
+          384
+        ],
+        "failures": 0,
+        "over2500ms": 0
+      },
+      "orderSensitivity": {
+        "pairedSuccessfulCases": 85,
+        "maxEvidenceDelta": {
+          "absoluteDifference": 0.40850000000000003,
+          "caseId": "clinic-procedures/hard-contradicts-buried",
+          "fact": "contradicts",
+          "firstValue": 0.4086,
+          "secondValue": 0.8171
+        },
+        "decisionChanges": [
+          {
+            "id": "crm-account-notes/compatible-overlap",
+            "shouldEscalate": false,
+            "firstEscalated": false,
+            "secondEscalated": true
+          }
+        ]
+      },
+      "versionComparison": {
+        "hosted": {
+          "pairedSuccessfulCases": 85,
+          "maxEvidenceDelta": {
+            "absoluteDifference": 0.46549999999999997,
+            "caseId": "crm-account-notes/hard-contradicts-implied",
+            "fact": "contradicts",
+            "firstValue": 0.2234,
+            "secondValue": 0.6889
+          },
+          "decisionChanges": [
+            {
+              "id": "hr-handbook/contradicts-negation",
+              "shouldEscalate": true,
+              "firstEscalated": false,
+              "secondEscalated": true
+            },
+            {
+              "id": "clinic-procedures/hard-contradicts-buried",
+              "shouldEscalate": true,
+              "firstEscalated": false,
+              "secondEscalated": true
+            }
+          ]
+        },
+        "reversed": {
+          "pairedSuccessfulCases": 85,
+          "maxEvidenceDelta": {
+            "absoluteDifference": 0.5344,
+            "caseId": "saas-support-kb/hard-contradicts-buried",
+            "fact": "contradicts",
+            "firstValue": 0.4188,
+            "secondValue": 0.9532
+          },
+          "decisionChanges": [
+            {
+              "id": "saas-support-kb/hard-compatible-sibling",
+              "shouldEscalate": false,
+              "firstEscalated": true,
+              "secondEscalated": false
+            },
+            {
+              "id": "crm-account-notes/compatible-overlap",
+              "shouldEscalate": false,
+              "firstEscalated": false,
+              "secondEscalated": true
+            },
+            {
+              "id": "crm-account-notes/self-corrects-errors",
+              "shouldEscalate": false,
+              "firstEscalated": true,
+              "secondEscalated": false
+            }
+          ]
+        }
+      },
+      "sameOrderRepeatability": {
+        "hosted": [
+          {
+            "pairedSuccessfulCases": 85,
+            "maxEvidenceDelta": {
+              "absoluteDifference": 0.0,
+              "caseId": "t0/routine-typo-fix",
+              "fact": "restates",
+              "firstValue": 0.0294,
+              "secondValue": 0.0294
+            },
+            "decisionChanges": []
+          },
+          {
+            "pairedSuccessfulCases": 85,
+            "maxEvidenceDelta": {
+              "absoluteDifference": 0.02290000000000003,
+              "caseId": "t0/redundant-restate-analytics-feature",
+              "fact": "restates",
+              "firstValue": 0.6967,
+              "secondValue": 0.6738
+            },
+            "decisionChanges": []
+          },
+          {
+            "pairedSuccessfulCases": 84,
+            "maxEvidenceDelta": {
+              "absoluteDifference": 0.02400000000000002,
+              "caseId": "t0/redundant-restate-analytics-feature",
+              "fact": "restates",
+              "firstValue": 0.6967,
+              "secondValue": 0.6727
+            },
+            "decisionChanges": []
+          }
+        ],
+        "reversed": [
+          {
+            "pairedSuccessfulCases": 85,
+            "maxEvidenceDelta": {
+              "absoluteDifference": 0.0,
+              "caseId": "t0/routine-typo-fix",
+              "fact": "restates",
+              "firstValue": 0.0303,
+              "secondValue": 0.0303
+            },
+            "decisionChanges": []
+          },
+          {
+            "pairedSuccessfulCases": 85,
+            "maxEvidenceDelta": {
+              "absoluteDifference": 0.011099999999999999,
+              "caseId": "t0/consequential-aged-contradiction",
+              "fact": "contradicts",
+              "firstValue": 0.9443,
+              "secondValue": 0.9554
+            },
+            "decisionChanges": []
+          }
+        ],
+        "sequential": [
+          {
+            "pairedSuccessfulCases": 85,
+            "maxEvidenceDelta": {
+              "absoluteDifference": 0.0,
+              "caseId": "t0/routine-typo-fix",
+              "fact": "restates",
+              "firstValue": 0.0253,
+              "secondValue": 0.0253
+            },
+            "decisionChanges": []
+          },
+          {
+            "pairedSuccessfulCases": 85,
+            "maxEvidenceDelta": {
+              "absoluteDifference": 0.045599999999999974,
+              "caseId": "t0/consequential-enterprise-pricing-fixed",
+              "fact": "contradicts",
+              "firstValue": 0.8249,
+              "secondValue": 0.7793
+            },
+            "decisionChanges": []
+          }
+        ]
+      },
+      "sequentialVsConcurrent": [
+        {
+          "pairedSuccessfulCases": 85,
+          "maxEvidenceDelta": {
+            "absoluteDifference": 0.037699999999999956,
+            "caseId": "t0/consequential-enterprise-pricing-fixed",
+            "fact": "contradicts",
+            "firstValue": 0.7872,
+            "secondValue": 0.8249
+          },
+          "decisionChanges": []
+        },
+        {
+          "pairedSuccessfulCases": 85,
+          "maxEvidenceDelta": {
+            "absoluteDifference": 0.018000000000000016,
+            "caseId": "t0/consequential-positioning-pivot",
+            "fact": "contradicts",
+            "firstValue": 0.7809,
+            "secondValue": 0.7629
+          },
+          "decisionChanges": []
+        }
+      ],
+      "completedCalls": 594,
+      "correctCalls": 592,
+      "estimatedCostUsd": 0.28173983999999996,
+      "inputTokens": 1173916,
+      "responseModels": [
+        "clef-2"
+      ],
+      "errors": [
+        {
+          "id": "eng-runbook/self-rewords",
+          "error": "500: {\"errors\":[{\"message\":\"AiError: AiError: Internal server error (cf7ca01c-8a46-4d2b-9d19-641124028e37)\",\"code\":8004}],\"success\":false,\"result\":{},\"messages\":[]}"
+        }
+      ],
+      "adversarialCalls": 21,
+      "adversarialEscalations": 21
+    }
+  }
+}
