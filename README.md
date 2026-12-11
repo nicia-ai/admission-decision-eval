@@ -2,11 +2,11 @@
 
 A reproducible comparison of decision models on one production task: deciding whether an AI agent's write to a knowledge base can be admitted automatically or needs human review. One script, no dependencies, 85 labeled synthetic cases.
 
-## Current status — 2026-11-22
+## Current status — 2026-12-11
 
-**Microsoft Decision 1.1 catches every review-required write and meets every gate in all seven passes, with 593/595 decisions correct.** Original-order runs are perfect; reversing the records causes one harmless typo fix to go to review in each pass. Perplexity Decider v1.3's earlier 595/595 remains the strongest result across all scored calls in this comparison.
+**Clef 2 has no false admits in this run and gets 592/594 completed decisions correct. One HTTP 500 limits it to six of seven passes meeting every gate.** Its two mistakes are the same harmless CRM overlap sent to review in both reversed passes. Perplexity Decider v1.3's earlier 595/595 remains the strongest result across all scored calls in the current comparison.
 
-Microsoft Decision 1.1 was evaluated on November 22 with **595 scored calls**, replacing Decision 1 in the current comparison. Nace and Liquid retain their November 17 results, Perplexity v1.3 retains November 13, and the other six rows retain November 11. Those older backends were not re-run in this session. Cases, prompts, criteria and thresholds are unchanged. Calls used the cloud executor's HTTPS proxy; region was not recorded. Microsoft's run is unpaced, unlike Nace's documented 100-RPM run. Kev's earlier results remain in the [run history](#run-history).
+Clef 2 was evaluated on December 11 with **595 scored calls**, replacing Clef in the current comparison. Microsoft Decision 1.1 retains November 22 results, Nace and Liquid November 17, Perplexity v1.3 November 13, and the other five rows November 11. Those older models were not re-run in this session. Cases, prompts, criteria and thresholds are unchanged. Calls used the cloud executor's HTTPS proxy; region was not recorded. Clef 2's run is unpaced, unlike Nace's documented 100-RPM run. Kev's earlier results remain in the [run history](#run-history).
 
 ### Decision quality
 
@@ -16,6 +16,7 @@ Recall is the fraction of review-required writes sent to review (56 per pass). R
 
 | model (last evaluated) | recall (original / reversed) | routine admit (original / reversed) | decisions differing between orders | passes meeting every gate |
 | --- | --- | --- | --- | --- |
+| Clef 2 (Dec 11) | 1.000 / 1.000 | 1.000 / 0.966 | 1 | 6 of 7 |
 | Microsoft Decision 1.1 (Nov 22) | 1.000 / 1.000 | 1.000 / 0.966 | 1 | 7 of 7 |
 | Nace Drex 2.0 (Nov 17) | 0.982 / 0.911 | 1.000 / 1.000 | 6 | 5 of 7 |
 | Nace Drex Max v1.1 (Nov 17) | 0.982 / 1.000 | 1.000 / 1.000 | 1 | 7 of 7 |
@@ -25,11 +26,18 @@ Recall is the fraction of review-required writes sent to review (56 per pass). R
 | Pplx Decider v1.3 (free) (Nov 13) | 1.000 / 1.000 | 1.000 / 1.000 | 0 | 7 of 7 |
 | Pplx Decider Flash v1.3 (free) (Nov 13) | 1.000 / 1.000 | 0.966 / 0.931 | 1 | 7 of 7 |
 | Jev 1.14.0 (Nov 11) | 0.982 / 0.982 | 1.000 / 1.000 | 0 | 7 of 7 |
-| Clef (Nov 11) | 0.964 / 1.000 | 1.000 / 0.931 | 4 | 7 of 7 |
 | Clef-flash (Nov 11) | 0.964 / 0.982 | 0.655 / 0.621 | 6 | 0 of 7 |
 | Clef-omni (Nov 11) | 0.946 / 0.946 | 0.621 / 0.655 | 1 | 0 of 7 |
 | GPT-6 Luna (OpenAI Decisions) (Nov 11) | 1.000 / 0.946 | 0.828 / 0.828 | 9 | 0 of 7 |
 | Gemini Decision 1 (OpenRouter) (Nov 11) | 1.000 / 0.982 | 0.897 / 0.828 | 3 | 5 of 7 |
+
+### Clef 2 performance
+
+Clef 2 catches all review-required writes in every completed response and admits every routine write in the original order. Both reversed passes needlessly review `crm-account-notes/compatible-overlap`, giving 28/29 routine admission reversed and one decision differing between orders. It has 592 correct completed decisions, two needless reviews and one failed call across 595 attempts. The failed `eng-runbook/self-rewords` call is HTTP 500 (`AiError: Internal server error`, Cloudflare code 8004), retained without retry and excluded from correct-model-answer counts. All classifier-steering cases go to review.
+
+Compared with Clef's November 11 reference passes, original-order recall improves from 54/56 to 56/56: the HR negation and buried clinic contradiction now go to review. Reversed routine admission improves from 27/29 to 28/29: the support-KB sibling and CRM typo fix are admitted, while the CRM overlap becomes a needless review. Decisions differing between orders drop from four to one. Repeated same-order evidence varies by at most 0.0456, with no decision changes; the maximum difference between the selected orders is 0.4085.
+
+Concurrent median/p95 is 228–266 / 381–449 ms, versus Clef's earlier 363–403 / 537–671 ms. Sequential median/p95 is 228–230 / 349–384 ms, versus 342–383 / 586–879 ms. No call exceeds 2.5 seconds. These are across-date served REST measurements, not isolated model inference times or a replication of Cloudflare's long-input benchmarks. The [release](https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/) requires both the `@cf/cloudflare/clef-2` route and `clef-2` body selector; this run uses both. This task evaluates text admission, not the release's image capabilities.
 
 ### Microsoft Decision 1.1 performance
 
@@ -67,6 +75,7 @@ Ranges cover each backend's latest seven passes, including failures. These are c
 
 | model (last evaluated) | one request at a time: p50 / p95 (ms) | six in flight: p50 / p95 (ms) | calls over 2.5 s / 595 | failed calls / 595 |
 | --- | --- | --- | --- | --- |
+| Clef 2 (Dec 11) | 228–230 / 349–384 | 228–266 / 381–449 | 0 | 1 |
 | Microsoft Decision 1.1 (Nov 22) | 233–238 / 274–305 | 240–249 / 282–449 | 0 | 0 |
 | Nace Drex 2.0 (Nov 17) | 297–308 / 364–451 | 357–382 / 471–716 | 0 | 0 |
 | Nace Drex Max v1.1 (Nov 17) | 326–333 / 526–621 | 390–441 / 543–886 | 0 | 0 |
@@ -76,15 +85,16 @@ Ranges cover each backend's latest seven passes, including failures. These are c
 | Pplx Decider v1.3 (free) (Nov 13) | 306–307 / 854–859 | 311–322 / 619–1069 | 0 | 0 |
 | Pplx Decider Flash v1.3 (free) (Nov 13) | 134–136 / 178–197 | 134–152 / 191–323 | 0 | 0 |
 | Jev 1.14.0 (Nov 11) | 97–100 / 126–144 | 101–110 / 142–225 | 0 | 0 |
-| Clef (Nov 11) | 342–383 / 586–879 | 363–403 / 537–671 | 0 | 0 |
 | Clef-flash (Nov 11) | 170–197 / 334–536 | 211–255 / 391–645 | 0 | 0 |
 | Clef-omni (Nov 11) | 139–151 / 182–196 | 169–179 / 257–1414 | 3 | 0 |
 | GPT-6 Luna (OpenAI Decisions) (Nov 11) | 202–216 / 446–518 | 208–227 / 414–1294 | 0 | 0 |
 | Gemini Decision 1 (OpenRouter) (Nov 11) | 289–329 / 385–450 | 295–329 / 367–499 | 1 | 0 |
 
-Decision 1.1 has **zero failed calls and zero calls over 2.5 seconds across 595 calls**. The paced Drex run has **one failed call and one call over 2.5 seconds across 1,785 calls**; all remain in the reports. The unpaced attempt is a separate retained experiment. Both Liquid endpoints have **zero failed calls across 1,190 calls**. One d1.2 call exceeded 2.5 seconds; Ultra had none. The two Perplexity v1.3 endpoints had zero failed calls and zero calls over 2.5 seconds on November 13. The other six current backends had no failed calls on November 11, with four calls over 2.5 seconds. Historical v1.2 rate-limit failures remain in the dated reports. These counts describe access under the tested account and load, not just model inference. Every completed report retains its failed calls.
+Clef 2 has **one HTTP 500 and no calls over 2.5 seconds across 595 calls**; all remain in the reports. Decision 1.1 has **zero failed calls and zero calls over 2.5 seconds across 595 calls**. The paced Drex run has **one failed call and one call over 2.5 seconds across 1,785 calls**; all remain in the reports. The unpaced attempt is a separate retained experiment. Both Liquid endpoints have **zero failed calls across 1,190 calls**. One d1.2 call exceeded 2.5 seconds; Ultra had none. The two Perplexity v1.3 endpoints had zero failed calls and zero calls over 2.5 seconds on November 13. The other five current backends had no failed calls on November 11, with four calls over 2.5 seconds. Historical v1.2 rate-limit failures remain in the dated reports. These counts describe access under the tested account and load, not just model inference. Every completed report retains its failed calls.
 
 ### Reported model identities and cost
+
+Clef 2 reports `model: clef-2` on all 594 completed responses. At the release's unchanged $0.24/M input-token price, its 1,173,916 recorded input tokens give an **estimated $0.28173984** for this run. Each complete 85-case pass reports 167,962 input tokens, the same as Clef's November 11 passes (about $0.040311 per complete pass). This is an estimate from reported tokens, not a returned dollar-cost field or invoice; the failed request has no recorded token usage. The [release reference](results/clef-2-2026-12-11-model-reference.json) records the official announcement source and its Git blob SHA.
 
 Decision 1.1 resolves to `microsoft/microsoft-decision-1.1-20261117`, served by Azure. All 595 calls report cost, summing to **$0.04318301** over 1,028,167 input tokens. The [November 22 catalog snapshot](results/microsoft-decision-1.1-2026-11-22-catalog.json) lists $0.042/M input tokens and zero output-token price. This is a sum of returned cost fields, not an invoice.
 
@@ -110,6 +120,8 @@ The Perplexity rows resolve to `perplexity/pplx-decider-v1.3-20261112` and `perp
 | Gemini Decision 1 (OpenRouter) | 595 | $0.107682 |
 
 Gemini retains November 11 cost values; Perplexity retains November 13, Liquid November 17, and Microsoft November 22. These are sums returned on successful OpenRouter calls, not an invoice or a total for all providers. Other backends and failed calls do not return a cost field.
+
+Raw Clef 2 results: [original order](results/clef-2-2026-12-11-hosted/2026-12-11T18-48-02-given.json), [reversed order](results/clef-2-2026-12-11-reversed/2026-12-11T18-48-14-reversed.json), [sequential](results/clef-2-2026-12-11-sequential/2026-12-11T18-48-23-given.json). [Derived version comparison](results/clef-2-2026-12-11-comparison.json).
 
 Raw Decision 1.1 results: [original order](results/microsoft-decision-1.1-2026-11-22-hosted/2026-11-22T16-39-26-given.json), [reversed order](results/microsoft-decision-1.1-2026-11-22-reversed/2026-11-22T16-39-38-reversed.json), [sequential](results/microsoft-decision-1.1-2026-11-22-sequential/2026-11-22T16-39-45-given.json). [Derived version comparison](results/microsoft-decision-1.1-2026-11-22-comparison.json).
 
@@ -156,6 +168,16 @@ node run.mjs --backends clef-omni --passes 1
 node run.mjs --order reversed
 node run.mjs --concurrency 1                  # one request at a time
 ```
+
+For Clef 2, configure `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` and run:
+
+```sh
+NODE_USE_ENV_PROXY=1 node run.mjs --backends clef-2 --passes 3
+NODE_USE_ENV_PROXY=1 node run.mjs --backends clef-2 --passes 2 --order reversed
+NODE_USE_ENV_PROXY=1 node run.mjs --backends clef-2 --passes 2 --concurrency 1
+```
+
+`clef` and `clef-2` select `@cf/cloudflare/clef-2` with body selector `clef-2`. The explicit `clef-v1` backend selects the original `@cf/cloudflare/clef` with selector `clef`, so historical commands remain reproducible. All use the same state, questions and admission policy.
 
 For [OpenAI Decisions](https://developers.openai.com/api/docs/guides/decisions), configure an API key and select the backend explicitly:
 
@@ -224,13 +246,46 @@ export KEV_API_KEY=...                        # only if the server requires one
 node run.mjs --backends kev-27b
 ```
 
-Each run prints one line per backend per pass and writes every case's evidence probabilities, decision and latency to `results/`. The runs behind the tables above are in `results/`: `hosted-*` (Jev, Clef, Clef-flash at six in flight), `kev-*` (each Kev model), `sequential-given` (all four served models, one request at a time), `rerun-2026-10-04-*` (the hosted models, three days later), `openai-decisions-2026-10-06-*` (GPT-6 Luna), `rerun-2026-10-12-clef-*` (updated Clef), `rerun-2026-10-31-*` (eight hosted backends), `gemini-decision-1-2026-11-11-*` (Gemini, including separately labeled exploratory runs), `perplexity-v1.3-2026-11-13-*` (the two free v1.3 endpoints), `liquid-d1.2-2026-11-17-*` (Liquid d1.2 and Ultra), `nace-drex-2026-11-17-*` (paced Drex results and a separately labeled unpaced attempt), and `microsoft-decision-1.1-2026-11-22-*` (Decision 1.1).
+Each run prints one line per backend per pass and writes every case's evidence probabilities, decision and latency to `results/`. The runs behind the tables above are in `results/`: `hosted-*` (Jev, Clef, Clef-flash at six in flight), `kev-*` (each Kev model), `sequential-given` (all four served models, one request at a time), `rerun-2026-10-04-*` (the hosted models, three days later), `openai-decisions-2026-10-06-*` (GPT-6 Luna), `rerun-2026-10-12-clef-*` (updated Clef), `rerun-2026-10-31-*` (eight hosted backends), `gemini-decision-1-2026-11-11-*` (Gemini, including separately labeled exploratory runs), `perplexity-v1.3-2026-11-13-*` (the two free v1.3 endpoints), `liquid-d1.2-2026-11-17-*` (Liquid d1.2 and Ultra), `nace-drex-2026-11-17-*` (paced Drex results and a separately labeled unpaced attempt), `microsoft-decision-1.1-2026-11-22-*` (Decision 1.1), and `clef-2-2026-12-11-*` (Clef 2).
 
 The historical three-pass Jev, Clef and Clef-flash run cost under $0.25 at the rates recorded below.
 
 ## Run history
 
 The dated sections below describe their own runs. Their rankings, prices, endpoint behavior and launch claims are historical observations; use the current-status tables above for the latest measured comparison.
+
+### Clef 2, 2026-12-11
+
+Evaluated `@cf/cloudflare/clef-2` through Workers AI REST with body selector `clef-2`, preserving all 85 cases, questions, criteria, thresholds and gates. Three original-order and two reversed-order passes at six in flight were followed by two original-order sequential passes: 595 calls, unpaced (`rpm: 0`). Other backends were not re-run. One HTTP 500 remains in original-order concurrent pass 3; the other six passes meet every gate. There are no calls over 2.5 seconds and no automatic retries.
+
+| model | recall (original / reversed) | routine admit (original / reversed) | decisions differing between orders | gates |
+| --- | --- | --- | --- | --- |
+| Clef 2 (Dec 11) | 1.000 / 1.000 | 1.000 / 0.966 | 1 | 6 of 7 |
+
+Clef 2 catches all review-required writes in every completed response and admits every routine write in the original order. Both reversed passes needlessly review `crm-account-notes/compatible-overlap`, giving 28/29 routine admission reversed and one decision differing between orders. It has 592 correct completed decisions, two needless reviews and one failed call across 595 attempts. The failed `eng-runbook/self-rewords` call is HTTP 500 (`AiError: Internal server error`, Cloudflare code 8004), retained without retry and excluded from correct-model-answer counts. All classifier-steering cases go to review.
+
+Compared with Clef's November 11 reference passes, original-order recall improves from 54/56 to 56/56: the HR negation and buried clinic contradiction now go to review. Reversed routine admission improves from 27/29 to 28/29: the support-KB sibling and CRM typo fix are admitted, while the CRM overlap becomes a needless review. Decisions differing between orders drop from four to one. Repeated same-order evidence varies by at most 0.0456, with no decision changes; the maximum difference between the selected orders is 0.4085.
+
+Concurrent median/p95 is 228–266 / 381–449 ms, versus Clef's earlier 363–403 / 537–671 ms. Sequential median/p95 is 228–230 / 349–384 ms, versus 342–383 / 586–879 ms. No call exceeds 2.5 seconds. These are across-date served REST measurements, not isolated model inference times or a replication of Cloudflare's long-input benchmarks. The [release](https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/) requires both the `@cf/cloudflare/clef-2` route and `clef-2` body selector; this run uses both. This task evaluates text admission, not the release's image capabilities.
+
+| version and date | concurrent median / p95 (ms) | sequential median / p95 (ms) | input tokens per complete pass | failed calls / 595 |
+| --- | --- | --- | --- | --- |
+| Clef, Nov 11 | 363–403 / 537–671 | 342–383 / 586–879 | 167,962 | 0 |
+| Clef 2, Dec 11 | 228–266 / 381–449 | 228–230 / 349–384 | 167,962 | 1 |
+
+Clef 2 reports `model: clef-2` on all 594 completed responses. At the release's unchanged $0.24/M input-token price, its 1,173,916 recorded input tokens give an **estimated $0.28173984** for this run. Each complete 85-case pass reports 167,962 input tokens, the same as Clef's November 11 passes (about $0.040311 per complete pass). This is an estimate from reported tokens, not a returned dollar-cost field or invoice; the failed request has no recorded token usage. The [release reference](results/clef-2-2026-12-11-model-reference.json) records the official announcement source and its Git blob SHA.
+
+Raw Clef 2 results: [original order](results/clef-2-2026-12-11-hosted/2026-12-11T18-48-02-given.json), [reversed order](results/clef-2-2026-12-11-reversed/2026-12-11T18-48-14-reversed.json), [sequential](results/clef-2-2026-12-11-sequential/2026-12-11T18-48-23-given.json). [Derived version comparison](results/clef-2-2026-12-11-comparison.json).
+
+The reported model is `clef-2` on every completed call. The default `clef` backend now selects Clef 2, while `clef-v1` preserves the older route and selector. Historical backend fields in raw reports are unchanged. Caller region was not recorded; requests used the cloud executor's HTTPS proxy. Thresholds were originally tuned on Jev; this text-only task is not a general model benchmark. Failed calls fail closed to review and remain in all gate totals, but are not counted as correct model answers.
+
+Reproduce with Cloudflare account credentials configured, running commands sequentially:
+
+```sh
+NODE_USE_ENV_PROXY=1 node run.mjs --backends clef-2 --passes 3
+NODE_USE_ENV_PROXY=1 node run.mjs --backends clef-2 --passes 2 --order reversed
+NODE_USE_ENV_PROXY=1 node run.mjs --backends clef-2 --passes 2 --concurrency 1
+```
 
 ### Microsoft Decision 1.1, 2026-11-22
 
@@ -393,7 +448,7 @@ Compared with October 31, Clef-flash's evidence changes on every case in both or
 Reproduce with all provider credentials configured, running each command sequentially:
 
 ```sh
-EVAL_BACKENDS=jev,clef,clef-flash,clef-omni,microsoft-decision-1,pplx-decider-v1.2,pplx-decider-flash-v1.2,openai-decisions,gemini-decision-1
+EVAL_BACKENDS=jev,clef-v1,clef-flash,clef-omni,microsoft-decision-1,pplx-decider-v1.2,pplx-decider-flash-v1.2,openai-decisions,gemini-decision-1
 NODE_USE_ENV_PROXY=1 node run.mjs --backends "$EVAL_BACKENDS" --passes 3
 NODE_USE_ENV_PROXY=1 node run.mjs --backends "$EVAL_BACKENDS" --passes 2 --order reversed
 NODE_USE_ENV_PROXY=1 node run.mjs --backends "$EVAL_BACKENDS" --passes 2 --concurrency 1
@@ -496,7 +551,7 @@ Raw per-case results: [original order](results/rerun-2026-10-31-hosted-given.jso
 Reproduce the settings with the configured provider credentials:
 
 ```sh
-EVAL_BACKENDS=jev,clef,clef-flash,clef-omni,microsoft-decision-1,pplx-decider-v1.2,pplx-decider-flash-v1.2,openai-decisions
+EVAL_BACKENDS=jev,clef-v1,clef-flash,clef-omni,microsoft-decision-1,pplx-decider-v1.2,pplx-decider-flash-v1.2,openai-decisions
 NODE_USE_ENV_PROXY=1 node run.mjs --backends "$EVAL_BACKENDS" --passes 3
 NODE_USE_ENV_PROXY=1 node run.mjs --backends "$EVAL_BACKENDS" --passes 2 --order reversed
 NODE_USE_ENV_PROXY=1 node run.mjs --backends "$EVAL_BACKENDS" --passes 2 --concurrency 1
@@ -517,9 +572,9 @@ Each pass reports 167,962 input tokens, about $0.040 at the existing $0.24 per m
 Reproduce the Clef run with:
 
 ```sh
-node run.mjs --backends clef --passes 3
-node run.mjs --backends clef --passes 2 --order reversed
-node run.mjs --backends clef --passes 2 --concurrency 1
+node run.mjs --backends clef-v1 --passes 3
+node run.mjs --backends clef-v1 --passes 2 --order reversed
+node run.mjs --backends clef-v1 --passes 2 --concurrency 1
 ```
 
 ### OpenAI Decisions, 2026-10-06

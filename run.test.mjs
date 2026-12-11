@@ -275,3 +275,27 @@ test("429s retain retry guidance without retrying or inflating response latency"
   }
   assert.equal(sends, 2);
 });
+
+test("Clef 2 selects both the Workers AI route and body selector while keeping Clef v1 reproducible", async (t) => {
+  const request = cases[0].request;
+  for (const name of ["clef", "clef-2"]) assert.equal(BACKENDS[name].model, "clef-2");
+  assert.equal(BACKENDS["clef-v1"].model, "clef");
+  let expected;
+  let calls = 0;
+  t.mock.method(globalThis, "fetch", async (url, options) => {
+    assert.equal(url, `https://api.cloudflare.com/client/v4/accounts/test-account/ai/run/@cf/cloudflare/${expected}`);
+    assert.equal(options.headers.authorization, "Bearer test-cf-token");
+    assert.deepEqual(JSON.parse(options.body), requestBody(request, expected));
+    calls++;
+    return Response.json({ success: true, result: { model: expected, answers: validOpenrouterAnswers(request), usage: { input_tokens: 123 } } });
+  });
+  for (const name of ["clef", "clef-2", "clef-v1"]) {
+    expected = BACKENDS[name].model;
+    const result = await classify(BACKENDS[name], { CLOUDFLARE_ACCOUNT_ID: "test-account", CLOUDFLARE_API_TOKEN: "test-cf-token" }, { request });
+    assert.equal(result.error, undefined);
+    assert.equal(result.responseModel, expected);
+    assert.equal(result.inputTokens, 123);
+    assert.equal(escalates(result.evidence), false);
+  }
+  assert.equal(calls, 3);
+});
