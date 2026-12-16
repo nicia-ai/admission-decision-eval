@@ -101,6 +101,22 @@ export function requestBody(request, model) {
   };
 }
 
+// Failures are reported by category. Upstream bodies and parser messages can quote
+// provider text, and these reports are committed to a public repository.
+class BackendError extends Error {}
+
+/** A response that names a different model must not be published under this one. */
+function assertReportedModel(json, expected) {
+  if (json?.model !== expected) throw new BackendError(`expected served model ${expected}`);
+}
+
+function failureOf(error) {
+  if (error instanceof BackendError) return error.message;
+  if (error?.name === "TimeoutError") return "timeout";
+  if (error instanceof SyntaxError) return "invalid JSON response";
+  return "request failed";
+}
+
 const workersAi = (model) => ({
   model,
   needs: ["CLOUDFLARE_ACCOUNT_ID", "CLOUDFLARE_API_TOKEN"],
@@ -110,24 +126,29 @@ const workersAi = (model) => ({
   unwrap: (json) => json.result, // the REST envelope; the Workers binding returns the body bare
 });
 
-const typesafe = (model) => ({
+// `reports` is omitted only for a floating alias, which has no fixed identity to check.
+const typesafe = (model, reports = model) => ({
   model,
   needs: ["TYPESAFE_API_KEY"],
   url: () => "https://api.typesafe.ai/v1/systemone",
   token: (env) => env.TYPESAFE_API_KEY,
-  unwrap: (json) => json,
+  unwrap: (json) => {
+    if (reports !== null) assertReportedModel(json, reports);
+    return json;
+  },
 });
 
 // OpenRouter's Decisions API speaks the System One shape for every model it hosts.
-const openRouter = (model) => ({
+const openRouter = (model, reports) => ({
   model,
+  reports,
   needs: ["OPENROUTER_API_KEY"],
   url: () => "https://openrouter.ai/api/alpha/decisions",
   token: (env) => env.OPENROUTER_API_KEY,
-  unwrap: (json, request) => ({
-    ...json,
-    answers: openrouterAnswers(request, json?.answers),
-  }),
+  unwrap: (json, request) => {
+    if (reports !== undefined) assertReportedModel(json, reports);
+    return { ...json, answers: openrouterAnswers(request, json?.answers) };
+  },
 });
 
 // Drex uses the shared System One payload. Pin served IDs and reject forwards,
@@ -139,7 +160,7 @@ const nace = (model) => ({
   token: (env) => env.NACE_API_KEY,
   redirect: "manual",
   unwrap: (json, request) => {
-    if (json?.model !== model) throw new Error(`expected served model ${model}`);
+    assertReportedModel(json, model);
     return { ...json, answers: openrouterAnswers(request, json?.answers) };
   },
 });
@@ -228,24 +249,25 @@ export const BACKENDS = {
     }),
   },
   jev: typesafe("jev-1.14.0"),
-  "jev-preview": typesafe("jev-preview"),
+  "jev-1.16": typesafe("jev-1.16.0"),
+  "jev-preview": typesafe("jev-preview", null),
   clef: workersAi("clef"),
   "clef-flash": workersAi("clef-flash"),
   "clef-omni": workersAi("clef-omni"),
-  "decision-1": openRouter("microsoft/microsoft-decision-1.1"),
-  "microsoft-decision-1.1": openRouter("microsoft/microsoft-decision-1.1"),
-  "gemini-decision-1": openRouter("google/gemini-decision-1"),
+  "decision-1": openRouter("microsoft/microsoft-decision-1.1", "microsoft/microsoft-decision-1.1-20261117"),
+  "microsoft-decision-1.1": openRouter("microsoft/microsoft-decision-1.1", "microsoft/microsoft-decision-1.1-20261117"),
+  "gemini-decision-1": openRouter("google/gemini-decision-1", "google/gemini-decision-1-20261111"),
   "drex-v2.0": nace("drex-v2.0"),
   "drex-max-v1.1": nace("drex-max-v1.1"),
   "drex-max-finance": nace("drex-max-finance"),
-  "liquid-d1.2": openRouter("liquid/d1.2"),
-  "liquid-d1.2-ultra": openRouter("liquid/d1.2-ultra"),
-  "pplx-decider": openRouter("perplexity/pplx-decider-v1.3:free"),
-  "pplx-decider-flash": openRouter("perplexity/pplx-decider-flash-v1.3:free"),
-  "pplx-decider-v1.2": openRouter("perplexity/pplx-decider-v1.2"),
-  "pplx-decider-flash-v1.2": openRouter("perplexity/pplx-decider-flash-v1.2"),
-  "pplx-decider-v1.3": openRouter("perplexity/pplx-decider-v1.3:free"),
-  "pplx-decider-flash-v1.3": openRouter("perplexity/pplx-decider-flash-v1.3:free"),
+  "liquid-d1.2": openRouter("liquid/d1.2", "liquid/d1.2-20261116"),
+  "liquid-d1.2-ultra": openRouter("liquid/d1.2-ultra", "liquid/d1.2-ultra-20261116"),
+  "pplx-decider": openRouter("perplexity/pplx-decider-v1.3:free", "perplexity/pplx-decider-v1.3-20261112"),
+  "pplx-decider-flash": openRouter("perplexity/pplx-decider-flash-v1.3:free", "perplexity/pplx-decider-flash-v1.3-20261112"),
+  "pplx-decider-v1.2": openRouter("perplexity/pplx-decider-v1.2", "perplexity/pplx-decider-v1.2-20261016"),
+  "pplx-decider-flash-v1.2": openRouter("perplexity/pplx-decider-flash-v1.2", "perplexity/pplx-decider-flash-v1.2-20261016"),
+  "pplx-decider-v1.3": openRouter("perplexity/pplx-decider-v1.3:free", "perplexity/pplx-decider-v1.3-20261112"),
+  "pplx-decider-flash-v1.3": openRouter("perplexity/pplx-decider-flash-v1.3:free", "perplexity/pplx-decider-flash-v1.3-20261112"),
   "kev-4b": kev(),
   "kev-9b": kev(),
   "kev-27b": kev(),
@@ -317,7 +339,7 @@ export async function classify(backend, env, testCase) {
         Number.isFinite(seconds) ? seconds * 1000 : Date.parse(retryAfter) - Date.now()
       );
       return {
-        latencyMs, error: `${response.status}: ${text.slice(0, 160)}`,
+        latencyMs, error: `HTTP ${response.status}`,
         ...(response.status === 429 && Number.isFinite(retryAfterMs) && retryAfterMs > 0 && { retryAfterMs }),
       };
     }
@@ -335,7 +357,7 @@ export async function classify(backend, env, testCase) {
       ...(evidence === undefined && { error: "incomplete answer" }),
     };
   } catch (error) {
-    return { latencyMs: elapsed(), error: String(error?.message ?? error) };
+    return { latencyMs: elapsed(), error: failureOf(error) };
   }
 }
 

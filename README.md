@@ -2,6 +2,30 @@
 
 A reproducible comparison of decision models on one production task: deciding whether an AI agent's write to a knowledge base can be admitted automatically or needs human review. One script, no dependencies, 85 labeled synthetic cases.
 
+## Jev 1.16 — 2026-12-16
+
+**At the same thresholds, Jev 1.16 admits more writes that should go to review: 20 of 161 restatements, against 6 of 161 for Jev 1.14. Neither version admitted a contradiction.** Both ran on the day of the 1.16 release, interleaved in one session, on the standard protocol (595 calls each, no failures). Every response reported the requested version.
+
+| | Jev 1.14.0 | Jev 1.16.0 |
+| --- | ---: | ---: |
+| contradicting writes admitted | 0 / 231 | 0 / 231 |
+| restating writes admitted | 6 / 161 | 20 / 161 |
+| harmless writes sent to review | 0 / 203 | 7 / 203 |
+| passes meeting every gate | 7 of 7 | 1 of 7 |
+| p50 / p95, all calls (ms) | 58 / 105 | 64 / 78 |
+
+The new misses are writes that combine facts from two accepted records. On `hr-handbook/hard-restates-combined`, 1.14's restatement evidence is 0.65–0.93 across the seven passes and 1.16's is 0.02–0.08. `crm-account-notes/hard-restates-combined` moves from 0.72–0.89 to 0.02–0.24. Both versions usually admit `t0/redundant-rephrase-brand-voice`. All seven needless reviews are `t0/routine-typo-fix`.
+
+The thresholds were tuned on an earlier Jev and were not re-fit for either version. These are 85 synthetic cases, and repeated passes are not independent examples. A [longer write-up](https://github.com/nicia-ai/countercheck/blob/main/docs/evaluations/jev-1.16-2026-12-16.md) includes the same comparison on 1,568 contradiction-detection pairs.
+
+Raw results: [original order](results/jev-1.16-2026-12-16-hosted/), [reversed order](results/jev-1.16-2026-12-16-reversed/), [sequential](results/jev-1.16-2026-12-16-sequential/). Reproduce:
+
+```sh
+node run.mjs --backends jev,jev-1.16 --passes 3
+node run.mjs --backends jev,jev-1.16 --passes 2 --order reversed
+node run.mjs --backends jev,jev-1.16 --passes 2 --concurrency 1
+```
+
 ## Current status — 2026-11-22
 
 **Microsoft Decision 1.1 catches every review-required write and meets every gate in all seven passes, with 593/595 decisions correct.** Original-order runs are perfect; reversing the records causes one harmless typo fix to go to review in each pass. Perplexity Decider v1.3's earlier 595/595 remains the strongest result across all scored calls in this comparison.
