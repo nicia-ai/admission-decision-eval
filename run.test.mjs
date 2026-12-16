@@ -38,8 +38,8 @@ test("OpenRouter backends share validation and preserve explicit model versions"
   const answers = validOpenrouterAnswers(request);
   for (const name of ["microsoft-decision-1", "microsoft-decision-1.1", "decision-1", "pplx-decider", "pplx-decider-flash", "gemini-decision-1", "pplx-decider-v1.3", "pplx-decider-flash-v1.3", "pplx-decider-v1.2", "pplx-decider-flash-v1.2", "liquid-d1.2", "liquid-d1.2-ultra"]) {
     const backend = BACKENDS[name];
-    assert.deepEqual(backend.unwrap({ answers }, request).answers, openrouterAnswers(request, answers));
-    assert.equal(backend.unwrap({ answers: {} }, request).answers, undefined);
+    assert.deepEqual(backend.unwrap({ answers, model: backend.reports }, request).answers, openrouterAnswers(request, answers));
+    assert.equal(backend.unwrap({ answers: {}, model: backend.reports }, request).answers, undefined);
   }
   assert.equal(BACKENDS["microsoft-decision-1"].model, "microsoft/microsoft-decision-1");
   assert.equal(BACKENDS["microsoft-decision-1.1"].model, "microsoft/microsoft-decision-1.1");
@@ -241,7 +241,7 @@ test("Drex rejects forwards, missing identities, malformed answers and HTTP redi
   }
   status = 302;
   const result = await classify(backend, { NACE_API_KEY: "test" }, { request });
-  assert.match(result.error, /^302:/);
+  assert.match(result.error, /^HTTP 302$/);
   assert.equal(escalates(result.evidence), true);
 });
 
@@ -269,9 +269,50 @@ test("429s retain retry guidance without retrying or inflating response latency"
     headers = input;
     const result = await classify(BACKENDS["drex-v2.0"], { NACE_API_KEY: "test" }, cases[0]);
     assert.equal(result.retryAfterMs, expected);
-    assert.match(result.error, /^429:/);
+    assert.match(result.error, /^HTTP 429$/);
     assert.equal(escalates(result.evidence), true);
     assert.ok(result.latencyMs < 1000);
   }
   assert.equal(sends, 2);
+});
+
+test("pinned backends reject a response from a different or unnamed model", async (t) => {
+  const request = cases[0].request;
+  const answers = validOpenrouterAnswers(request);
+  let model;
+  t.mock.method(globalThis, "fetch", async () => Response.json({ model, answers }));
+  const env = { TYPESAFE_API_KEY: "test", OPENROUTER_API_KEY: "test" };
+  const pinned = {
+    jev: "jev-1.14.0",
+    "jev-1.16": "jev-1.16.0",
+    "liquid-d1.2": "liquid/d1.2-20261116",
+    "microsoft-decision-1.1": "microsoft/microsoft-decision-1.1-20261117",
+  };
+  for (const [name, served] of Object.entries(pinned)) {
+    model = served;
+    assert.equal((await classify(BACKENDS[name], env, { request })).error, undefined, name);
+    for (model of ["some-other-model", undefined]) {
+      const result = await classify(BACKENDS[name], env, { request });
+      assert.equal(result.error, `expected served model ${served}`, name);
+      assert.equal(escalates(result.evidence), true);
+    }
+  }
+});
+
+test("failure reports never contain upstream text", async (t) => {
+  const secret = "upstream detail that must not be stored";
+  const responses = [
+    () => new Response(secret, { status: 401 }),
+    () => new Response(secret, { status: 200 }),
+    () => { throw new Error(secret); },
+    () => { throw new DOMException(secret, "TimeoutError"); },
+  ];
+  const expected = ["HTTP 401", "invalid JSON response", "request failed", "timeout"];
+  let index = 0;
+  t.mock.method(globalThis, "fetch", async () => responses[index]());
+  for (; index < responses.length; index++) {
+    const result = await classify(BACKENDS.jev, { TYPESAFE_API_KEY: "test" }, cases[0]);
+    assert.equal(result.error, expected[index]);
+    assert.ok(!JSON.stringify(result).includes(secret));
+  }
 });

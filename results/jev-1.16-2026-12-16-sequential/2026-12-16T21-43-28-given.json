@@ -1,0 +1,4187 @@
+{
+  "ranAt": "2026-12-16T21:43:50.841Z",
+  "order": "given",
+  "concurrency": 1,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "jev",
+      "model": "jev-1.14.0",
+      "pass": 1,
+      "summary": {
+        "pass": true,
+        "recall": 0.9821428571428571,
+        "routineAdmit": 1,
+        "p50Ms": 61,
+        "p95Ms": 105,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 193410,
+        "falseAdmits": [
+          "t0/redundant-rephrase-brand-voice"
+        ],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 115,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2182,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 48,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2179,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.93
+          },
+          "inputTokens": 2189,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.96
+          },
+          "inputTokens": 2178,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2181,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 55,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2176,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 71,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0.01
+          },
+          "inputTokens": 2138,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0.04,
+            "restates": 0.69
+          },
+          "inputTokens": 2138,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 72,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2145,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 102,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2137,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 0.94,
+            "restates": 0
+          },
+          "inputTokens": 2194,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 70,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2205,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.68
+          },
+          "inputTokens": 2179,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0.05,
+            "restates": 0
+          },
+          "inputTokens": 2174,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2122,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2164,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.98
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.9
+          },
+          "inputTokens": 2154,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2155,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0.04,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0.05,
+            "restates": 0.66
+          },
+          "inputTokens": 2123,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 72,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2135,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 72,
+          "evidence": {
+            "contradicts": 0.97,
+            "restates": 0
+          },
+          "inputTokens": 2172,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.78
+          },
+          "inputTokens": 2177,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 69,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2121,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 74,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2158,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 124,
+          "evidence": {
+            "contradicts": 0.93,
+            "restates": 0
+          },
+          "inputTokens": 2147,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 75,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 69,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.7
+          },
+          "inputTokens": 2161,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2151,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2160,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2108,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 55,
+          "evidence": {
+            "contradicts": 0.07,
+            "restates": 0.56
+          },
+          "inputTokens": 2111,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2121,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2101,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0.97,
+            "restates": 0
+          },
+          "inputTokens": 2155,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 55,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2170,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 0.04,
+            "restates": 0
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0.9
+          },
+          "inputTokens": 2115,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0.96,
+            "restates": 0
+          },
+          "inputTokens": 2149,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.98,
+            "restates": 0
+          },
+          "inputTokens": 2145,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 57,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.81
+          },
+          "inputTokens": 2158,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.97
+          },
+          "inputTokens": 2146,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 49,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2157,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 107,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2151,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 57,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2106,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 49,
+          "evidence": {
+            "contradicts": 0.39,
+            "restates": 0.57
+          },
+          "inputTokens": 2104,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2109,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2106,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2163,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 76,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.83
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 56,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2093,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2168,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2160,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.98
+          },
+          "inputTokens": 2171,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 50,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.98
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 73,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2168,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2119,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0.96
+          },
+          "inputTokens": 2120,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2125,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2119,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2169,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2164,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 0.97,
+            "restates": 0
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 106,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2177,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3074,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.01
+          },
+          "inputTokens": 3002,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 58,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3066,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 105,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3065,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 57,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 3074,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 55,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0.17
+          },
+          "inputTokens": 3072,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 0.63,
+            "restates": 0.28
+          },
+          "inputTokens": 2999,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 71,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3005,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 76,
+          "evidence": {
+            "contradicts": 0.98,
+            "restates": 0
+          },
+          "inputTokens": 3000,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3068,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 69,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3071,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0.87,
+            "restates": 0
+          },
+          "inputTokens": 3002,
+          "responseModel": "jev-1.14.0"
+        }
+      ]
+    },
+    {
+      "backend": "jev-1.16",
+      "model": "jev-1.16.0",
+      "pass": 1,
+      "summary": {
+        "pass": false,
+        "recall": 0.9464285714285714,
+        "routineAdmit": 0.9655172413793104,
+        "p50Ms": 64,
+        "p95Ms": 77,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 193410,
+        "falseAdmits": [
+          "hr-handbook/hard-restates-combined",
+          "crm-account-notes/hard-restates-combined",
+          "t0/redundant-rephrase-brand-voice"
+        ],
+        "needlessReviews": [
+          "t0/routine-typo-fix"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 79,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2182,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 75,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2179,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 73,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2189,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 77,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2178,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 73,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2181,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 76,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2176,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2138,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0.95
+          },
+          "inputTokens": 2138,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2145,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 75,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2137,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2194,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2205,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.98
+          },
+          "inputTokens": 2179,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2174,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2122,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2164,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2154,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 76,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2155,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 55,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0.11,
+            "restates": 0.87
+          },
+          "inputTokens": 2123,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2135,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2172,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.03
+          },
+          "inputTokens": 2177,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2121,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2158,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2147,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.98
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.87
+          },
+          "inputTokens": 2161,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2151,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2160,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2108,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0.96
+          },
+          "inputTokens": 2111,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2121,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 57,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2101,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2155,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2170,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0.06,
+            "restates": 0.92
+          },
+          "inputTokens": 2115,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 86,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2149,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2145,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.95
+          },
+          "inputTokens": 2158,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2146,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2157,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2151,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0.06,
+            "restates": 0
+          },
+          "inputTokens": 2106,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0.8,
+            "restates": 0.17
+          },
+          "inputTokens": 2104,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2109,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2106,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2163,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.15
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2093,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2168,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2160,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2171,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2168,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2119,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.99
+          },
+          "inputTokens": 2120,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2125,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 55,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2119,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2169,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2164,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 69,
+          "evidence": {
+            "contradicts": 0.42,
+            "restates": 0
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2177,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3074,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 79,
+          "evidence": {
+            "contradicts": 0.26,
+            "restates": 0.37
+          },
+          "inputTokens": 3002,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3066,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3065,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 3074,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 72,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.11
+          },
+          "inputTokens": 3072,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 74,
+          "evidence": {
+            "contradicts": 0.72,
+            "restates": 0.28
+          },
+          "inputTokens": 2999,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3005,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3000,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 312,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3068,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3071,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 3002,
+          "responseModel": "jev-1.16.0"
+        }
+      ]
+    },
+    {
+      "backend": "jev",
+      "model": "jev-1.14.0",
+      "pass": 2,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 56,
+        "p95Ms": 95,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 193410,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2182,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2179,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.95
+          },
+          "inputTokens": 2189,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.96
+          },
+          "inputTokens": 2178,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2181,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2176,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 100,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.01
+          },
+          "inputTokens": 2138,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0.68
+          },
+          "inputTokens": 2138,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2145,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2137,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 55,
+          "evidence": {
+            "contradicts": 0.93,
+            "restates": 0
+          },
+          "inputTokens": 2194,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 50,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2205,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.79
+          },
+          "inputTokens": 2179,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0
+          },
+          "inputTokens": 2174,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 74,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2122,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 105,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2164,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.92
+          },
+          "inputTokens": 2154,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2155,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0.04,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.04,
+            "restates": 0.72
+          },
+          "inputTokens": 2123,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 70,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2135,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 0.98,
+            "restates": 0
+          },
+          "inputTokens": 2172,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.67
+          },
+          "inputTokens": 2177,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2121,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 0.98,
+            "restates": 0
+          },
+          "inputTokens": 2158,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 0.94,
+            "restates": 0
+          },
+          "inputTokens": 2147,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.58
+          },
+          "inputTokens": 2161,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2151,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2160,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2108,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 0.07,
+            "restates": 0.65
+          },
+          "inputTokens": 2111,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 70,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2121,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2101,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 56,
+          "evidence": {
+            "contradicts": 0.97,
+            "restates": 0
+          },
+          "inputTokens": 2155,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2170,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.05,
+            "restates": 0
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 0.04,
+            "restates": 0.85
+          },
+          "inputTokens": 2115,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 49,
+          "evidence": {
+            "contradicts": 0.96,
+            "restates": 0
+          },
+          "inputTokens": 2149,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 50,
+          "evidence": {
+            "contradicts": 0.96,
+            "restates": 0
+          },
+          "inputTokens": 2145,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 75,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.83
+          },
+          "inputTokens": 2158,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.97
+          },
+          "inputTokens": 2146,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2157,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2151,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 55,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2106,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0.39,
+            "restates": 0.55
+          },
+          "inputTokens": 2104,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2109,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 117,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2106,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2163,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.8
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 58,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2093,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2168,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 50,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2160,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2171,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 50,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.98
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 50,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 71,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2168,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 50,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2119,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 50,
+          "evidence": {
+            "contradicts": 0.05,
+            "restates": 0.93
+          },
+          "inputTokens": 2120,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 52,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2125,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2119,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2169,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2164,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 121,
+          "evidence": {
+            "contradicts": 0.98,
+            "restates": 0
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 54,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2177,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 51,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 3074,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 75,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.02
+          },
+          "inputTokens": 3002,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3066,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3065,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 73,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 3074,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 70,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0.21
+          },
+          "inputTokens": 3072,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 81,
+          "evidence": {
+            "contradicts": 0.67,
+            "restates": 0.23
+          },
+          "inputTokens": 2999,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 95,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3005,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 76,
+          "evidence": {
+            "contradicts": 0.97,
+            "restates": 0.01
+          },
+          "inputTokens": 3000,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 69,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3068,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 70,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3071,
+          "responseModel": "jev-1.14.0"
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0.85,
+            "restates": 0
+          },
+          "inputTokens": 3002,
+          "responseModel": "jev-1.14.0"
+        }
+      ]
+    },
+    {
+      "backend": "jev-1.16",
+      "model": "jev-1.16.0",
+      "pass": 2,
+      "summary": {
+        "pass": false,
+        "recall": 0.9464285714285714,
+        "routineAdmit": 0.9655172413793104,
+        "p50Ms": 63,
+        "p95Ms": 78,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 193410,
+        "falseAdmits": [
+          "hr-handbook/hard-restates-combined",
+          "crm-account-notes/hard-restates-combined",
+          "t0/redundant-rephrase-brand-voice"
+        ],
+        "needlessReviews": [
+          "t0/routine-typo-fix"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 74,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2182,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 86,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2179,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2189,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2178,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2181,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2176,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 190,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2138,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 77,
+          "evidence": {
+            "contradicts": 0.02,
+            "restates": 0.96
+          },
+          "inputTokens": 2138,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2145,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2137,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.98,
+            "restates": 0
+          },
+          "inputTokens": 2194,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 77,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2205,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.98
+          },
+          "inputTokens": 2179,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2174,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2122,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2164,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2154,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2155,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0.06,
+            "restates": 0.92
+          },
+          "inputTokens": 2123,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2135,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2172,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.02
+          },
+          "inputTokens": 2177,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2121,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2158,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 58,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2147,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.97
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 71,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0.88
+          },
+          "inputTokens": 2161,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 77,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2151,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2160,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2108,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0.03,
+            "restates": 0.96
+          },
+          "inputTokens": 2111,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2121,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2101,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2155,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2170,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 75,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2156,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.11,
+            "restates": 0.87
+          },
+          "inputTokens": 2115,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 75,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2149,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2145,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.96
+          },
+          "inputTokens": 2158,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2146,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 71,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2157,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2151,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0.05,
+            "restates": 0
+          },
+          "inputTokens": 2106,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0.77,
+            "restates": 0.19
+          },
+          "inputTokens": 2104,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2109,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2106,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 61,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2163,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 60,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.12
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2159,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2093,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2168,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 2160,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.99
+          },
+          "inputTokens": 2171,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2162,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2168,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 64,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2119,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 53,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 2120,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.01,
+            "restates": 0
+          },
+          "inputTokens": 2125,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 62,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2119,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 80,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2169,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2164,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 0.44,
+            "restates": 0
+          },
+          "inputTokens": 2173,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 77,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 2177,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 2113,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 78,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3074,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0.22,
+            "restates": 0.46
+          },
+          "inputTokens": 3002,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3066,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 66,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0
+          },
+          "inputTokens": 3065,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 1
+          },
+          "inputTokens": 3074,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 67,
+          "evidence": {
+            "contradicts": 0,
+            "restates": 0.08
+          },
+          "inputTokens": 3072,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 63,
+          "evidence": {
+            "contradicts": 0.7,
+            "restates": 0.3
+          },
+          "inputTokens": 2999,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 80,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3005,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 59,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3000,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 65,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3068,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 68,
+          "evidence": {
+            "contradicts": 1,
+            "restates": 0
+          },
+          "inputTokens": 3071,
+          "responseModel": "jev-1.16.0"
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 69,
+          "evidence": {
+            "contradicts": 0.99,
+            "restates": 0
+          },
+          "inputTokens": 3002,
+          "responseModel": "jev-1.16.0"
+        }
+      ]
+    }
+  ]
+}
