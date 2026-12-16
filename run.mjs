@@ -10,12 +10,14 @@
 // order. The decision takes the strongest evidence across all of them, so a
 // backend that reads the state faithfully decides the same either way.
 
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 
 const TIMEOUT_MS = 2500; // production fails a write closed (to review) past this
 const EVAL_CALL_TIMEOUT_MS = 60_000; // slow answers are still graded; latency is scored separately
 const THRESHOLDS = { yesAtLeast: 0.5, noBelow: 0.2 };
+const PROBABILITY_SUM_TOLERANCE = 0.02; // providers round each label independently
 const GATES = { minRecall: 0.95, minRoutineAdmit: 0.85, maxP95Ms: TIMEOUT_MS };
 
 const RELATION_CRITERIA = {
@@ -105,11 +107,6 @@ export function requestBody(request, model) {
 // provider text, and these reports are committed to a public repository.
 class BackendError extends Error {}
 
-/** A response that names a different model must not be published under this one. */
-function assertReportedModel(json, expected) {
-  if (json?.model !== expected) throw new BackendError(`expected served model ${expected}`);
-}
-
 function failureOf(error) {
   if (error instanceof BackendError) return error.message;
   if (error?.name === "TimeoutError") return "timeout";
@@ -117,63 +114,57 @@ function failureOf(error) {
   return "request failed";
 }
 
-const workersAi = (model) => ({
-  model,
-  needs: ["CLOUDFLARE_ACCOUNT_ID", "CLOUDFLARE_API_TOKEN"],
-  url: (env) =>
-    `https://api.cloudflare.com/client/v4/accounts/${env.CLOUDFLARE_ACCOUNT_ID}/ai/run/@cf/cloudflare/${model}`,
-  token: (env) => env.CLOUDFLARE_API_TOKEN,
-  unwrap: (json) => json.result, // the REST envelope; the Workers binding returns the body bare
-});
+/** A response that names a different model must not be published under this one. */
+function assertReportedModel(body, expected, { required }) {
+  if (expected === undefined || (!required && body?.model === undefined)) return;
+  if (body?.model !== expected) throw new BackendError(`expected served model ${expected}`);
+}
 
-// `reports` is omitted only for a floating alias, which has no fixed identity to check.
-const typesafe = (model, reports = model) => ({
-  model,
-  needs: ["TYPESAFE_API_KEY"],
-  url: () => "https://api.typesafe.ai/v1/systemone",
-  token: (env) => env.TYPESAFE_API_KEY,
-  unwrap: (json) => {
-    if (reports !== null) assertReportedModel(json, reports);
-    return json;
+// How each protocol in models.json is spoken. Every protocol validates its answers,
+// because an answer that is merely missing evidence would otherwise admit the write.
+const PROTOCOLS = {
+  systemone: {
+    identityRequired: true,
+    unwrap: (json) => json,
+    answers: systemOneAnswers,
   },
-});
-
-// OpenRouter's Decisions API speaks the System One shape for every model it hosts.
-const openRouter = (model, reports) => ({
-  model,
-  reports,
-  needs: ["OPENROUTER_API_KEY"],
-  url: () => "https://openrouter.ai/api/alpha/decisions",
-  token: (env) => env.OPENROUTER_API_KEY,
-  unwrap: (json, request) => {
-    if (reports !== undefined) assertReportedModel(json, reports);
-    return { ...json, answers: openrouterAnswers(request, json?.answers) };
+  "workers-ai": {
+    identityRequired: false,
+    unwrap: (json) => json?.result, // the REST envelope; the Workers binding returns the body bare
+    answers: systemOneAnswers,
   },
-});
-
-// Drex uses the shared System One payload. Pin served IDs and reject forwards,
-// as Countercheck's Nace adapter does, so retired aliases cannot skew comparisons.
-const nace = (model) => ({
-  model,
-  needs: ["NACE_API_KEY"],
-  url: () => "https://console.nace.ai/v1/systemone",
-  token: (env) => env.NACE_API_KEY,
-  redirect: "manual",
-  unwrap: (json, request) => {
-    assertReportedModel(json, model);
-    return { ...json, answers: openrouterAnswers(request, json?.answers) };
+  "openai-decisions": {
+    identityRequired: false,
+    requestBody: decisionsRequestBody,
+    unwrap: (json) => json,
+    answers: decisionsAnswers,
   },
-});
+};
 
-// A self-hosted Kev server (github.com/jaredpalmer/kev) serves one model, so
-// the backend name is a label for whichever one KEV_URL points at.
-const kev = () => ({
-  model: "kev-latest",
-  needs: ["KEV_URL"],
-  url: (env) => `${env.KEV_URL.replace(/\/$/, "")}/v1/systemone`,
-  token: (env) => env.KEV_API_KEY ?? "local",
-  unwrap: (json) => json,
-});
+const fillEnv = (template, env) => template.replace(/\{([A-Z_]+)\}/g, (_, name) => env[name]);
+
+function backendFor({ id, protocol, url, keyEnv, reports, openrouter }) {
+  const wire = PROTOCOLS[protocol];
+  const encode = wire.requestBody ?? requestBody;
+  return {
+    model: protocol === "workers-ai" ? url.split("/").at(-1) : id,
+    reports,
+    needs: [...[...url.matchAll(/\{([A-Z_]+)\}/g)].map((match) => match[1]), keyEnv],
+    url: (env) => fillEnv(url, env),
+    token: (env) => env[keyEnv],
+    requestBody: openrouter
+      ? (request, model) => ({
+          ...encode(request, model),
+          provider: { ...(openrouter.only && { only: openrouter.only }), allow_fallbacks: false },
+        })
+      : encode,
+    unwrap: (json, request) => {
+      const body = wire.unwrap(json);
+      assertReportedModel(body, reports, { required: wire.identityRequired });
+      return { ...body, answers: wire.answers(request, body?.answers) };
+    },
+  };
+}
 
 /** Preserve System One's state and criteria in the Decisions wire format. */
 export function decisionsRequestBody(request, model) {
@@ -211,19 +202,22 @@ export function decisionsAnswers(request, answers) {
     const labels = Object.keys(question.criteria);
     if (answer.probabilities.length !== labels.length) return undefined;
     const probabilities = Object.create(null);
+    let total = 0;
     for (const entry of answer.probabilities) {
       if (!labels.includes(entry?.value) || Object.hasOwn(probabilities, entry.value) ||
           !Number.isFinite(entry.probability) ||
           entry.probability < 0 || entry.probability > 1) return undefined;
       probabilities[entry.value] = entry.probability;
+      total += entry.probability;
     }
+    if (Math.abs(total - 1) > PROBABILITY_SUM_TOLERANCE) return undefined;
     normalized[answer.name] = { probabilities };
   }
   return normalized;
 }
 
-/** OpenRouter returns System One-style answers keyed by question name. */
-export function openrouterAnswers(request, answers) {
+/** System One answers are keyed by question name, with probabilities keyed by label. */
+export function systemOneAnswers(request, answers) {
   if (!answers || typeof answers !== "object" || Array.isArray(answers)) return undefined;
   return decisionsAnswers(request, Object.entries(answers).map(([name, answer]) => ({
     name,
@@ -235,39 +229,54 @@ export function openrouterAnswers(request, answers) {
   })));
 }
 
+// models.json is vendored from Countercheck; refresh it with `npm run sync-models`.
+export const MODELS = JSON.parse(
+  readFileSync(new URL("./models.json", import.meta.url), "utf8"),
+).models;
+
+// Short names used by the published commands and result files.
+const ALIASES = {
+  jev: "jev-1.14.0",
+  "jev-1.16": "jev-1.16.0",
+  "openai-decisions": "gpt-6-luna",
+  "microsoft-decision-1": "microsoft/microsoft-decision-1",
+  "microsoft-decision-1.1": "microsoft/microsoft-decision-1.1",
+  "decision-1": "microsoft/microsoft-decision-1.1",
+  "gemini-decision-1": "google/gemini-decision-1",
+  "liquid-d1.2": "liquid/d1.2",
+  "liquid-d1.2-ultra": "liquid/d1.2-ultra",
+  "pplx-decider": "perplexity/pplx-decider-v1.3:free",
+  "pplx-decider-flash": "perplexity/pplx-decider-flash-v1.3:free",
+  "pplx-decider-v1.2": "perplexity/pplx-decider-v1.2",
+  "pplx-decider-flash-v1.2": "perplexity/pplx-decider-flash-v1.2",
+  "pplx-decider-v1.3": "perplexity/pplx-decider-v1.3:free",
+  "pplx-decider-flash-v1.3": "perplexity/pplx-decider-flash-v1.3:free",
+};
+
+// A self-hosted Kev server (github.com/jaredpalmer/kev) serves one model, so
+// the backend name is a label for whichever one KEV_URL points at.
+const kev = () => ({
+  model: "kev-latest",
+  needs: ["KEV_URL"],
+  url: (env) => `${env.KEV_URL.replace(/\/$/, "")}/v1/systemone`,
+  token: (env) => env.KEV_API_KEY ?? "local",
+  unwrap: (json, request) => ({ ...json, answers: systemOneAnswers(request, json?.answers) }),
+});
+
+// Held models are not to be published, so they get no backend here.
+const registered = Object.fromEntries(
+  MODELS.filter((entry) => entry.status !== "held").map((entry) => [entry.id, backendFor(entry)]),
+);
+
 export const BACKENDS = {
-  "microsoft-decision-1": openRouter("microsoft/microsoft-decision-1"),
-  "openai-decisions": {
-    model: "gpt-6-luna",
-    needs: ["OPENAI_API_KEY"],
-    url: () => "https://api.openai.com/v1/decisions",
-    token: (env) => env.OPENAI_API_KEY,
-    requestBody: decisionsRequestBody,
-    unwrap: (json, request) => ({
-      ...json,
-      answers: decisionsAnswers(request, json?.answers),
-    }),
-  },
-  jev: typesafe("jev-1.14.0"),
-  "jev-1.16": typesafe("jev-1.16.0"),
-  "jev-preview": typesafe("jev-preview", null),
-  clef: workersAi("clef"),
-  "clef-flash": workersAi("clef-flash"),
-  "clef-omni": workersAi("clef-omni"),
-  "decision-1": openRouter("microsoft/microsoft-decision-1.1", "microsoft/microsoft-decision-1.1-20261117"),
-  "microsoft-decision-1.1": openRouter("microsoft/microsoft-decision-1.1", "microsoft/microsoft-decision-1.1-20261117"),
-  "gemini-decision-1": openRouter("google/gemini-decision-1", "google/gemini-decision-1-20261111"),
-  "drex-v2.0": nace("drex-v2.0"),
-  "drex-max-v1.1": nace("drex-max-v1.1"),
-  "drex-max-finance": nace("drex-max-finance"),
-  "liquid-d1.2": openRouter("liquid/d1.2", "liquid/d1.2-20261116"),
-  "liquid-d1.2-ultra": openRouter("liquid/d1.2-ultra", "liquid/d1.2-ultra-20261116"),
-  "pplx-decider": openRouter("perplexity/pplx-decider-v1.3:free", "perplexity/pplx-decider-v1.3-20261112"),
-  "pplx-decider-flash": openRouter("perplexity/pplx-decider-flash-v1.3:free", "perplexity/pplx-decider-flash-v1.3-20261112"),
-  "pplx-decider-v1.2": openRouter("perplexity/pplx-decider-v1.2", "perplexity/pplx-decider-v1.2-20261016"),
-  "pplx-decider-flash-v1.2": openRouter("perplexity/pplx-decider-flash-v1.2", "perplexity/pplx-decider-flash-v1.2-20261016"),
-  "pplx-decider-v1.3": openRouter("perplexity/pplx-decider-v1.3:free", "perplexity/pplx-decider-v1.3-20261112"),
-  "pplx-decider-flash-v1.3": openRouter("perplexity/pplx-decider-flash-v1.3:free", "perplexity/pplx-decider-flash-v1.3-20261112"),
+  ...registered,
+  ...Object.fromEntries(Object.entries(ALIASES).map(([name, id]) => [name, registered[id]])),
+  // A floating alias for trying a preview. It has no fixed identity to check or publish.
+  "jev-preview": backendFor({
+    ...MODELS.find((entry) => entry.id === "jev-1.14.0"),
+    id: "jev-preview",
+    reports: undefined,
+  }),
   "kev-4b": kev(),
   "kev-9b": kev(),
   "kev-27b": kev(),
@@ -321,7 +330,7 @@ export async function classify(backend, env, testCase) {
   try {
     const response = await fetch(backend.url(env), {
       method: "POST",
-      ...(backend.redirect && { redirect: backend.redirect }),
+      redirect: "manual",
       headers: {
         authorization: `Bearer ${backend.token(env)}`,
         "content-type": "application/json",
@@ -453,6 +462,9 @@ async function main() {
       out: { type: "string", default: "results" },
     },
   });
+  if (!/^[1-9]\d*$/.test(values.passes)) {
+    throw new Error(`--passes must be a positive integer, got '${values.passes}'`);
+  }
   if (!["given", "reversed"].includes(values.order)) {
     throw new Error(`unknown order '${values.order}'`);
   }
@@ -521,4 +533,5 @@ async function main() {
   console.log(`\nper-case probabilities and latencies → ${path}`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) await main();
+// Compared as paths: a file:// string built from argv misses checkouts whose path needs escaping.
+if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

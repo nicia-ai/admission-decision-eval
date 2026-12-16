@@ -1,7 +1,11 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
+import { copyFileSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import test from "node:test";
-import { BACKENDS, classify, decisionsAnswers, decisionsRequestBody, escalates, openrouterAnswers, requestBody, requestPacer } from "./run.mjs";
+import { BACKENDS, MODELS, classify, decisionsAnswers, decisionsRequestBody, escalates, systemOneAnswers, requestBody, requestPacer } from "./run.mjs";
 
 const cases = JSON.parse(readFileSync(new URL("./cases.json", import.meta.url)));
 const validAnswers = (body) => body.questions.map((question) => ({
@@ -26,7 +30,7 @@ test("OpenRouter preserves the shared request and maps all cases in both orders"
       const input = { ...request, accepted };
       const answers = validOpenrouterAnswers(input);
       assert.deepEqual(
-        openrouterAnswers(input, Object.fromEntries(Object.entries(answers).reverse())),
+        systemOneAnswers(input, Object.fromEntries(Object.entries(answers).reverse())),
         decisionsAnswers(input, validAnswers(decisionsRequestBody(input, ""))),
       );
     }
@@ -38,7 +42,7 @@ test("OpenRouter backends share validation and preserve explicit model versions"
   const answers = validOpenrouterAnswers(request);
   for (const name of ["microsoft-decision-1", "microsoft-decision-1.1", "decision-1", "pplx-decider", "pplx-decider-flash", "gemini-decision-1", "pplx-decider-v1.3", "pplx-decider-flash-v1.3", "pplx-decider-v1.2", "pplx-decider-flash-v1.2", "liquid-d1.2", "liquid-d1.2-ultra"]) {
     const backend = BACKENDS[name];
-    assert.deepEqual(backend.unwrap({ answers, model: backend.reports }, request).answers, openrouterAnswers(request, answers));
+    assert.deepEqual(backend.unwrap({ answers, model: backend.reports }, request).answers, systemOneAnswers(request, answers));
     assert.equal(backend.unwrap({ answers: {}, model: backend.reports }, request).answers, undefined);
   }
   assert.equal(BACKENDS["microsoft-decision-1"].model, "microsoft/microsoft-decision-1");
@@ -69,7 +73,7 @@ test("OpenRouter incomplete, refused and malformed distributions fail closed", (
   ]) {
     const answers = validOpenrouterAnswers(request);
     mutate(answers);
-    assert.equal(openrouterAnswers(request, answers), undefined);
+    assert.equal(systemOneAnswers(request, answers), undefined);
   }
 });
 
@@ -82,7 +86,10 @@ test("Decision 1 uses OpenRouter's endpoint, model and probabilities with the sh
     assert.equal(options.headers.authorization, "Bearer test-openrouter-key");
     const body = JSON.parse(options.body);
     assert.equal(body.model, "microsoft/microsoft-decision-1");
-    assert.deepEqual(body, requestBody(request, backend.model));
+    assert.deepEqual(body, {
+      ...requestBody(request, backend.model),
+      provider: { allow_fallbacks: false },
+    });
     const answers = validOpenrouterAnswers(request);
     answers.accepted_0.probabilities.contradicts = contradiction;
     answers.accepted_0.probabilities.compatible = 1 - contradiction;
@@ -315,4 +322,89 @@ test("failure reports never contain upstream text", async (t) => {
     assert.equal(result.error, expected[index]);
     assert.ok(!JSON.stringify(result).includes(secret));
   }
+});
+
+const singleRecord = { entityKind: "kb_article", incoming: { text: "a" }, accepted: [{ text: "b" }] };
+const credentials = {
+  TYPESAFE_API_KEY: "test", CLOUDFLARE_ACCOUNT_ID: "test", CLOUDFLARE_API_TOKEN: "test",
+  KEV_URL: "http://127.0.0.1:1",
+};
+const answerWith = (probabilities, type = "choice") => ({
+  accepted_0: { type, probabilities },
+});
+const clean = answerWith({ contradicts: 0, restates: 0, compatible: 1 });
+
+test("malformed answers fail closed on every System One path, not just OpenRouter", async (t) => {
+  const malformed = {
+    "negative probabilities": answerWith({ contradicts: -5, restates: -5, compatible: 11 }),
+    "all zero": answerWith({ contradicts: 0, restates: 0, compatible: 0 }),
+    "missing label": answerWith({ contradicts: 0, restates: 0 }),
+    "extra label": answerWith({ contradicts: 0, restates: 0, compatible: 1, other: 0 }),
+    refusal: answerWith({ contradicts: 0, restates: 0, compatible: 1 }, "refusal"),
+    "unasked question": { ...clean, accepted_1: clean.accepted_0 },
+  };
+  let body;
+  t.mock.method(globalThis, "fetch", async () => Response.json(body));
+  const backends = {
+    jev: (answers) => ({ model: "jev-1.14.0", answers }),
+    "clef-flash": (answers) => ({ result: { answers } }),
+    "kev-27b": (answers) => ({ answers }),
+  };
+  for (const [name, wrap] of Object.entries(backends)) {
+    body = wrap(clean);
+    const ok = await classify(BACKENDS[name], credentials, { request: singleRecord });
+    assert.equal(escalates(ok.evidence), false, `${name}: a valid clean answer admits`);
+    for (const [label, answers] of Object.entries(malformed)) {
+      body = wrap(answers);
+      const result = await classify(BACKENDS[name], credentials, { request: singleRecord });
+      assert.equal(result.error, "incomplete answer", `${name}: ${label}`);
+      assert.equal(escalates(result.evidence), true, `${name}: ${label}`);
+    }
+  }
+});
+
+test("Workers AI and OpenAI responses naming a different model are rejected", async (t) => {
+  let body = { result: { model: "something-else", answers: clean } };
+  t.mock.method(globalThis, "fetch", async () => Response.json(body));
+  let result = await classify(BACKENDS["clef-2"], credentials, { request: singleRecord });
+  assert.equal(result.error, "expected served model clef-2");
+  body = { model: "gpt-7", answers: [] };
+  result = await classify(BACKENDS["openai-decisions"], { OPENAI_API_KEY: "test" }, { request: singleRecord });
+  assert.equal(result.error, "expected served model gpt-6-luna");
+});
+
+test("every OpenRouter model disables fallbacks and sends its registered provider pin", () => {
+  const routed = MODELS.filter((entry) => entry.url.startsWith("https://openrouter.ai/"));
+  assert.ok(routed.length > 0);
+  for (const { id, openrouter } of routed) {
+    assert.ok(openrouter, `${id} has no openrouter block in models.json`);
+    assert.deepEqual(BACKENDS[id].requestBody(singleRecord, id).provider, {
+      ...(openrouter.only && { only: openrouter.only }),
+      allow_fallbacks: false,
+    }, id);
+  }
+});
+
+test("every current model is runnable by ID and held models are not", () => {
+  for (const { id, status } of MODELS) {
+    assert.equal(Object.hasOwn(BACKENDS, id), status !== "held", id);
+  }
+});
+
+test("the CLI runs from a path containing spaces and rejects a non-numeric pass count", (t) => {
+  const directory = mkdtempSync(join(tmpdir(), "admission eval "));
+  t.after(() => rmSync(directory, { recursive: true }));
+  for (const file of ["run.mjs", "cases.json", "models.json", "package.json"]) {
+    copyFileSync(fileURLToPath(new URL(file, import.meta.url)), join(directory, file));
+  }
+  const run = (...args) => spawnSync(process.execPath, ["run.mjs", "--backends", "jev", ...args], {
+    cwd: directory, encoding: "utf8", env: { TYPESAFE_API_KEY: "" },
+  });
+  const missingKey = run();
+  assert.notEqual(missingKey.status, 0);
+  assert.match(missingKey.stderr, /jev needs TYPESAFE_API_KEY/);
+  const badPasses = run("--passes", "three");
+  assert.notEqual(badPasses.status, 0);
+  assert.match(badPasses.stderr, /--passes must be a positive integer/);
+  assert.ok(!readdirSync(directory).includes("results"), "no empty report is written");
 });

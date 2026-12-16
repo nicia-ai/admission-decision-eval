@@ -5,5 +5,10 @@
   "description": "Decision models on a knowledge-base write-admission task: Jev, Clef, Kev, OpenAI and OpenRouter Decisions.",
   "license": "Apache-2.0",
   "engines": { "node": ">=20" },
-  "scripts": { "eval": "node run.mjs", "test": "node --test" }
+  "scripts": {
+    "eval": "node run.mjs",
+    "coverage": "node coverage.mjs",
+    "sync-models": "node sync-models.mjs",
+    "test": "node --test"
+  }
 }

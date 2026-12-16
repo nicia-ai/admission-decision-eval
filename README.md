@@ -669,6 +669,20 @@ Three properties of this task are not covered by those benchmarks:
 - Kev-27B ran on whichever GPU Modal allocated from the deploy script's list (B200, H200 or H100); we did not record which. Kev-9B and Kev-4B ran through MLX on an Apple M4 Pro, not on the CUDA path.
 - These details describe the initial October 1 and October 4 runs; later cloud runs document their own environments above.
 
+## Models
+
+`models.json` lists the models this eval runs: exact ID, endpoint, key variable, the model ID its responses must report and, for OpenRouter, the provider pin. It is vendored from [Countercheck](https://github.com/nicia-ai/countercheck/blob/main/eval/models.json), which owns it, so both evals measure the same models.
+
+```sh
+npm run coverage      # current models, and when each was last run here
+npm run sync-models   # refresh models.json from Countercheck
+node run.mjs --backends liquid/d1.3-ultra --passes 3   # any listed ID is a backend
+```
+
+To add a model, add it to Countercheck's `eval/models.json`, then run `npm run sync-models` here. A new provider only needs code if it speaks a protocol other than System One, Workers AI or OpenAI Decisions. Short backend names used in the commands below, such as `jev` and `pplx-decider`, are aliases defined in `run.mjs`.
+
+A call fails closed, and is recorded as a failure, if the response reports a different model or its answers are missing, refused or not a probability distribution over the question's labels.
+
 ## License
 
 Apache-2.0, including the cases.
