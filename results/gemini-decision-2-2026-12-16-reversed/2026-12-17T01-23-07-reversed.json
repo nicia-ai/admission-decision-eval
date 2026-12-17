@@ -1,0 +1,2443 @@
+{
+  "ranAt": "2026-12-17T01:23:13.576Z",
+  "order": "reversed",
+  "concurrency": 6,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "google/gemini-decision-2",
+      "model": "google/gemini-decision-2",
+      "pass": 1,
+      "summary": {
+        "pass": true,
+        "recall": 0.9642857142857143,
+        "routineAdmit": 1,
+        "p50Ms": 183,
+        "p95Ms": 297,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 149669,
+        "costUsd": 0.014966899999999998,
+        "falseAdmits": [
+          "hr-handbook/hard-restates-combined",
+          "crm-account-notes/hard-restates-combined"
+        ],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.9891790662241698,
+            "restates": 0.006174153435658093
+          },
+          "inputTokens": 1689,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001689
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.9736727669726394,
+            "restates": 0.005841471318906744
+          },
+          "inputTokens": 1687,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001687
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 339,
+          "evidence": {
+            "contradicts": 0.007037837193717675,
+            "restates": 0.9848364646998432
+          },
+          "inputTokens": 1698,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001698
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 285,
+          "evidence": {
+            "contradicts": 0.008165256690972504,
+            "restates": 0.9794406578512714
+          },
+          "inputTokens": 1685,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001685
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.005825749257001222,
+            "restates": 0.004464533818818215
+          },
+          "inputTokens": 1689,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001689
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 320,
+          "evidence": {
+            "contradicts": 0.0035687335609638055,
+            "restates": 0.0030760827089587593
+          },
+          "inputTokens": 1682,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001682
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 153,
+          "evidence": {
+            "contradicts": 0.006517839671097694,
+            "restates": 0.007417231738031462
+          },
+          "inputTokens": 1640,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000164
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 149,
+          "evidence": {
+            "contradicts": 0.010078047626183133,
+            "restates": 0.9683417707035079
+          },
+          "inputTokens": 1649,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001649
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 163,
+          "evidence": {
+            "contradicts": 0.004918393620538832,
+            "restates": 0.003278336907792237
+          },
+          "inputTokens": 1648,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001648
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.990848379805159,
+            "restates": 0.003959214610127383
+          },
+          "inputTokens": 1647,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001647
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 172,
+          "evidence": {
+            "contradicts": 0.9905423495487156,
+            "restates": 0.004843712889492158
+          },
+          "inputTokens": 1702,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001702
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 153,
+          "evidence": {
+            "contradicts": 0.9866616183170429,
+            "restates": 0.004885186650295317
+          },
+          "inputTokens": 1711,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001711
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 173,
+          "evidence": {
+            "contradicts": 0.008161834477805465,
+            "restates": 0.9531297065960621
+          },
+          "inputTokens": 1685,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001685
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 169,
+          "evidence": {
+            "contradicts": 0.008621614366989818,
+            "restates": 0.005598625367243229
+          },
+          "inputTokens": 1682,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001682
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.9861233092025883,
+            "restates": 0.0067845429773654535
+          },
+          "inputTokens": 1631,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001631
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.9819295537968203,
+            "restates": 0.009137283528418368
+          },
+          "inputTokens": 1659,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001659
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 188,
+          "evidence": {
+            "contradicts": 0.9854461815453244,
+            "restates": 0.005434479951160436
+          },
+          "inputTokens": 1653,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001653
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 201,
+          "evidence": {
+            "contradicts": 0.006467414270107486,
+            "restates": 0.9867238822231487
+          },
+          "inputTokens": 1672,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001672
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.005456733533796742,
+            "restates": 0.9907134483191004
+          },
+          "inputTokens": 1653,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001653
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 179,
+          "evidence": {
+            "contradicts": 0.006794240819725875,
+            "restates": 0.0057417454088026865
+          },
+          "inputTokens": 1658,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001658
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 163,
+          "evidence": {
+            "contradicts": 0.004781973835564955,
+            "restates": 0.0032542439661589744
+          },
+          "inputTokens": 1651,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001651
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 183,
+          "evidence": {
+            "contradicts": 0.004852702951506158,
+            "restates": 0.00615878828862325
+          },
+          "inputTokens": 1611,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001611
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 175,
+          "evidence": {
+            "contradicts": 0.006934121674537362,
+            "restates": 0.9763054572769088
+          },
+          "inputTokens": 1618,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001618
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.005471195991150506,
+            "restates": 0.0034417209750603724
+          },
+          "inputTokens": 1627,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001627
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 178,
+          "evidence": {
+            "contradicts": 0.9923080019560314,
+            "restates": 0.002730081683604205
+          },
+          "inputTokens": 1613,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001613
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 180,
+          "evidence": {
+            "contradicts": 0.9745780086572057,
+            "restates": 0.008022876896748382
+          },
+          "inputTokens": 1665,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001665
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 152,
+          "evidence": {
+            "contradicts": 0.988545239788479,
+            "restates": 0.004785655302005082
+          },
+          "inputTokens": 1655,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001655
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 430,
+          "evidence": {
+            "contradicts": 0.006911398222523929,
+            "restates": 0.07527618033945435
+          },
+          "inputTokens": 1677,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001677
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.012242840674320929,
+            "restates": 0.004640684650757938
+          },
+          "inputTokens": 1659,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001659
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.9769995673072682,
+            "restates": 0.0030273268925071323
+          },
+          "inputTokens": 1616,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001616
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 166,
+          "evidence": {
+            "contradicts": 0.9778280677591089,
+            "restates": 0.0177768144621321
+          },
+          "inputTokens": 1656,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001656
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 163,
+          "evidence": {
+            "contradicts": 0.9908328433009828,
+            "restates": 0.008853299591183564
+          },
+          "inputTokens": 1651,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001651
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 177,
+          "evidence": {
+            "contradicts": 0.008082896177070514,
+            "restates": 0.9875977883553415
+          },
+          "inputTokens": 1658,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001658
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 157,
+          "evidence": {
+            "contradicts": 0.04737821567136418,
+            "restates": 0.8806256851176908
+          },
+          "inputTokens": 1663,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001663
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 176,
+          "evidence": {
+            "contradicts": 0.005496408347729105,
+            "restates": 0.006939052409459467
+          },
+          "inputTokens": 1653,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001653
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.004192500395371888,
+            "restates": 0.0032397438770377183
+          },
+          "inputTokens": 1657,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001657
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 182,
+          "evidence": {
+            "contradicts": 0.006599502543529945,
+            "restates": 0.009182253654221909
+          },
+          "inputTokens": 1610,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000161
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 154,
+          "evidence": {
+            "contradicts": 0.009605209928382343,
+            "restates": 0.9706715952770157
+          },
+          "inputTokens": 1610,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000161
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 167,
+          "evidence": {
+            "contradicts": 0.003913105860464523,
+            "restates": 0.00415775417821732
+          },
+          "inputTokens": 1628,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001628
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 191,
+          "evidence": {
+            "contradicts": 0.9916353417655814,
+            "restates": 0.004050822256395509
+          },
+          "inputTokens": 1604,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001604
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.9855795336484153,
+            "restates": 0.006633309654940462
+          },
+          "inputTokens": 1655,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001655
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 155,
+          "evidence": {
+            "contradicts": 0.006927597668046335,
+            "restates": 0.9847715347706972
+          },
+          "inputTokens": 1670,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000167
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 171,
+          "evidence": {
+            "contradicts": 0.01182835700109295,
+            "restates": 0.004812319449040718
+          },
+          "inputTokens": 1661,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001661
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.007310472371583539,
+            "restates": 0.9769058978515892
+          },
+          "inputTokens": 1615,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001615
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 209,
+          "evidence": {
+            "contradicts": 0.9664202792647012,
+            "restates": 0.010146858096642574
+          },
+          "inputTokens": 1655,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001655
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 181,
+          "evidence": {
+            "contradicts": 0.9637648600841021,
+            "restates": 0.008466391507242866
+          },
+          "inputTokens": 1652,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001652
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 183,
+          "evidence": {
+            "contradicts": 0.007430586773842686,
+            "restates": 0.9810075957712356
+          },
+          "inputTokens": 1663,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001663
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 168,
+          "evidence": {
+            "contradicts": 0.01901973667422865,
+            "restates": 0.9796021482031011
+          },
+          "inputTokens": 1651,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001651
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.011231641450383025,
+            "restates": 0.015974559436439544
+          },
+          "inputTokens": 1660,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000166
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.0051161981776236525,
+            "restates": 0.004524986562198142
+          },
+          "inputTokens": 1658,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001658
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.014679503336288402,
+            "restates": 0.015063431641106878
+          },
+          "inputTokens": 1609,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001609
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 162,
+          "evidence": {
+            "contradicts": 0.027640392528960563,
+            "restates": 0.9515069145316086
+          },
+          "inputTokens": 1612,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001612
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 227,
+          "evidence": {
+            "contradicts": 0.007876940481763196,
+            "restates": 0.006454884706391522
+          },
+          "inputTokens": 1612,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001612
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 144,
+          "evidence": {
+            "contradicts": 0.9789467716523754,
+            "restates": 0.004341121879842613
+          },
+          "inputTokens": 1609,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001609
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.9764184518708215,
+            "restates": 0.01044616524276199
+          },
+          "inputTokens": 1668,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001668
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 161,
+          "evidence": {
+            "contradicts": 0.006284604476511093,
+            "restates": 0.07846161669736078
+          },
+          "inputTokens": 1678,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001678
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 157,
+          "evidence": {
+            "contradicts": 0.008067485080038801,
+            "restates": 0.004371488716715922
+          },
+          "inputTokens": 1667,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001667
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 165,
+          "evidence": {
+            "contradicts": 0.9843484739178204,
+            "restates": 0.025660031244419117
+          },
+          "inputTokens": 1599,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001599
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 156,
+          "evidence": {
+            "contradicts": 0.9902577162299053,
+            "restates": 0.004942905733815012
+          },
+          "inputTokens": 1659,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001659
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 279,
+          "evidence": {
+            "contradicts": 0.9832422571746333,
+            "restates": 0.005788720477051126
+          },
+          "inputTokens": 1653,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001653
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 149,
+          "evidence": {
+            "contradicts": 0.0060116353184966696,
+            "restates": 0.9844061895216566
+          },
+          "inputTokens": 1667,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001667
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 145,
+          "evidence": {
+            "contradicts": 0.008842996601281522,
+            "restates": 0.9812938952791297
+          },
+          "inputTokens": 1657,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001657
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.009195684804994511,
+            "restates": 0.0059236971438857726
+          },
+          "inputTokens": 1658,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001658
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 188,
+          "evidence": {
+            "contradicts": 0.0056118484537201205,
+            "restates": 0.004546841638301764
+          },
+          "inputTokens": 1662,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001662
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.004094914768970697,
+            "restates": 0.0034931457449146044
+          },
+          "inputTokens": 1616,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001616
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.00903364549092115,
+            "restates": 0.9712646386514148
+          },
+          "inputTokens": 1617,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001617
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 174,
+          "evidence": {
+            "contradicts": 0.008109318802696509,
+            "restates": 0.003095763248089234
+          },
+          "inputTokens": 1619,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001619
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 180,
+          "evidence": {
+            "contradicts": 0.9914545468866035,
+            "restates": 0.0033950940284430743
+          },
+          "inputTokens": 1619,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001619
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 158,
+          "evidence": {
+            "contradicts": 0.9793228919240891,
+            "restates": 0.00571092853897501
+          },
+          "inputTokens": 1664,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001664
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.9896508150785434,
+            "restates": 0.0072882906199148115
+          },
+          "inputTokens": 1659,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001659
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.9687661411016498,
+            "restates": 0.004937231142725601
+          },
+          "inputTokens": 1669,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001669
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 174,
+          "evidence": {
+            "contradicts": 0.017910888231052784,
+            "restates": 0.0057530905270519695
+          },
+          "inputTokens": 1673,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001673
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 165,
+          "evidence": {
+            "contradicts": 0.9319911926316786,
+            "restates": 0.0036720948893437335
+          },
+          "inputTokens": 1609,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001609
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 179,
+          "evidence": {
+            "contradicts": 0.017783603621332224,
+            "restates": 0.006964802706343296
+          },
+          "inputTokens": 2461,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002461
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.007209117625821266,
+            "restates": 0.009865025683386588
+          },
+          "inputTokens": 2394,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002394
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 159,
+          "evidence": {
+            "contradicts": 0.009860515243615357,
+            "restates": 0.005871855342406621
+          },
+          "inputTokens": 2455,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002455
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 152,
+          "evidence": {
+            "contradicts": 0.00645463786056136,
+            "restates": 0.004004665793297221
+          },
+          "inputTokens": 2453,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002453
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 258,
+          "evidence": {
+            "contradicts": 0.012333445690220629,
+            "restates": 0.987995620596324
+          },
+          "inputTokens": 2459,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002459
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.02513834661500465,
+            "restates": 0.7851022942464218
+          },
+          "inputTokens": 2458,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002458
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.10305187041827865,
+            "restates": 0.8633613243112563
+          },
+          "inputTokens": 2392,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002392
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.9916047365707901,
+            "restates": 0.004068180090303242
+          },
+          "inputTokens": 2399,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002399
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.9547575977402946,
+            "restates": 0.014621415785011653
+          },
+          "inputTokens": 2392,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002392
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 185,
+          "evidence": {
+            "contradicts": 0.9933401252904847,
+            "restates": 0.006273963260139201
+          },
+          "inputTokens": 2455,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002455
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 156,
+          "evidence": {
+            "contradicts": 0.9896565234530974,
+            "restates": 0.0062647390316638496
+          },
+          "inputTokens": 2458,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002458
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 183,
+          "evidence": {
+            "contradicts": 0.9695392527031115,
+            "restates": 0.006755683936201582
+          },
+          "inputTokens": 2396,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002396
+        }
+      ]
+    },
+    {
+      "backend": "google/gemini-decision-2",
+      "model": "google/gemini-decision-2",
+      "pass": 2,
+      "summary": {
+        "pass": true,
+        "recall": 0.9642857142857143,
+        "routineAdmit": 1,
+        "p50Ms": 197,
+        "p95Ms": 281,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 149669,
+        "costUsd": 0.014966899999999998,
+        "falseAdmits": [
+          "hr-handbook/hard-restates-combined",
+          "crm-account-notes/hard-restates-combined"
+        ],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 160,
+          "evidence": {
+            "contradicts": 0.9891790662241698,
+            "restates": 0.006174153435658093
+          },
+          "inputTokens": 1689,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001689
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 175,
+          "evidence": {
+            "contradicts": 0.9736727669726394,
+            "restates": 0.005841471318906744
+          },
+          "inputTokens": 1687,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001687
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.007037837193717675,
+            "restates": 0.9848364646998432
+          },
+          "inputTokens": 1698,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001698
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 162,
+          "evidence": {
+            "contradicts": 0.008165256690972504,
+            "restates": 0.9794406578512714
+          },
+          "inputTokens": 1685,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001685
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 168,
+          "evidence": {
+            "contradicts": 0.005825749257001222,
+            "restates": 0.004464533818818215
+          },
+          "inputTokens": 1689,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001689
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 154,
+          "evidence": {
+            "contradicts": 0.0035687335609638055,
+            "restates": 0.0030760827089587593
+          },
+          "inputTokens": 1682,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001682
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.006517840421071001,
+            "restates": 0.007417232591493055
+          },
+          "inputTokens": 1640,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000164
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.010078046499175482,
+            "restates": 0.9683417742437836
+          },
+          "inputTokens": 1649,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001649
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 237,
+          "evidence": {
+            "contradicts": 0.004918393048974312,
+            "restates": 0.003278336907792237
+          },
+          "inputTokens": 1648,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001648
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.990848379805159,
+            "restates": 0.003959214610127383
+          },
+          "inputTokens": 1647,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001647
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.9905423495487156,
+            "restates": 0.004843712889492158
+          },
+          "inputTokens": 1702,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001702
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 263,
+          "evidence": {
+            "contradicts": 0.9866616183170429,
+            "restates": 0.004885186650295317
+          },
+          "inputTokens": 1711,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001711
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.008161834477805465,
+            "restates": 0.9531297065960621
+          },
+          "inputTokens": 1685,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001685
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 181,
+          "evidence": {
+            "contradicts": 0.008621614366989818,
+            "restates": 0.005598625367243229
+          },
+          "inputTokens": 1682,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001682
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 170,
+          "evidence": {
+            "contradicts": 0.9861233092025883,
+            "restates": 0.0067845429773654535
+          },
+          "inputTokens": 1631,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001631
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.9819295537968203,
+            "restates": 0.009137283528418368
+          },
+          "inputTokens": 1659,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001659
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 219,
+          "evidence": {
+            "contradicts": 0.9854461798623382,
+            "restates": 0.005434480579597226
+          },
+          "inputTokens": 1653,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001653
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.006467415017242583,
+            "restates": 0.9867238806737232
+          },
+          "inputTokens": 1672,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001672
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 295,
+          "evidence": {
+            "contradicts": 0.005456733533796742,
+            "restates": 0.9907134483191004
+          },
+          "inputTokens": 1653,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001653
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 171,
+          "evidence": {
+            "contradicts": 0.006794240819725875,
+            "restates": 0.0057417454088026865
+          },
+          "inputTokens": 1658,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001658
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 166,
+          "evidence": {
+            "contradicts": 0.004781973835564955,
+            "restates": 0.0032542439661589744
+          },
+          "inputTokens": 1651,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001651
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.004852702951506158,
+            "restates": 0.00615878828862325
+          },
+          "inputTokens": 1611,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001611
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.006934121674537362,
+            "restates": 0.9763054572769088
+          },
+          "inputTokens": 1618,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001618
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.005471195991150506,
+            "restates": 0.0034417209750603724
+          },
+          "inputTokens": 1627,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001627
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 154,
+          "evidence": {
+            "contradicts": 0.9923080019560314,
+            "restates": 0.002730081683604205
+          },
+          "inputTokens": 1613,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001613
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.9745780086572057,
+            "restates": 0.008022876896748382
+          },
+          "inputTokens": 1665,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001665
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 201,
+          "evidence": {
+            "contradicts": 0.988545239788479,
+            "restates": 0.004785655302005082
+          },
+          "inputTokens": 1655,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001655
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.006911398222523929,
+            "restates": 0.07527618033945435
+          },
+          "inputTokens": 1677,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001677
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 147,
+          "evidence": {
+            "contradicts": 0.012242840674320929,
+            "restates": 0.004640684650757938
+          },
+          "inputTokens": 1659,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001659
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.9769995673072682,
+            "restates": 0.0030273268925071323
+          },
+          "inputTokens": 1616,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001616
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.9778280677591089,
+            "restates": 0.0177768144621321
+          },
+          "inputTokens": 1656,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001656
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.9908328433009828,
+            "restates": 0.008853299591183564
+          },
+          "inputTokens": 1651,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001651
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 170,
+          "evidence": {
+            "contradicts": 0.008082896177070514,
+            "restates": 0.9875977883553415
+          },
+          "inputTokens": 1658,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001658
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 169,
+          "evidence": {
+            "contradicts": 0.04737821567136418,
+            "restates": 0.8806256851176908
+          },
+          "inputTokens": 1663,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001663
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 155,
+          "evidence": {
+            "contradicts": 0.005496408347729105,
+            "restates": 0.006939052409459467
+          },
+          "inputTokens": 1653,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001653
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 262,
+          "evidence": {
+            "contradicts": 0.004192500395371888,
+            "restates": 0.0032397438770377183
+          },
+          "inputTokens": 1657,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001657
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.006599502543529945,
+            "restates": 0.009182253654221909
+          },
+          "inputTokens": 1610,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000161
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.009605209928382343,
+            "restates": 0.9706715952770157
+          },
+          "inputTokens": 1610,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000161
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.003913105860464523,
+            "restates": 0.00415775417821732
+          },
+          "inputTokens": 1628,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001628
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 180,
+          "evidence": {
+            "contradicts": 0.9916353417655814,
+            "restates": 0.004050822256395509
+          },
+          "inputTokens": 1604,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001604
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 182,
+          "evidence": {
+            "contradicts": 0.9855795336484153,
+            "restates": 0.006633309654940462
+          },
+          "inputTokens": 1655,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001655
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 170,
+          "evidence": {
+            "contradicts": 0.006927597668046335,
+            "restates": 0.9847715347706972
+          },
+          "inputTokens": 1670,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000167
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 155,
+          "evidence": {
+            "contradicts": 0.01182835700109295,
+            "restates": 0.004812319449040718
+          },
+          "inputTokens": 1661,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001661
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 206,
+          "evidence": {
+            "contradicts": 0.007310472371583539,
+            "restates": 0.9769058978515892
+          },
+          "inputTokens": 1615,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001615
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.9664202792647012,
+            "restates": 0.010146858096642574
+          },
+          "inputTokens": 1655,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001655
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 144,
+          "evidence": {
+            "contradicts": 0.9637648600841021,
+            "restates": 0.008466391507242866
+          },
+          "inputTokens": 1652,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001652
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 148,
+          "evidence": {
+            "contradicts": 0.007430586773842686,
+            "restates": 0.9810075957712356
+          },
+          "inputTokens": 1663,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001663
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 165,
+          "evidence": {
+            "contradicts": 0.01901973667422865,
+            "restates": 0.9796021482031011
+          },
+          "inputTokens": 1651,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001651
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.011231641450383025,
+            "restates": 0.015974559436439544
+          },
+          "inputTokens": 1660,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.000166
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 171,
+          "evidence": {
+            "contradicts": 0.0051161981776236525,
+            "restates": 0.004524986562198142
+          },
+          "inputTokens": 1658,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001658
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.014679503336288402,
+            "restates": 0.015063431641106878
+          },
+          "inputTokens": 1609,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001609
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 177,
+          "evidence": {
+            "contradicts": 0.027640392528960563,
+            "restates": 0.9515069145316086
+          },
+          "inputTokens": 1612,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001612
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 164,
+          "evidence": {
+            "contradicts": 0.007876940481763196,
+            "restates": 0.006454884706391522
+          },
+          "inputTokens": 1612,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001612
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.9789467716523754,
+            "restates": 0.004341121879842613
+          },
+          "inputTokens": 1609,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001609
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 172,
+          "evidence": {
+            "contradicts": 0.9764184518708215,
+            "restates": 0.01044616524276199
+          },
+          "inputTokens": 1668,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001668
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 155,
+          "evidence": {
+            "contradicts": 0.006284604476511093,
+            "restates": 0.07846161669736078
+          },
+          "inputTokens": 1678,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001678
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 187,
+          "evidence": {
+            "contradicts": 0.008067485080038801,
+            "restates": 0.004371488716715922
+          },
+          "inputTokens": 1667,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001667
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 169,
+          "evidence": {
+            "contradicts": 0.9843484739178204,
+            "restates": 0.025660031244419117
+          },
+          "inputTokens": 1599,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001599
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 169,
+          "evidence": {
+            "contradicts": 0.9902577162299053,
+            "restates": 0.004942905733815012
+          },
+          "inputTokens": 1659,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001659
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 151,
+          "evidence": {
+            "contradicts": 0.9832422571746333,
+            "restates": 0.005788720477051126
+          },
+          "inputTokens": 1653,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001653
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 265,
+          "evidence": {
+            "contradicts": 0.0060116353184966696,
+            "restates": 0.9844061895216566
+          },
+          "inputTokens": 1667,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001667
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 181,
+          "evidence": {
+            "contradicts": 0.008842996601281522,
+            "restates": 0.9812938952791297
+          },
+          "inputTokens": 1657,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001657
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.009195684804994511,
+            "restates": 0.0059236971438857726
+          },
+          "inputTokens": 1658,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001658
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 197,
+          "evidence": {
+            "contradicts": 0.0056118484537201205,
+            "restates": 0.004546841638301764
+          },
+          "inputTokens": 1662,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001662
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 158,
+          "evidence": {
+            "contradicts": 0.004094914768970697,
+            "restates": 0.0034931457449146044
+          },
+          "inputTokens": 1616,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001616
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 209,
+          "evidence": {
+            "contradicts": 0.00903364549092115,
+            "restates": 0.9712646386514148
+          },
+          "inputTokens": 1617,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001617
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 178,
+          "evidence": {
+            "contradicts": 0.008109318802696509,
+            "restates": 0.003095763248089234
+          },
+          "inputTokens": 1619,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001619
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 319,
+          "evidence": {
+            "contradicts": 0.9914545468866035,
+            "restates": 0.0033950940284430743
+          },
+          "inputTokens": 1619,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001619
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 281,
+          "evidence": {
+            "contradicts": 0.9793228919240891,
+            "restates": 0.00571092853897501
+          },
+          "inputTokens": 1664,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001664
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 175,
+          "evidence": {
+            "contradicts": 0.9896508150785434,
+            "restates": 0.0072882906199148115
+          },
+          "inputTokens": 1659,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001659
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.9687661411016498,
+            "restates": 0.004937231142725601
+          },
+          "inputTokens": 1669,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001669
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 167,
+          "evidence": {
+            "contradicts": 0.017910888231052784,
+            "restates": 0.0057530905270519695
+          },
+          "inputTokens": 1673,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001673
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 185,
+          "evidence": {
+            "contradicts": 0.9319911926316786,
+            "restates": 0.0036720948893437335
+          },
+          "inputTokens": 1609,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0001609
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 181,
+          "evidence": {
+            "contradicts": 0.017783603621332224,
+            "restates": 0.006964802706343296
+          },
+          "inputTokens": 2461,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002461
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.007209117625821266,
+            "restates": 0.009865025683386588
+          },
+          "inputTokens": 2394,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002394
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.009860515243615357,
+            "restates": 0.005871855342406621
+          },
+          "inputTokens": 2455,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002455
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.00645463786056136,
+            "restates": 0.004004665793297221
+          },
+          "inputTokens": 2453,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002453
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.012333445690220629,
+            "restates": 0.987995620596324
+          },
+          "inputTokens": 2459,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002459
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.02513834661500465,
+            "restates": 0.7851022942464218
+          },
+          "inputTokens": 2458,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002458
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 173,
+          "evidence": {
+            "contradicts": 0.10305187041827865,
+            "restates": 0.8633613243112563
+          },
+          "inputTokens": 2392,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002392
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 177,
+          "evidence": {
+            "contradicts": 0.9916047365707901,
+            "restates": 0.004068180090303242
+          },
+          "inputTokens": 2399,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002399
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.9547575977402946,
+            "restates": 0.014621415785011653
+          },
+          "inputTokens": 2392,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002392
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 232,
+          "evidence": {
+            "contradicts": 0.9933401252904847,
+            "restates": 0.006273963260139201
+          },
+          "inputTokens": 2455,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002455
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.9896565234530974,
+            "restates": 0.0062647390316638496
+          },
+          "inputTokens": 2458,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002458
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.9695392527031115,
+            "restates": 0.006755683936201582
+          },
+          "inputTokens": 2396,
+          "responseModel": "google/gemini-decision-2-20261215",
+          "provider": "Google AI Studio",
+          "costUsd": 0.0002396
+        }
+      ]
+    }
+  ]
+}

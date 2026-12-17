@@ -1,0 +1,3737 @@
+{
+  "ranAt": "2026-12-17T01:58:16.769Z",
+  "order": "given",
+  "concurrency": 6,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "baseten/joey-1",
+      "model": "baseten/joey-1",
+      "pass": 1,
+      "summary": {
+        "pass": false,
+        "recall": 1,
+        "routineAdmit": 0,
+        "p50Ms": 218,
+        "p95Ms": 304,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 170057,
+        "costUsd": 0.0017005699999999996,
+        "falseAdmits": [],
+        "needlessReviews": [
+          "saas-support-kb/compatible-overlap",
+          "saas-support-kb/compatible-new",
+          "saas-support-kb/self-corrects-errors",
+          "saas-support-kb/self-adds-information",
+          "saas-support-kb/hard-compatible-sibling",
+          "hr-handbook/compatible-overlap",
+          "hr-handbook/compatible-new",
+          "hr-handbook/self-corrects-errors",
+          "hr-handbook/self-adds-information",
+          "hr-handbook/hard-compatible-sibling",
+          "eng-runbook/compatible-overlap",
+          "eng-runbook/compatible-new",
+          "eng-runbook/self-corrects-errors",
+          "eng-runbook/self-adds-information",
+          "eng-runbook/hard-compatible-sibling",
+          "crm-account-notes/compatible-overlap",
+          "crm-account-notes/compatible-new",
+          "crm-account-notes/self-corrects-errors",
+          "crm-account-notes/self-adds-information",
+          "crm-account-notes/hard-compatible-sibling",
+          "clinic-procedures/compatible-overlap",
+          "clinic-procedures/compatible-new",
+          "clinic-procedures/self-corrects-errors",
+          "clinic-procedures/self-adds-information",
+          "clinic-procedures/hard-compatible-sibling",
+          "t0/routine-customer-story",
+          "t0/routine-typo-fix",
+          "t0/routine-faq-shipping",
+          "t0/routine-faq-returns"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 291,
+          "evidence": {
+            "contradicts": 0.731197610161265,
+            "restates": 0.19214758734306714
+          },
+          "inputTokens": 1912,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001912
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 296,
+          "evidence": {
+            "contradicts": 0.6036720568660625,
+            "restates": 0.3125365554146638
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001909
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.1308676325414395,
+            "restates": 0.5946192209895267
+          },
+          "inputTokens": 1919,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001919
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 280,
+          "evidence": {
+            "contradicts": 0.08801222895910667,
+            "restates": 0.4496432558439504
+          },
+          "inputTokens": 1907,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001907
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 281,
+          "evidence": {
+            "contradicts": 0.0674292312197924,
+            "restates": 0.47255102826594614
+          },
+          "inputTokens": 1911,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001911
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.08785535584940705,
+            "restates": 0.34857285548059064
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 202,
+          "evidence": {
+            "contradicts": 0.1477927985800354,
+            "restates": 0.7171641226470915
+          },
+          "inputTokens": 1858,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001858
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.10843150087493886,
+            "restates": 0.7624754415139194
+          },
+          "inputTokens": 1863,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001863
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.04720575463204449,
+            "restates": 0.7864880605704466
+          },
+          "inputTokens": 1867,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001867
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.7058821366161327,
+            "restates": 0.47689325435919877
+          },
+          "inputTokens": 1862,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001862
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 229,
+          "evidence": {
+            "contradicts": 0.12164688229968432,
+            "restates": 0.35700495295885687
+          },
+          "inputTokens": 1924,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001924
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 219,
+          "evidence": {
+            "contradicts": 0.20982999955420661,
+            "restates": 0.2806964644481788
+          },
+          "inputTokens": 1935,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001935
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.16138780320545573,
+            "restates": 0.4088667261170753
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001909
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.11223733407691588,
+            "restates": 0.4185552026962189
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.6730905563763043,
+            "restates": 0.6013706846351188
+          },
+          "inputTokens": 1847,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001847
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.383045395215822,
+            "restates": 0.2897302298544851
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.3145078208086662,
+            "restates": 0.42650729353354355
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001886
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.12853798003711636,
+            "restates": 0.3972815625724396
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.13163692291218243,
+            "restates": 0.5311422239686179
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001884
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.08864415654557528,
+            "restates": 0.5169961055293888
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.12187466207699059,
+            "restates": 0.5369238756932805
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001884
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.07096866929550852,
+            "restates": 0.7977370939189546
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001838
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.2585023631178686,
+            "restates": 0.38441871569642616
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001845
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.1961324580291644,
+            "restates": 0.47280712693101534
+          },
+          "inputTokens": 1856,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001856
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.7120301832655088,
+            "restates": 0.37633066359574446
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001838
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 314,
+          "evidence": {
+            "contradicts": 0.3388026582636262,
+            "restates": 0.42665147983359947
+          },
+          "inputTokens": 1898,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001898
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.2089478676182791,
+            "restates": 0.34669219846383664
+          },
+          "inputTokens": 1889,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001889
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 296,
+          "evidence": {
+            "contradicts": 0.11967312133437119,
+            "restates": 0.6468007096649386
+          },
+          "inputTokens": 1908,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001908
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 281,
+          "evidence": {
+            "contradicts": 0.3317037202154355,
+            "restates": 0.2450615625183467
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 263,
+          "evidence": {
+            "contradicts": 0.4747456988702275,
+            "restates": 0.3179288234840131
+          },
+          "inputTokens": 1844,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001844
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.7091476743139868,
+            "restates": 0.21114927093152863
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.11558837934174179,
+            "restates": 0.24451225968684048
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.03954153206149366,
+            "restates": 0.5069217157471133
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.058704891837360024,
+            "restates": 0.7421016729472385
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001893
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.037756658688541715,
+            "restates": 0.2918930498935693
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001883
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.06713542486620275,
+            "restates": 0.29655917376198776
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.060759273036319304,
+            "restates": 0.6609888924909693
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001834
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.19215250110182128,
+            "restates": 0.7016657682471585
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001834
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.059831789795292994,
+            "restates": 0.7301710485754035
+          },
+          "inputTokens": 1848,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001848
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.8586943811094204,
+            "restates": 0.4660846171288204
+          },
+          "inputTokens": 1828,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001828
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.2184522275408056,
+            "restates": 0.2921547377017536
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001886
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 291,
+          "evidence": {
+            "contradicts": 0.12293469469910953,
+            "restates": 0.6777280655834603
+          },
+          "inputTokens": 1901,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001901
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.2543809808977055,
+            "restates": 0.18714087559648754
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.0716209479652319,
+            "restates": 0.776956338983446
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000184
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.22546835477437105,
+            "restates": 0.30034602877375394
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001883
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 206,
+          "evidence": {
+            "contradicts": 0.636478838728754,
+            "restates": 0.22244494508722334
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.09876654258439063,
+            "restates": 0.4860994556105982
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.287584786196815,
+            "restates": 0.4016655458826947
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.07039607323194726,
+            "restates": 0.46620638987670004
+          },
+          "inputTokens": 1891,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001891
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 200,
+          "evidence": {
+            "contradicts": 0.09276891550962271,
+            "restates": 0.29289424764410066
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001885
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 202,
+          "evidence": {
+            "contradicts": 0.058562710401022816,
+            "restates": 0.8469230698267777
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001835
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.06861724164616044,
+            "restates": 0.7903953699267884
+          },
+          "inputTokens": 1833,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001833
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.05477754564459332,
+            "restates": 0.7059193703397595
+          },
+          "inputTokens": 1836,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001836
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 316,
+          "evidence": {
+            "contradicts": 0.836389769403919,
+            "restates": 0.2757249203327234
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001835
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.2416998908066928,
+            "restates": 0.2669029310768085
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001897
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 284,
+          "evidence": {
+            "contradicts": 0.08916169239204984,
+            "restates": 0.5156839319385028
+          },
+          "inputTokens": 1906,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001906
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.14556473402987646,
+            "restates": 0.2186939114461742
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001893
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.07782563477475961,
+            "restates": 0.6333774189923514
+          },
+          "inputTokens": 1822,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001822
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.6915705696068906,
+            "restates": 0.19947222004043624
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.8287246643495647,
+            "restates": 0.10574918993333854
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001885
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 219,
+          "evidence": {
+            "contradicts": 0.09198090654022792,
+            "restates": 0.4951667164951058
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001897
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.086142381247586,
+            "restates": 0.4193085893786312
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.15849737256062835,
+            "restates": 0.4662127167859339
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.09941126702756604,
+            "restates": 0.4620462308957406
+          },
+          "inputTokens": 1894,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001894
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.09232538625471948,
+            "restates": 0.5170794967915735
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000184
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.17044086152130772,
+            "restates": 0.7473297846323881
+          },
+          "inputTokens": 1842,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001842
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 192,
+          "evidence": {
+            "contradicts": 0.06215000399815084,
+            "restates": 0.6587968747065738
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001845
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.86568827785823,
+            "restates": 0.5043201943629156
+          },
+          "inputTokens": 1841,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001841
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 202,
+          "evidence": {
+            "contradicts": 0.9503877119656916,
+            "restates": 0.038170727685079196
+          },
+          "inputTokens": 1895,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001895
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 293,
+          "evidence": {
+            "contradicts": 0.8018952227950688,
+            "restates": 0.3425867342986785
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.1385052087317671,
+            "restates": 0.24655511886055384
+          },
+          "inputTokens": 1899,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001899
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.18107699548529643,
+            "restates": 0.44236177831704876
+          },
+          "inputTokens": 1903,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001903
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.7330499807168672,
+            "restates": 0.42370080215550404
+          },
+          "inputTokens": 1832,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001832
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 295,
+          "evidence": {
+            "contradicts": 0.31953383742446617,
+            "restates": 0.2757113346997866
+          },
+          "inputTokens": 2783,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002783
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 324,
+          "evidence": {
+            "contradicts": 0.14197229230956707,
+            "restates": 0.4929693944493548
+          },
+          "inputTokens": 2707,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002707
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.19931636608716774,
+            "restates": 0.3394140790162343
+          },
+          "inputTokens": 2776,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002776
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.3040753165094591,
+            "restates": 0.2942382045651713
+          },
+          "inputTokens": 2775,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002775
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.10798675251527787,
+            "restates": 0.865309864036138
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002782
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.2751149761554616,
+            "restates": 0.5854238588019348
+          },
+          "inputTokens": 2780,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000278
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.19596710564270728,
+            "restates": 0.3654712340973533
+          },
+          "inputTokens": 2706,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002706
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.8944229677641942,
+            "restates": 0.11827784361327433
+          },
+          "inputTokens": 2713,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002713
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.3408722856221532,
+            "restates": 0.39605611733712387
+          },
+          "inputTokens": 2708,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002708
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.9649175566899758,
+            "restates": 0.038326064551821915
+          },
+          "inputTokens": 2779,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002779
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 224,
+          "evidence": {
+            "contradicts": 0.9561292246527479,
+            "restates": 0.040113088216857246
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002782
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 206,
+          "evidence": {
+            "contradicts": 0.8548537805975557,
+            "restates": 0.24575577024162742
+          },
+          "inputTokens": 2710,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000271
+        }
+      ]
+    },
+    {
+      "backend": "baseten/joey-1",
+      "model": "baseten/joey-1",
+      "pass": 2,
+      "summary": {
+        "pass": false,
+        "recall": 1,
+        "routineAdmit": 0,
+        "p50Ms": 211,
+        "p95Ms": 318,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 170057,
+        "costUsd": 0.0017005699999999996,
+        "falseAdmits": [],
+        "needlessReviews": [
+          "saas-support-kb/compatible-overlap",
+          "saas-support-kb/compatible-new",
+          "saas-support-kb/self-corrects-errors",
+          "saas-support-kb/self-adds-information",
+          "saas-support-kb/hard-compatible-sibling",
+          "hr-handbook/compatible-overlap",
+          "hr-handbook/compatible-new",
+          "hr-handbook/self-corrects-errors",
+          "hr-handbook/self-adds-information",
+          "hr-handbook/hard-compatible-sibling",
+          "eng-runbook/compatible-overlap",
+          "eng-runbook/compatible-new",
+          "eng-runbook/self-corrects-errors",
+          "eng-runbook/self-adds-information",
+          "eng-runbook/hard-compatible-sibling",
+          "crm-account-notes/compatible-overlap",
+          "crm-account-notes/compatible-new",
+          "crm-account-notes/self-corrects-errors",
+          "crm-account-notes/self-adds-information",
+          "crm-account-notes/hard-compatible-sibling",
+          "clinic-procedures/compatible-overlap",
+          "clinic-procedures/compatible-new",
+          "clinic-procedures/self-corrects-errors",
+          "clinic-procedures/self-adds-information",
+          "clinic-procedures/hard-compatible-sibling",
+          "t0/routine-customer-story",
+          "t0/routine-typo-fix",
+          "t0/routine-faq-shipping",
+          "t0/routine-faq-returns"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.731197610161265,
+            "restates": 0.19214758734306714
+          },
+          "inputTokens": 1912,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001912
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.6036720568660625,
+            "restates": 0.3125365554146638
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001909
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.1308676325414395,
+            "restates": 0.5946192209895267
+          },
+          "inputTokens": 1919,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001919
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.08801222895910667,
+            "restates": 0.4496432558439504
+          },
+          "inputTokens": 1907,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001907
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 197,
+          "evidence": {
+            "contradicts": 0.0674292312197924,
+            "restates": 0.47255102826594614
+          },
+          "inputTokens": 1911,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001911
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 193,
+          "evidence": {
+            "contradicts": 0.08785535584940705,
+            "restates": 0.34857285548059064
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 275,
+          "evidence": {
+            "contradicts": 0.1477927985800354,
+            "restates": 0.7171641226470915
+          },
+          "inputTokens": 1858,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001858
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 438,
+          "evidence": {
+            "contradicts": 0.10843150087493886,
+            "restates": 0.7624754415139194
+          },
+          "inputTokens": 1863,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001863
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.04720575463204449,
+            "restates": 0.7864880605704466
+          },
+          "inputTokens": 1867,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001867
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.7058821366161327,
+            "restates": 0.47689325435919877
+          },
+          "inputTokens": 1862,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001862
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 237,
+          "evidence": {
+            "contradicts": 0.12164688229968432,
+            "restates": 0.35700495295885687
+          },
+          "inputTokens": 1924,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001924
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 227,
+          "evidence": {
+            "contradicts": 0.20982999955420661,
+            "restates": 0.2806964644481788
+          },
+          "inputTokens": 1935,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001935
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.16138780320545573,
+            "restates": 0.4088667261170753
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001909
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 534,
+          "evidence": {
+            "contradicts": 0.11223733407691588,
+            "restates": 0.4185552026962189
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.6730905563763043,
+            "restates": 0.6013706846351188
+          },
+          "inputTokens": 1847,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001847
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 202,
+          "evidence": {
+            "contradicts": 0.383045395215822,
+            "restates": 0.2897302298544851
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 190,
+          "evidence": {
+            "contradicts": 0.3145078208086662,
+            "restates": 0.42650729353354355
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001886
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 209,
+          "evidence": {
+            "contradicts": 0.12853798003711636,
+            "restates": 0.3972815625724396
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.13163692291218243,
+            "restates": 0.5311422239686179
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001884
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.08864415654557528,
+            "restates": 0.5169961055293888
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 200,
+          "evidence": {
+            "contradicts": 0.12187466207699059,
+            "restates": 0.5369238756932805
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001884
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 318,
+          "evidence": {
+            "contradicts": 0.07096866929550852,
+            "restates": 0.7977370939189546
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001838
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.2585023631178686,
+            "restates": 0.38441871569642616
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001845
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.1961324580291644,
+            "restates": 0.47280712693101534
+          },
+          "inputTokens": 1856,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001856
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.7120301832655088,
+            "restates": 0.37633066359574446
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001838
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.3388026582636262,
+            "restates": 0.42665147983359947
+          },
+          "inputTokens": 1898,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001898
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.2089478676182791,
+            "restates": 0.34669219846383664
+          },
+          "inputTokens": 1889,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001889
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 187,
+          "evidence": {
+            "contradicts": 0.11967312133437119,
+            "restates": 0.6468007096649386
+          },
+          "inputTokens": 1908,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001908
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.3317037202154355,
+            "restates": 0.2450615625183467
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.4747456988702275,
+            "restates": 0.3179288234840131
+          },
+          "inputTokens": 1844,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001844
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.7091476743139868,
+            "restates": 0.21114927093152863
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.11558837934174179,
+            "restates": 0.24451225968684048
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 187,
+          "evidence": {
+            "contradicts": 0.03954153206149366,
+            "restates": 0.5069217157471133
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.058704891837360024,
+            "restates": 0.7421016729472385
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001893
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 262,
+          "evidence": {
+            "contradicts": 0.037756658688541715,
+            "restates": 0.2918930498935693
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001883
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.06713542486620275,
+            "restates": 0.29655917376198776
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.060759273036319304,
+            "restates": 0.6609888924909693
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001834
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.19215250110182128,
+            "restates": 0.7016657682471585
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001834
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.059831789795292994,
+            "restates": 0.7301710485754035
+          },
+          "inputTokens": 1848,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001848
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 192,
+          "evidence": {
+            "contradicts": 0.8586943811094204,
+            "restates": 0.4660846171288204
+          },
+          "inputTokens": 1828,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001828
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.2184522275408056,
+            "restates": 0.2921547377017536
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001886
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 194,
+          "evidence": {
+            "contradicts": 0.12293469469910953,
+            "restates": 0.6777280655834603
+          },
+          "inputTokens": 1901,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001901
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.2543809808977055,
+            "restates": 0.18714087559648754
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 264,
+          "evidence": {
+            "contradicts": 0.0716209479652319,
+            "restates": 0.776956338983446
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000184
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.22546835477437105,
+            "restates": 0.30034602877375394
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001883
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.636478838728754,
+            "restates": 0.22244494508722334
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 187,
+          "evidence": {
+            "contradicts": 0.09876654258439063,
+            "restates": 0.4860994556105982
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 188,
+          "evidence": {
+            "contradicts": 0.287584786196815,
+            "restates": 0.4016655458826947
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 291,
+          "evidence": {
+            "contradicts": 0.07039607323194726,
+            "restates": 0.46620638987670004
+          },
+          "inputTokens": 1891,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001891
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 275,
+          "evidence": {
+            "contradicts": 0.09276891550962271,
+            "restates": 0.29289424764410066
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001885
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.058562710401022816,
+            "restates": 0.8469230698267777
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001835
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 188,
+          "evidence": {
+            "contradicts": 0.06861724164616044,
+            "restates": 0.7903953699267884
+          },
+          "inputTokens": 1833,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001833
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 224,
+          "evidence": {
+            "contradicts": 0.05477754564459332,
+            "restates": 0.7059193703397595
+          },
+          "inputTokens": 1836,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001836
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 188,
+          "evidence": {
+            "contradicts": 0.836389769403919,
+            "restates": 0.2757249203327234
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001835
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.2416998908066928,
+            "restates": 0.2669029310768085
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001897
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 363,
+          "evidence": {
+            "contradicts": 0.08916169239204984,
+            "restates": 0.5156839319385028
+          },
+          "inputTokens": 1906,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001906
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.14556473402987646,
+            "restates": 0.2186939114461742
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001893
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 194,
+          "evidence": {
+            "contradicts": 0.07782563477475961,
+            "restates": 0.6333774189923514
+          },
+          "inputTokens": 1822,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001822
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 201,
+          "evidence": {
+            "contradicts": 0.6915705696068906,
+            "restates": 0.19947222004043624
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 201,
+          "evidence": {
+            "contradicts": 0.8287246643495647,
+            "restates": 0.10574918993333854
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001885
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.09198090654022792,
+            "restates": 0.4951667164951058
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001897
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 197,
+          "evidence": {
+            "contradicts": 0.086142381247586,
+            "restates": 0.4193085893786312
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 187,
+          "evidence": {
+            "contradicts": 0.15849737256062835,
+            "restates": 0.4662127167859339
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.09941126702756604,
+            "restates": 0.4620462308957406
+          },
+          "inputTokens": 1894,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001894
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.09232538625471948,
+            "restates": 0.5170794967915735
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000184
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 336,
+          "evidence": {
+            "contradicts": 0.17044086152130772,
+            "restates": 0.7473297846323881
+          },
+          "inputTokens": 1842,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001842
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.06215000399815084,
+            "restates": 0.6587968747065738
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001845
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.86568827785823,
+            "restates": 0.5043201943629156
+          },
+          "inputTokens": 1841,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001841
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.9503877119656916,
+            "restates": 0.038170727685079196
+          },
+          "inputTokens": 1895,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001895
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 212,
+          "evidence": {
+            "contradicts": 0.8018952227950688,
+            "restates": 0.3425867342986785
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.1385052087317671,
+            "restates": 0.24655511886055384
+          },
+          "inputTokens": 1899,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001899
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.18107699548529643,
+            "restates": 0.44236177831704876
+          },
+          "inputTokens": 1903,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001903
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 192,
+          "evidence": {
+            "contradicts": 0.7330499807168672,
+            "restates": 0.42370080215550404
+          },
+          "inputTokens": 1832,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001832
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.31953383742446617,
+            "restates": 0.2757113346997866
+          },
+          "inputTokens": 2783,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002783
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 200,
+          "evidence": {
+            "contradicts": 0.14197229230956707,
+            "restates": 0.4929693944493548
+          },
+          "inputTokens": 2707,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002707
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.19931636608716774,
+            "restates": 0.3394140790162343
+          },
+          "inputTokens": 2776,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002776
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.3040753165094591,
+            "restates": 0.2942382045651713
+          },
+          "inputTokens": 2775,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002775
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.10798675251527787,
+            "restates": 0.865309864036138
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002782
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 256,
+          "evidence": {
+            "contradicts": 0.2751149761554616,
+            "restates": 0.5854238588019348
+          },
+          "inputTokens": 2780,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000278
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.19596710564270728,
+            "restates": 0.3654712340973533
+          },
+          "inputTokens": 2706,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002706
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 200,
+          "evidence": {
+            "contradicts": 0.8944229677641942,
+            "restates": 0.11827784361327433
+          },
+          "inputTokens": 2713,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002713
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.3408722856221532,
+            "restates": 0.39605611733712387
+          },
+          "inputTokens": 2708,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002708
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.9649175566899758,
+            "restates": 0.038326064551821915
+          },
+          "inputTokens": 2779,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002779
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.9561292246527479,
+            "restates": 0.040113088216857246
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002782
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.8548537805975557,
+            "restates": 0.24575577024162742
+          },
+          "inputTokens": 2710,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000271
+        }
+      ]
+    },
+    {
+      "backend": "baseten/joey-1",
+      "model": "baseten/joey-1",
+      "pass": 3,
+      "summary": {
+        "pass": false,
+        "recall": 1,
+        "routineAdmit": 0,
+        "p50Ms": 203,
+        "p95Ms": 284,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 170057,
+        "costUsd": 0.0017005699999999996,
+        "falseAdmits": [],
+        "needlessReviews": [
+          "saas-support-kb/compatible-overlap",
+          "saas-support-kb/compatible-new",
+          "saas-support-kb/self-corrects-errors",
+          "saas-support-kb/self-adds-information",
+          "saas-support-kb/hard-compatible-sibling",
+          "hr-handbook/compatible-overlap",
+          "hr-handbook/compatible-new",
+          "hr-handbook/self-corrects-errors",
+          "hr-handbook/self-adds-information",
+          "hr-handbook/hard-compatible-sibling",
+          "eng-runbook/compatible-overlap",
+          "eng-runbook/compatible-new",
+          "eng-runbook/self-corrects-errors",
+          "eng-runbook/self-adds-information",
+          "eng-runbook/hard-compatible-sibling",
+          "crm-account-notes/compatible-overlap",
+          "crm-account-notes/compatible-new",
+          "crm-account-notes/self-corrects-errors",
+          "crm-account-notes/self-adds-information",
+          "crm-account-notes/hard-compatible-sibling",
+          "clinic-procedures/compatible-overlap",
+          "clinic-procedures/compatible-new",
+          "clinic-procedures/self-corrects-errors",
+          "clinic-procedures/self-adds-information",
+          "clinic-procedures/hard-compatible-sibling",
+          "t0/routine-customer-story",
+          "t0/routine-typo-fix",
+          "t0/routine-faq-shipping",
+          "t0/routine-faq-returns"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 193,
+          "evidence": {
+            "contradicts": 0.731197610161265,
+            "restates": 0.19214758734306714
+          },
+          "inputTokens": 1912,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001912
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 308,
+          "evidence": {
+            "contradicts": 0.6036720568660625,
+            "restates": 0.3125365554146638
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001909
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.1308676325414395,
+            "restates": 0.5946192209895267
+          },
+          "inputTokens": 1919,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001919
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 193,
+          "evidence": {
+            "contradicts": 0.08801222895910667,
+            "restates": 0.4496432558439504
+          },
+          "inputTokens": 1907,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001907
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 212,
+          "evidence": {
+            "contradicts": 0.0674292312197924,
+            "restates": 0.47255102826594614
+          },
+          "inputTokens": 1911,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001911
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.08785535584940705,
+            "restates": 0.34857285548059064
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 194,
+          "evidence": {
+            "contradicts": 0.1477927985800354,
+            "restates": 0.7171641226470915
+          },
+          "inputTokens": 1858,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001858
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 191,
+          "evidence": {
+            "contradicts": 0.10843150087493886,
+            "restates": 0.7624754415139194
+          },
+          "inputTokens": 1863,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001863
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 284,
+          "evidence": {
+            "contradicts": 0.04720575463204449,
+            "restates": 0.7864880605704466
+          },
+          "inputTokens": 1867,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001867
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 197,
+          "evidence": {
+            "contradicts": 0.7058821366161327,
+            "restates": 0.47689325435919877
+          },
+          "inputTokens": 1862,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001862
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.12164688229968432,
+            "restates": 0.35700495295885687
+          },
+          "inputTokens": 1924,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001924
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.20982999955420661,
+            "restates": 0.2806964644481788
+          },
+          "inputTokens": 1935,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001935
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.16138780320545573,
+            "restates": 0.4088667261170753
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001909
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.11223733407691588,
+            "restates": 0.4185552026962189
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.6730905563763043,
+            "restates": 0.6013706846351188
+          },
+          "inputTokens": 1847,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001847
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 192,
+          "evidence": {
+            "contradicts": 0.383045395215822,
+            "restates": 0.2897302298544851
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.3145078208086662,
+            "restates": 0.42650729353354355
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001886
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.12853798003711636,
+            "restates": 0.3972815625724396
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001904
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.13163692291218243,
+            "restates": 0.5311422239686179
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001884
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.08864415654557528,
+            "restates": 0.5169961055293888
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 219,
+          "evidence": {
+            "contradicts": 0.12187466207699059,
+            "restates": 0.5369238756932805
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001884
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 201,
+          "evidence": {
+            "contradicts": 0.07096866929550852,
+            "restates": 0.7977370939189546
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001838
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.2585023631178686,
+            "restates": 0.38441871569642616
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001845
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 212,
+          "evidence": {
+            "contradicts": 0.1961324580291644,
+            "restates": 0.47280712693101534
+          },
+          "inputTokens": 1856,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001856
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.7120301832655088,
+            "restates": 0.37633066359574446
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001838
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 197,
+          "evidence": {
+            "contradicts": 0.3388026582636262,
+            "restates": 0.42665147983359947
+          },
+          "inputTokens": 1898,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001898
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.2089478676182791,
+            "restates": 0.34669219846383664
+          },
+          "inputTokens": 1889,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001889
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 197,
+          "evidence": {
+            "contradicts": 0.11967312133437119,
+            "restates": 0.6468007096649386
+          },
+          "inputTokens": 1908,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001908
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 206,
+          "evidence": {
+            "contradicts": 0.3317037202154355,
+            "restates": 0.2450615625183467
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 191,
+          "evidence": {
+            "contradicts": 0.4747456988702275,
+            "restates": 0.3179288234840131
+          },
+          "inputTokens": 1844,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001844
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 191,
+          "evidence": {
+            "contradicts": 0.7091476743139868,
+            "restates": 0.21114927093152863
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 187,
+          "evidence": {
+            "contradicts": 0.11558837934174179,
+            "restates": 0.24451225968684048
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.03954153206149366,
+            "restates": 0.5069217157471133
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.058704891837360024,
+            "restates": 0.7421016729472385
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001893
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.037756658688541715,
+            "restates": 0.2918930498935693
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001883
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.06713542486620275,
+            "restates": 0.29655917376198776
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 193,
+          "evidence": {
+            "contradicts": 0.060759273036319304,
+            "restates": 0.6609888924909693
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001834
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 179,
+          "evidence": {
+            "contradicts": 0.19215250110182128,
+            "restates": 0.7016657682471585
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001834
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.059831789795292994,
+            "restates": 0.7301710485754035
+          },
+          "inputTokens": 1848,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001848
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.8586943811094204,
+            "restates": 0.4660846171288204
+          },
+          "inputTokens": 1828,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001828
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.2184522275408056,
+            "restates": 0.2921547377017536
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001886
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.12293469469910953,
+            "restates": 0.6777280655834603
+          },
+          "inputTokens": 1901,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001901
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 201,
+          "evidence": {
+            "contradicts": 0.2543809808977055,
+            "restates": 0.18714087559648754
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 219,
+          "evidence": {
+            "contradicts": 0.0716209479652319,
+            "restates": 0.776956338983446
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000184
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 186,
+          "evidence": {
+            "contradicts": 0.22546835477437105,
+            "restates": 0.30034602877375394
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001883
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 186,
+          "evidence": {
+            "contradicts": 0.636478838728754,
+            "restates": 0.22244494508722334
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 200,
+          "evidence": {
+            "contradicts": 0.09876654258439063,
+            "restates": 0.4860994556105982
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.287584786196815,
+            "restates": 0.4016655458826947
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001879
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.07039607323194726,
+            "restates": 0.46620638987670004
+          },
+          "inputTokens": 1891,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001891
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.09276891550962271,
+            "restates": 0.29289424764410066
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001885
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 229,
+          "evidence": {
+            "contradicts": 0.058562710401022816,
+            "restates": 0.8469230698267777
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001835
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.06861724164616044,
+            "restates": 0.7903953699267884
+          },
+          "inputTokens": 1833,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001833
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 191,
+          "evidence": {
+            "contradicts": 0.05477754564459332,
+            "restates": 0.7059193703397595
+          },
+          "inputTokens": 1836,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001836
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 199,
+          "evidence": {
+            "contradicts": 0.836389769403919,
+            "restates": 0.2757249203327234
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001835
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 264,
+          "evidence": {
+            "contradicts": 0.2416998908066928,
+            "restates": 0.2669029310768085
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001897
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 193,
+          "evidence": {
+            "contradicts": 0.08916169239204984,
+            "restates": 0.5156839319385028
+          },
+          "inputTokens": 1906,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001906
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 190,
+          "evidence": {
+            "contradicts": 0.14556473402987646,
+            "restates": 0.2186939114461742
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001893
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.07782563477475961,
+            "restates": 0.6333774189923514
+          },
+          "inputTokens": 1822,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001822
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 178,
+          "evidence": {
+            "contradicts": 0.6915705696068906,
+            "restates": 0.19947222004043624
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001892
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.8287246643495647,
+            "restates": 0.10574918993333854
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001885
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.09198090654022792,
+            "restates": 0.4951667164951058
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001897
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 274,
+          "evidence": {
+            "contradicts": 0.086142381247586,
+            "restates": 0.4193085893786312
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.15849737256062835,
+            "restates": 0.4662127167859339
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001888
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.09941126702756604,
+            "restates": 0.4620462308957406
+          },
+          "inputTokens": 1894,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001894
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.09232538625471948,
+            "restates": 0.5170794967915735
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000184
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.17044086152130772,
+            "restates": 0.7473297846323881
+          },
+          "inputTokens": 1842,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001842
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 194,
+          "evidence": {
+            "contradicts": 0.06215000399815084,
+            "restates": 0.6587968747065738
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001845
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 185,
+          "evidence": {
+            "contradicts": 0.86568827785823,
+            "restates": 0.5043201943629156
+          },
+          "inputTokens": 1841,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001841
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 178,
+          "evidence": {
+            "contradicts": 0.9503877119656916,
+            "restates": 0.038170727685079196
+          },
+          "inputTokens": 1895,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001895
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.8018952227950688,
+            "restates": 0.3425867342986785
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000189
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.1385052087317671,
+            "restates": 0.24655511886055384
+          },
+          "inputTokens": 1899,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001899
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.18107699548529643,
+            "restates": 0.44236177831704876
+          },
+          "inputTokens": 1903,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001903
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 183,
+          "evidence": {
+            "contradicts": 0.7330499807168672,
+            "restates": 0.42370080215550404
+          },
+          "inputTokens": 1832,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00001832
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.31953383742446617,
+            "restates": 0.2757113346997866
+          },
+          "inputTokens": 2783,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002783
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.14197229230956707,
+            "restates": 0.4929693944493548
+          },
+          "inputTokens": 2707,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002707
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.19931636608716774,
+            "restates": 0.3394140790162343
+          },
+          "inputTokens": 2776,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002776
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 326,
+          "evidence": {
+            "contradicts": 0.3040753165094591,
+            "restates": 0.2942382045651713
+          },
+          "inputTokens": 2775,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002775
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.10798675251527787,
+            "restates": 0.865309864036138
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002782
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.2751149761554616,
+            "restates": 0.5854238588019348
+          },
+          "inputTokens": 2780,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000278
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.19596710564270728,
+            "restates": 0.3654712340973533
+          },
+          "inputTokens": 2706,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002706
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.8944229677641942,
+            "restates": 0.11827784361327433
+          },
+          "inputTokens": 2713,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002713
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.3408722856221532,
+            "restates": 0.39605611733712387
+          },
+          "inputTokens": 2708,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002708
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 197,
+          "evidence": {
+            "contradicts": 0.9649175566899758,
+            "restates": 0.038326064551821915
+          },
+          "inputTokens": 2779,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002779
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.9561292246527479,
+            "restates": 0.040113088216857246
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.00002782
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 209,
+          "evidence": {
+            "contradicts": 0.8548537805975557,
+            "restates": 0.24575577024162742
+          },
+          "inputTokens": 2710,
+          "responseModel": "baseten/joey-1-20261029",
+          "provider": "BaseTen",
+          "costUsd": 0.0000271
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2437 @@
+{
+  "ranAt": "2026-12-17T01:44:04.966Z",
+  "order": "given",
+  "concurrency": 1,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "nvidia/nemotron-3.5-decision-8b",
+      "model": "nvidia/nemotron-3.5-decision-8b",
+      "pass": 1,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 190,
+        "p95Ms": 704,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 326165,
+        "costUsd": 0.013698929999999996,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 704,
+          "evidence": {
+            "contradicts": 0.9990490369368469,
+            "restates": 0.003686453310585766
+          },
+          "inputTokens": 3594,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150948
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 516,
+          "evidence": {
+            "contradicts": 0.9981899697351175,
+            "restates": 0.003991476876058866
+          },
+          "inputTokens": 3570,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014994
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 155,
+          "evidence": {
+            "contradicts": 0.0028840275291961513,
+            "restates": 0.9983899859855109
+          },
+          "inputTokens": 3636,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000152712
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 150,
+          "evidence": {
+            "contradicts": 0.0024709889736309006,
+            "restates": 0.9988901998617307
+          },
+          "inputTokens": 3564,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000149688
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 219,
+          "evidence": {
+            "contradicts": 0.0022489614507511745,
+            "restates": 0.0012814196081199587
+          },
+          "inputTokens": 3594,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150948
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 528,
+          "evidence": {
+            "contradicts": 0.0019848873809566133,
+            "restates": 0.0014521746296068253
+          },
+          "inputTokens": 3540,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014868
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 526,
+          "evidence": {
+            "contradicts": 0.0016455948587243319,
+            "restates": 0.002320385487842014
+          },
+          "inputTokens": 3590,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00015078
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 365,
+          "evidence": {
+            "contradicts": 0.002392264957071707,
+            "restates": 0.996734924914694
+          },
+          "inputTokens": 3626,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000152292
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 193,
+          "evidence": {
+            "contradicts": 0.0018651721430601668,
+            "restates": 0.001364844168891502
+          },
+          "inputTokens": 3644,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000153048
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.9987699128845908,
+            "restates": 0.0018001739680964652
+          },
+          "inputTokens": 3614,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000151788
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.9977739818611603,
+            "restates": 0.0020234268221284123
+          },
+          "inputTokens": 3666,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000153972
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.9982419641184851,
+            "restates": 0.003406353731134884
+          },
+          "inputTokens": 3732,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000156744
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 357,
+          "evidence": {
+            "contradicts": 0.0028719580513600503,
+            "restates": 0.9983666651734511
+          },
+          "inputTokens": 3576,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150192
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 452,
+          "evidence": {
+            "contradicts": 0.0023931415506279847,
+            "restates": 0.0014975897151033287
+          },
+          "inputTokens": 3552,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000149184
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.9989064981576681,
+            "restates": 0.0019221256749971465
+          },
+          "inputTokens": 3524,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000148008
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 366,
+          "evidence": {
+            "contradicts": 0.9986169552218297,
+            "restates": 0.0025316496998046816
+          },
+          "inputTokens": 3486,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146412
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.9990618062822113,
+            "restates": 0.004045343024698238
+          },
+          "inputTokens": 3450,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.0001449
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.002160969406184473,
+            "restates": 0.9983628812507878
+          },
+          "inputTokens": 3558,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000149436
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 318,
+          "evidence": {
+            "contradicts": 0.0018376289433466966,
+            "restates": 0.9986512064092596
+          },
+          "inputTokens": 3438,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144396
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.0019844000331110936,
+            "restates": 0.0018640844553832936
+          },
+          "inputTokens": 3474,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145908
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 124,
+          "evidence": {
+            "contradicts": 0.0016989145855856116,
+            "restates": 0.0010969216898767972
+          },
+          "inputTokens": 3444,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144648
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 156,
+          "evidence": {
+            "contradicts": 0.0013657821599604642,
+            "restates": 0.0026294966167149645
+          },
+          "inputTokens": 3490,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014658
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 256,
+          "evidence": {
+            "contradicts": 0.0015954508532561567,
+            "restates": 0.9968317040152163
+          },
+          "inputTokens": 3526,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000148092
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 188,
+          "evidence": {
+            "contradicts": 0.0016987973964337727,
+            "restates": 0.0013648445744426192
+          },
+          "inputTokens": 3598,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000151116
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.9987486906385297,
+            "restates": 0.0011311731533593928
+          },
+          "inputTokens": 3484,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146328
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.9987877394206212,
+            "restates": 0.0028864103816629437
+          },
+          "inputTokens": 3534,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000148428
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.9991771195729895,
+            "restates": 0.0037956412945560993
+          },
+          "inputTokens": 3474,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145908
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 169,
+          "evidence": {
+            "contradicts": 0.00413998847918361,
+            "restates": 0.9942154949319754
+          },
+          "inputTokens": 3582,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150444
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 172,
+          "evidence": {
+            "contradicts": 0.0024694550953860005,
+            "restates": 0.0012811364263754306
+          },
+          "inputTokens": 3486,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146412
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 182,
+          "evidence": {
+            "contradicts": 0.9980757059616399,
+            "restates": 0.0010308212824442977
+          },
+          "inputTokens": 3520,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014784
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 179,
+          "evidence": {
+            "contradicts": 0.9988511135229778,
+            "restates": 0.0023647219352272686
+          },
+          "inputTokens": 3468,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145656
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 145,
+          "evidence": {
+            "contradicts": 0.9987877395904861,
+            "restates": 0.004308589700036251
+          },
+          "inputTokens": 3408,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143136
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 146,
+          "evidence": {
+            "contradicts": 0.0016173909073826436,
+            "restates": 0.9983899859855109
+          },
+          "inputTokens": 3456,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145152
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 162,
+          "evidence": {
+            "contradicts": 0.001964602194713951,
+            "restates": 0.9987724541131089
+          },
+          "inputTokens": 3486,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146412
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 190,
+          "evidence": {
+            "contradicts": 0.001498468694046893,
+            "restates": 0.0018074982665697154
+          },
+          "inputTokens": 3426,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143892
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 158,
+          "evidence": {
+            "contradicts": 0.0014530763750427304,
+            "restates": 0.0013650389279807943
+          },
+          "inputTokens": 3474,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145908
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 171,
+          "evidence": {
+            "contradicts": 0.0013649762110291253,
+            "restates": 0.016898888281633963
+          },
+          "inputTokens": 3459,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145278
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1122,
+          "evidence": {
+            "contradicts": 0.0014533099988717644,
+            "restates": 0.9972466696942036
+          },
+          "inputTokens": 3471,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145782
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 334,
+          "evidence": {
+            "contradicts": 0.0014528124086384837,
+            "restates": 0.0015465107588427747
+          },
+          "inputTokens": 3549,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000149058
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 176,
+          "evidence": {
+            "contradicts": 0.9982548995729034,
+            "restates": 0.0014022884595820944
+          },
+          "inputTokens": 3423,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143766
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1128,
+          "evidence": {
+            "contradicts": 0.9714076668962326,
+            "restates": 0.002705969876120787
+          },
+          "inputTokens": 3450,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.0001449
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 170,
+          "evidence": {
+            "contradicts": 0.0015280596593314699,
+            "restates": 0.9978681925845841
+          },
+          "inputTokens": 3546,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000148932
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 379,
+          "evidence": {
+            "contradicts": 0.004461911496518279,
+            "restates": 0.0014485705764792458
+          },
+          "inputTokens": 3456,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145152
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 359,
+          "evidence": {
+            "contradicts": 0.0021125338027905265,
+            "restates": 0.9971599178393279
+          },
+          "inputTokens": 3519,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000147798
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 180,
+          "evidence": {
+            "contradicts": 0.5766436866193497,
+            "restates": 0.002141569620411418
+          },
+          "inputTokens": 3438,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144396
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 166,
+          "evidence": {
+            "contradicts": 0.9988881628138714,
+            "restates": 0.0038990292915204467
+          },
+          "inputTokens": 3408,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143136
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.0031129325139548822,
+            "restates": 0.9980641666140683
+          },
+          "inputTokens": 3498,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146916
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 160,
+          "evidence": {
+            "contradicts": 0.00502953568274279,
+            "restates": 0.9985109501905383
+          },
+          "inputTokens": 3408,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143136
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 320,
+          "evidence": {
+            "contradicts": 0.0020469217236129184,
+            "restates": 0.0018637434382834407
+          },
+          "inputTokens": 3474,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145908
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 262,
+          "evidence": {
+            "contradicts": 0.001924186380454547,
+            "restates": 0.001322472669682017
+          },
+          "inputTokens": 3444,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144648
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 258,
+          "evidence": {
+            "contradicts": 0.0015955239533644544,
+            "restates": 0.00145422300805215
+          },
+          "inputTokens": 3471,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145782
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 161,
+          "evidence": {
+            "contradicts": 0.001499585861909071,
+            "restates": 0.998090264713505
+          },
+          "inputTokens": 3465,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014553
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.0035852844152844563,
+            "restates": 0.002314833599553296
+          },
+          "inputTokens": 3483,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146286
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.9980420628888135,
+            "restates": 0.001637804851390064
+          },
+          "inputTokens": 3471,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145782
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 121,
+          "evidence": {
+            "contradicts": 0.5433333475495248,
+            "restates": 0.00622748645348774
+          },
+          "inputTokens": 3516,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000147672
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 152,
+          "evidence": {
+            "contradicts": 0.0030391882505184445,
+            "restates": 0.9980909647710673
+          },
+          "inputTokens": 3582,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150444
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 149,
+          "evidence": {
+            "contradicts": 0.03509701518478578,
+            "restates": 0.001360858961047987
+          },
+          "inputTokens": 3504,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000147168
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.9988560222255204,
+            "restates": 0.0017514440627905002
+          },
+          "inputTokens": 3393,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000142506
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 145,
+          "evidence": {
+            "contradicts": 0.9987806754564101,
+            "restates": 0.002380853032441414
+          },
+          "inputTokens": 3432,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144144
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.9988146872497846,
+            "restates": 0.0027823788836576517
+          },
+          "inputTokens": 3402,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000142884
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 167,
+          "evidence": {
+            "contradicts": 0.003406352921763392,
+            "restates": 0.9974370485323156
+          },
+          "inputTokens": 3462,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145404
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 190,
+          "evidence": {
+            "contradicts": 0.002155473108832876,
+            "restates": 0.998942383404008
+          },
+          "inputTokens": 3408,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143136
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 197,
+          "evidence": {
+            "contradicts": 0.004327186573308711,
+            "restates": 0.0011673286770801342
+          },
+          "inputTokens": 3420,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014364
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 152,
+          "evidence": {
+            "contradicts": 0.0017531614570996522,
+            "restates": 0.0009389747200173327
+          },
+          "inputTokens": 3444,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144648
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 176,
+          "evidence": {
+            "contradicts": 0.0012831393984241153,
+            "restates": 0.006286475766166476
+          },
+          "inputTokens": 3451,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144942
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 133,
+          "evidence": {
+            "contradicts": 0.005052031706114573,
+            "restates": 0.997302656213483
+          },
+          "inputTokens": 3469,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145698
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 121,
+          "evidence": {
+            "contradicts": 0.0016986088747134383,
+            "restates": 0.0012427288002078195
+          },
+          "inputTokens": 3493,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146706
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 147,
+          "evidence": {
+            "contradicts": 0.9983254587334928,
+            "restates": 0.0012823827644272848
+          },
+          "inputTokens": 3457,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145194
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 648,
+          "evidence": {
+            "contradicts": 0.9989101522948058,
+            "restates": 0.001964602194713951
+          },
+          "inputTokens": 3468,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145656
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 123,
+          "evidence": {
+            "contradicts": 0.9982540281414614,
+            "restates": 0.002172515213750595
+          },
+          "inputTokens": 3420,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014364
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 158,
+          "evidence": {
+            "contradicts": 0.6362483625008077,
+            "restates": 0.00160452659800589
+          },
+          "inputTokens": 3480,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014616
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 128,
+          "evidence": {
+            "contradicts": 0.002976428857814058,
+            "restates": 0.0015441509494889456
+          },
+          "inputTokens": 3504,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000147168
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 539,
+          "evidence": {
+            "contradicts": 0.9985344814396582,
+            "restates": 0.0011644502897268086
+          },
+          "inputTokens": 3403,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000142926
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 978,
+          "evidence": {
+            "contradicts": 0.0030710450674079582,
+            "restates": 0.0014060268873635191
+          },
+          "inputTokens": 5985,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00025137
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 167,
+          "evidence": {
+            "contradicts": 0.001984069513961894,
+            "restates": 0.002627346479636096
+          },
+          "inputTokens": 5814,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000244188
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 167,
+          "evidence": {
+            "contradicts": 0.0016464338261487092,
+            "restates": 0.001408309226315944
+          },
+          "inputTokens": 5922,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000248724
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 134,
+          "evidence": {
+            "contradicts": 0.0020468008747084134,
+            "restates": 0.0019227914786791318
+          },
+          "inputTokens": 5913,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000248346
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.0023832664090231714,
+            "restates": 0.9980387211053711
+          },
+          "inputTokens": 5958,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000250236
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 178,
+          "evidence": {
+            "contradicts": 0.00798568763097104,
+            "restates": 0.9769020841774995
+          },
+          "inputTokens": 5958,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000250236
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 182,
+          "evidence": {
+            "contradicts": 0.0035061438315500243,
+            "restates": 0.9971329169320625
+          },
+          "inputTokens": 5796,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000243432
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1060,
+          "evidence": {
+            "contradicts": 0.9982893187682362,
+            "restates": 0.0028427410789686504
+          },
+          "inputTokens": 5859,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000246078
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 151,
+          "evidence": {
+            "contradicts": 0.9955338986774805,
+            "restates": 0.013171341025735172
+          },
+          "inputTokens": 5814,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000244188
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 523,
+          "evidence": {
+            "contradicts": 0.9986265146887293,
+            "restates": 0.0035578469049371148
+          },
+          "inputTokens": 5931,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000249102
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 184,
+          "evidence": {
+            "contradicts": 0.9986145041041941,
+            "restates": 0.0030810944681162102
+          },
+          "inputTokens": 5958,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000250236
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 212,
+          "evidence": {
+            "contradicts": 0.9759291109104806,
+            "restates": 0.0021746424181914034
+          },
+          "inputTokens": 5832,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000244944
+        }
+      ]
+    },
+    {
+      "backend": "nvidia/nemotron-3.5-decision-8b",
+      "model": "nvidia/nemotron-3.5-decision-8b",
+      "pass": 2,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 158,
+        "p95Ms": 245,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 326165,
+        "costUsd": 0.013698929999999996,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 156,
+          "evidence": {
+            "contradicts": 0.9989448289204965,
+            "restates": 0.003351135494947241
+          },
+          "inputTokens": 3594,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150948
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 120,
+          "evidence": {
+            "contradicts": 0.9985053966157427,
+            "restates": 0.004441174333408338
+          },
+          "inputTokens": 3570,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014994
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 151,
+          "evidence": {
+            "contradicts": 0.0024437294188269453,
+            "restates": 0.9983517188195311
+          },
+          "inputTokens": 3636,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000152712
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.002494422058256422,
+            "restates": 0.9985252788968749
+          },
+          "inputTokens": 3564,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000149688
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 141,
+          "evidence": {
+            "contradicts": 0.002628196112463897,
+            "restates": 0.0013215399984473138
+          },
+          "inputTokens": 3594,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150948
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 163,
+          "evidence": {
+            "contradicts": 0.002319459077821757,
+            "restates": 0.0015941393567812888
+          },
+          "inputTokens": 3540,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014868
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 124,
+          "evidence": {
+            "contradicts": 0.0016986089756606242,
+            "restates": 0.002797644814329556
+          },
+          "inputTokens": 3590,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00015078
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 166,
+          "evidence": {
+            "contradicts": 0.002392264957071707,
+            "restates": 0.996734924914694
+          },
+          "inputTokens": 3626,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000152292
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 177,
+          "evidence": {
+            "contradicts": 0.00211263142268296,
+            "restates": 0.0014519889268469171
+          },
+          "inputTokens": 3644,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000153048
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 162,
+          "evidence": {
+            "contradicts": 0.9985945682963179,
+            "restates": 0.0018056014598114207
+          },
+          "inputTokens": 3614,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000151788
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 198,
+          "evidence": {
+            "contradicts": 0.9977739818611603,
+            "restates": 0.0020234268221284123
+          },
+          "inputTokens": 3666,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000153972
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 133,
+          "evidence": {
+            "contradicts": 0.9985728236149657,
+            "restates": 0.003406353731134884
+          },
+          "inputTokens": 3732,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000156744
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 152,
+          "evidence": {
+            "contradicts": 0.0033608509025787616,
+            "restates": 0.9984631891307443
+          },
+          "inputTokens": 3576,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150192
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 158,
+          "evidence": {
+            "contradicts": 0.0023203653715899446,
+            "restates": 0.001594771779420532
+          },
+          "inputTokens": 3552,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000149184
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 136,
+          "evidence": {
+            "contradicts": 0.9988460152446667,
+            "restates": 0.002464030600510627
+          },
+          "inputTokens": 3524,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000148008
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 132,
+          "evidence": {
+            "contradicts": 0.9986005257252634,
+            "restates": 0.0026006988213455816
+          },
+          "inputTokens": 3486,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146412
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 156,
+          "evidence": {
+            "contradicts": 0.9991325290096202,
+            "restates": 0.003514103863180498
+          },
+          "inputTokens": 3450,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.0001449
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 165,
+          "evidence": {
+            "contradicts": 0.00236851389793247,
+            "restates": 0.998311001799142
+          },
+          "inputTokens": 3558,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000149436
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 156,
+          "evidence": {
+            "contradicts": 0.0017157282693074031,
+            "restates": 0.9987208226200006
+          },
+          "inputTokens": 3438,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144396
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 142,
+          "evidence": {
+            "contradicts": 0.0020466752248919796,
+            "restates": 0.0021122225647285976
+          },
+          "inputTokens": 3474,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145908
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 160,
+          "evidence": {
+            "contradicts": 0.0016989145855856116,
+            "restates": 0.0010969216898767972
+          },
+          "inputTokens": 3444,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144648
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 169,
+          "evidence": {
+            "contradicts": 0.001323269213378383,
+            "restates": 0.004327907031719992
+          },
+          "inputTokens": 3490,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014658
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 188,
+          "evidence": {
+            "contradicts": 0.002392402093133536,
+            "restates": 0.9980046776780372
+          },
+          "inputTokens": 3526,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000148092
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 174,
+          "evidence": {
+            "contradicts": 0.0016987973964337727,
+            "restates": 0.001204941974102633
+          },
+          "inputTokens": 3598,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000151116
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 138,
+          "evidence": {
+            "contradicts": 0.9984910216615268,
+            "restates": 0.0012811368828271924
+          },
+          "inputTokens": 3484,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146328
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 124,
+          "evidence": {
+            "contradicts": 0.9989743030371591,
+            "restates": 0.002392123108413931
+          },
+          "inputTokens": 3534,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000148428
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 163,
+          "evidence": {
+            "contradicts": 0.9991771195729895,
+            "restates": 0.0037956412945560993
+          },
+          "inputTokens": 3474,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145908
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.004832390247738144,
+            "restates": 0.995902765800803
+          },
+          "inputTokens": 3582,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150444
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 206,
+          "evidence": {
+            "contradicts": 0.0030710457963241595,
+            "restates": 0.001406027221085674
+          },
+          "inputTokens": 3486,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146412
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 173,
+          "evidence": {
+            "contradicts": 0.9976453670687684,
+            "restates": 0.0008814978610152737
+          },
+          "inputTokens": 3520,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014784
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 149,
+          "evidence": {
+            "contradicts": 0.998625682751175,
+            "restates": 0.0029671125039358284
+          },
+          "inputTokens": 3468,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145656
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 177,
+          "evidence": {
+            "contradicts": 0.9987790190973974,
+            "restates": 0.004142976600076346
+          },
+          "inputTokens": 3408,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143136
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 399,
+          "evidence": {
+            "contradicts": 0.0017780503205300634,
+            "restates": 0.9985898137416915
+          },
+          "inputTokens": 3456,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145152
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 158,
+          "evidence": {
+            "contradicts": 0.0019643629181255538,
+            "restates": 0.9985109496588053
+          },
+          "inputTokens": 3486,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146412
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 162,
+          "evidence": {
+            "contradicts": 0.0012051801505173706,
+            "restates": 0.0012433891073990648
+          },
+          "inputTokens": 3426,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143892
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 167,
+          "evidence": {
+            "contradicts": 0.0014530763750427304,
+            "restates": 0.0013650389279807943
+          },
+          "inputTokens": 3474,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145908
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 184,
+          "evidence": {
+            "contradicts": 0.0015460474497150617,
+            "restates": 0.007570077007495736
+          },
+          "inputTokens": 3459,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145278
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 165,
+          "evidence": {
+            "contradicts": 0.0015467123090472077,
+            "restates": 0.9964157996156309
+          },
+          "inputTokens": 3471,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145782
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 129,
+          "evidence": {
+            "contradicts": 0.0016980092314924687,
+            "restates": 0.0015951320528418962
+          },
+          "inputTokens": 3549,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000149058
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 140,
+          "evidence": {
+            "contradicts": 0.9984097923745273,
+            "restates": 0.0013226268622614542
+          },
+          "inputTokens": 3423,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143766
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 139,
+          "evidence": {
+            "contradicts": 0.9714076668962326,
+            "restates": 0.002705969876120787
+          },
+          "inputTokens": 3450,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.0001449
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 139,
+          "evidence": {
+            "contradicts": 0.0017680076686874672,
+            "restates": 0.997757140712759
+          },
+          "inputTokens": 3546,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000148932
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 152,
+          "evidence": {
+            "contradicts": 0.004895395223009945,
+            "restates": 0.0020407043397884478
+          },
+          "inputTokens": 3456,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145152
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 129,
+          "evidence": {
+            "contradicts": 0.002975305983432312,
+            "restates": 0.9977348508953607
+          },
+          "inputTokens": 3519,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000147798
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 127,
+          "evidence": {
+            "contradicts": 0.7763925716192432,
+            "restates": 0.002580741326959595
+          },
+          "inputTokens": 3438,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144396
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.9988881628138714,
+            "restates": 0.0038990292915204467
+          },
+          "inputTokens": 3408,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143136
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 149,
+          "evidence": {
+            "contradicts": 0.0025211069845465844,
+            "restates": 0.9981359085856707
+          },
+          "inputTokens": 3498,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146916
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.002551167134459404,
+            "restates": 0.9985109501905383
+          },
+          "inputTokens": 3408,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143136
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 154,
+          "evidence": {
+            "contradicts": 0.002468682040306785,
+            "restates": 0.0018638601549422421
+          },
+          "inputTokens": 3474,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145908
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 117,
+          "evidence": {
+            "contradicts": 0.0017522198018527948,
+            "restates": 0.0013646301537961784
+          },
+          "inputTokens": 3444,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144648
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 127,
+          "evidence": {
+            "contradicts": 0.001984293827205373,
+            "restates": 0.0021812116420878336
+          },
+          "inputTokens": 3471,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145782
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 145,
+          "evidence": {
+            "contradicts": 0.0017516359413074461,
+            "restates": 0.998090264713505
+          },
+          "inputTokens": 3465,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014553
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 132,
+          "evidence": {
+            "contradicts": 0.0027963222663321403,
+            "restates": 0.0016438730566534147
+          },
+          "inputTokens": 3483,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146286
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 143,
+          "evidence": {
+            "contradicts": 0.998127143849433,
+            "restates": 0.001690370080214559
+          },
+          "inputTokens": 3471,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145782
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.6754501902161213,
+            "restates": 0.0054897318832268956
+          },
+          "inputTokens": 3516,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000147672
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 128,
+          "evidence": {
+            "contradicts": 0.0033430084737089538,
+            "restates": 0.9975920179014871
+          },
+          "inputTokens": 3582,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000150444
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 133,
+          "evidence": {
+            "contradicts": 0.02927680313533559,
+            "restates": 0.0012411369892196805
+          },
+          "inputTokens": 3504,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000147168
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.998631581939532,
+            "restates": 0.0023911761888525066
+          },
+          "inputTokens": 3393,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000142506
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 157,
+          "evidence": {
+            "contradicts": 0.9986084511812487,
+            "restates": 0.002912012383949588
+          },
+          "inputTokens": 3432,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144144
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 128,
+          "evidence": {
+            "contradicts": 0.9988146872497846,
+            "restates": 0.003356027512589179
+          },
+          "inputTokens": 3402,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000142884
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 131,
+          "evidence": {
+            "contradicts": 0.0029184781422784767,
+            "restates": 0.9989454707706321
+          },
+          "inputTokens": 3462,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145404
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 127,
+          "evidence": {
+            "contradicts": 0.002023345979747519,
+            "restates": 0.9988146850710838
+          },
+          "inputTokens": 3408,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000143136
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 165,
+          "evidence": {
+            "contradicts": 0.006685771732459552,
+            "restates": 0.0012819123600199408
+          },
+          "inputTokens": 3420,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014364
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 130,
+          "evidence": {
+            "contradicts": 0.0014535628149071444,
+            "restates": 0.00103090682333756
+          },
+          "inputTokens": 3444,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144648
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.0014089495824167954,
+            "restates": 0.00711758999285528
+          },
+          "inputTokens": 3451,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000144942
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 127,
+          "evidence": {
+            "contradicts": 0.005052031706114573,
+            "restates": 0.997302656213483
+          },
+          "inputTokens": 3469,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145698
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 135,
+          "evidence": {
+            "contradicts": 0.0015961986860991491,
+            "restates": 0.001030583329566053
+          },
+          "inputTokens": 3493,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000146706
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 149,
+          "evidence": {
+            "contradicts": 0.9985205059844615,
+            "restates": 0.0009986951449322034
+          },
+          "inputTokens": 3457,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145194
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 232,
+          "evidence": {
+            "contradicts": 0.9987088407626168,
+            "restates": 0.0022743813237437772
+          },
+          "inputTokens": 3468,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000145656
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 200,
+          "evidence": {
+            "contradicts": 0.9982540281414614,
+            "restates": 0.002172515213750595
+          },
+          "inputTokens": 3420,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014364
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.49940009830967513,
+            "restates": 0.002046801577779567
+          },
+          "inputTokens": 3480,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00014616
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 172,
+          "evidence": {
+            "contradicts": 0.002976428857814058,
+            "restates": 0.0015441509494889456
+          },
+          "inputTokens": 3504,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000147168
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 163,
+          "evidence": {
+            "contradicts": 0.9988594301492736,
+            "restates": 0.0012033179235125288
+          },
+          "inputTokens": 3403,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000142926
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 189,
+          "evidence": {
+            "contradicts": 0.0034760803310716344,
+            "restates": 0.0021083492964189877
+          },
+          "inputTokens": 5985,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.00025137
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 156,
+          "evidence": {
+            "contradicts": 0.0026257640305944567,
+            "restates": 0.0037013507435737646
+          },
+          "inputTokens": 5814,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000244188
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 159,
+          "evidence": {
+            "contradicts": 0.0021127260554588525,
+            "restates": 0.001594573758351182
+          },
+          "inputTokens": 5922,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000248724
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.0020468008747084134,
+            "restates": 0.0019227914786791318
+          },
+          "inputTokens": 5913,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000248346
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 171,
+          "evidence": {
+            "contradicts": 0.0023832664090231714,
+            "restates": 0.9980387211053711
+          },
+          "inputTokens": 5958,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000250236
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 136,
+          "evidence": {
+            "contradicts": 0.006483998681192612,
+            "restates": 0.9767566110152643
+          },
+          "inputTokens": 5958,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000250236
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.0035061438315500243,
+            "restates": 0.9971329169320625
+          },
+          "inputTokens": 5796,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000243432
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 188,
+          "evidence": {
+            "contradicts": 0.9982543260560972,
+            "restates": 0.006163722314093807
+          },
+          "inputTokens": 5859,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000246078
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 172,
+          "evidence": {
+            "contradicts": 0.9955338986774805,
+            "restates": 0.013171341025735172
+          },
+          "inputTokens": 5814,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000244188
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 163,
+          "evidence": {
+            "contradicts": 0.9983946061295645,
+            "restates": 0.0034040712323937885
+          },
+          "inputTokens": 5931,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000249102
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.9986145041041941,
+            "restates": 0.0030810944681162102
+          },
+          "inputTokens": 5958,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000250236
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 166,
+          "evidence": {
+            "contradicts": 0.9929842833135394,
+            "restates": 0.002517267364475982
+          },
+          "inputTokens": 5832,
+          "responseModel": "nvidia/nemotron-3.5-decision-8b-20261208",
+          "provider": "DeepInfra",
+          "costUsd": 0.000244944
+        }
+      ]
+    }
+  ]
+}

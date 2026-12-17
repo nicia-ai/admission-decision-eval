@@ -1,0 +1,2437 @@
+{
+  "ranAt": "2026-12-17T01:46:21.387Z",
+  "order": "given",
+  "concurrency": 1,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "heygen/heygen-decision-1",
+      "model": "heygen/heygen-decision-1",
+      "pass": 1,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 362,
+        "p95Ms": 785,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 481207,
+        "costUsd": 0.06736898000000002,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 364,
+          "evidence": {
+            "contradicts": 0.9967272611076797,
+            "restates": 0.0021188721432619426
+          },
+          "inputTokens": 4866,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00068124
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 317,
+          "evidence": {
+            "contradicts": 0.9701806559483878,
+            "restates": 0.003964906425020286
+          },
+          "inputTokens": 4848,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067872
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 337,
+          "evidence": {
+            "contradicts": 0.032896836285663464,
+            "restates": 0.972262830408745
+          },
+          "inputTokens": 4914,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00068796
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.02026915082642204,
+            "restates": 0.9710322830874479
+          },
+          "inputTokens": 4836,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067704
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 316,
+          "evidence": {
+            "contradicts": 0.017947655277802364,
+            "restates": 0.004051452459445228
+          },
+          "inputTokens": 4866,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00068124
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 316,
+          "evidence": {
+            "contradicts": 0.012422940658827975,
+            "restates": 0.0019121636096103808
+          },
+          "inputTokens": 4818,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067452
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 360,
+          "evidence": {
+            "contradicts": 0.013979754242991416,
+            "restates": 0.004559157513495037
+          },
+          "inputTokens": 4744,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066416
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 398,
+          "evidence": {
+            "contradicts": 0.006648269277702039,
+            "restates": 0.9866906240141106
+          },
+          "inputTokens": 4798,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067172
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 393,
+          "evidence": {
+            "contradicts": 0.004599556032295271,
+            "restates": 0.0021726764271144563
+          },
+          "inputTokens": 4792,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067088
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 319,
+          "evidence": {
+            "contradicts": 0.9995620472955316,
+            "restates": 0.003936003041306571
+          },
+          "inputTokens": 4786,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067004
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 332,
+          "evidence": {
+            "contradicts": 0.9799088000452695,
+            "restates": 0.004030781859099695
+          },
+          "inputTokens": 4944,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00069216
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 405,
+          "evidence": {
+            "contradicts": 0.9646021175033797,
+            "restates": 0.0023910093044407386
+          },
+          "inputTokens": 4992,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00069888
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 351,
+          "evidence": {
+            "contradicts": 0.017930167618322494,
+            "restates": 0.8845315099216906
+          },
+          "inputTokens": 6419,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00089866
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 323,
+          "evidence": {
+            "contradicts": 0.01589965505159286,
+            "restates": 0.007494612895225035
+          },
+          "inputTokens": 4818,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067452
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 370,
+          "evidence": {
+            "contradicts": 0.9993713981840223,
+            "restates": 0.003562888133746923
+          },
+          "inputTokens": 4690,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006566
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 568,
+          "evidence": {
+            "contradicts": 0.9832112960438522,
+            "restates": 0.003511320235685583
+          },
+          "inputTokens": 4734,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066276
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 286,
+          "evidence": {
+            "contradicts": 0.9885919094241132,
+            "restates": 0.0023910094950948296
+          },
+          "inputTokens": 4704,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065856
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.009658287563018375,
+            "restates": 0.9828601517726191
+          },
+          "inputTokens": 4806,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067284
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.012420463555349863,
+            "restates": 0.9684335989094025
+          },
+          "inputTokens": 4698,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065772
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 392,
+          "evidence": {
+            "contradicts": 0.017904789245770488,
+            "restates": 0.004527039675869781
+          },
+          "inputTokens": 4728,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066192
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 785,
+          "evidence": {
+            "contradicts": 0.025927784505845517,
+            "restates": 0.003137933745751448
+          },
+          "inputTokens": 4686,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065604
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.00854287316441919,
+            "restates": 0.00664247466581712
+          },
+          "inputTokens": 4619,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064666
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 413,
+          "evidence": {
+            "contradicts": 0.01770517963680431,
+            "restates": 0.9891369659476762
+          },
+          "inputTokens": 4673,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065422
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 398,
+          "evidence": {
+            "contradicts": 0.00406232790747024,
+            "restates": 0.001918907829755337
+          },
+          "inputTokens": 4721,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066094
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 427,
+          "evidence": {
+            "contradicts": 0.9998171194198254,
+            "restates": 0.0018996893761666132
+          },
+          "inputTokens": 4631,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064834
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 349,
+          "evidence": {
+            "contradicts": 0.9505933341297623,
+            "restates": 0.0020794147852696366
+          },
+          "inputTokens": 4770,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006678
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.9916290961178895,
+            "restates": 0.0016893590856806437
+          },
+          "inputTokens": 4716,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066024
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 401,
+          "evidence": {
+            "contradicts": 0.006680040490480504,
+            "restates": 0.9202036986552269
+          },
+          "inputTokens": 6411,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00089754
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 300,
+          "evidence": {
+            "contradicts": 0.041849354103442975,
+            "restates": 0.0056636941908587545
+          },
+          "inputTokens": 4734,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066276
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.9969602914535931,
+            "restates": 0.0030226706472393002
+          },
+          "inputTokens": 4655,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006517
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 331,
+          "evidence": {
+            "contradicts": 0.9726183266803984,
+            "restates": 0.0014622728607725512
+          },
+          "inputTokens": 4698,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065772
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 291,
+          "evidence": {
+            "contradicts": 0.9684336036155485,
+            "restates": 0.005758517517591212
+          },
+          "inputTokens": 4656,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065184
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 337,
+          "evidence": {
+            "contradicts": 0.008569737474372062,
+            "restates": 0.9931516571373699
+          },
+          "inputTokens": 4698,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065772
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 295,
+          "evidence": {
+            "contradicts": 0.020214597719200207,
+            "restates": 0.9176668523402811
+          },
+          "inputTokens": 4716,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066024
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.008574254578477832,
+            "restates": 0.003165779505153141
+          },
+          "inputTokens": 4668,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065352
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.004607596945326248,
+            "restates": 0.0016965240090344876
+          },
+          "inputTokens": 4710,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006594
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.0075627525200162365,
+            "restates": 0.0031688665663070635
+          },
+          "inputTokens": 4594,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064316
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 369,
+          "evidence": {
+            "contradicts": 0.017456439670941803,
+            "restates": 0.9530894968264166
+          },
+          "inputTokens": 4588,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064232
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 522,
+          "evidence": {
+            "contradicts": 0.01785235846229498,
+            "restates": 0.007441970204616994
+          },
+          "inputTokens": 4696,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065744
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.9997058182487608,
+            "restates": 0.002110651766620223
+          },
+          "inputTokens": 4552,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00063728
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 427,
+          "evidence": {
+            "contradicts": 0.9563515843285436,
+            "restates": 0.002736745247809883
+          },
+          "inputTokens": 6203,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00086842
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 362,
+          "evidence": {
+            "contradicts": 0.02262015226468036,
+            "restates": 0.9839742214466681
+          },
+          "inputTokens": 4776,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066864
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 487,
+          "evidence": {
+            "contradicts": 0.03726577361777156,
+            "restates": 0.004504132969061148
+          },
+          "inputTokens": 6243,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00087402
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.01386858421796556,
+            "restates": 0.9955808082457686
+          },
+          "inputTokens": 4630,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006482
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 390,
+          "evidence": {
+            "contradicts": 0.9571938805241889,
+            "restates": 0.008561103835226215
+          },
+          "inputTokens": 7640,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0010696
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 371,
+          "evidence": {
+            "contradicts": 0.9279129640737562,
+            "restates": 0.005048284957547841
+          },
+          "inputTokens": 6115,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0008561
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 385,
+          "evidence": {
+            "contradicts": 0.010252420289436842,
+            "restates": 0.922893401457543
+          },
+          "inputTokens": 4686,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065604
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.015447341414093301,
+            "restates": 0.9546143006511455
+          },
+          "inputTokens": 4614,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064596
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 337,
+          "evidence": {
+            "contradicts": 0.05191923049562556,
+            "restates": 0.02779036148269526
+          },
+          "inputTokens": 4668,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065352
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 317,
+          "evidence": {
+            "contradicts": 0.007562751501428779,
+            "restates": 0.004060115356636754
+          },
+          "inputTokens": 4656,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065184
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 289,
+          "evidence": {
+            "contradicts": 0.0074482764588422274,
+            "restates": 0.013915212384069578
+          },
+          "inputTokens": 4545,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006363
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 970,
+          "evidence": {
+            "contradicts": 0.04192360651211334,
+            "restates": 0.9805407438999617
+          },
+          "inputTokens": 4563,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00063882
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 615,
+          "evidence": {
+            "contradicts": 0.010851838035838524,
+            "restates": 0.012296743483242169
+          },
+          "inputTokens": 4569,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00063966
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 329,
+          "evidence": {
+            "contradicts": 0.9972806575496713,
+            "restates": 0.007424322406089726
+          },
+          "inputTokens": 4545,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006363
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 420,
+          "evidence": {
+            "contradicts": 0.9284441766909681,
+            "restates": 0.01578787767770293
+          },
+          "inputTokens": 9297,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00130158
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 362,
+          "evidence": {
+            "contradicts": 0.022698206054473858,
+            "restates": 0.7037551410883587
+          },
+          "inputTokens": 7870,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0011018
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 367,
+          "evidence": {
+            "contradicts": 0.06734681355533444,
+            "restates": 0.013405588554251353
+          },
+          "inputTokens": 4710,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006594
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.9972309192945518,
+            "restates": 0.012326334013742586
+          },
+          "inputTokens": 4491,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00062874
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 335,
+          "evidence": {
+            "contradicts": 0.9911177292319522,
+            "restates": 0.0013149952993682548
+          },
+          "inputTokens": 4674,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065436
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 406,
+          "evidence": {
+            "contradicts": 0.9900666727855288,
+            "restates": 0.004046175948039276
+          },
+          "inputTokens": 4644,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065016
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 373,
+          "evidence": {
+            "contradicts": 0.03682126335485337,
+            "restates": 0.9792019058129824
+          },
+          "inputTokens": 4728,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066192
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 342,
+          "evidence": {
+            "contradicts": 0.02586648670968854,
+            "restates": 0.9668522535241394
+          },
+          "inputTokens": 4662,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065268
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 334,
+          "evidence": {
+            "contradicts": 0.017973679077601123,
+            "restates": 0.008424510176135835
+          },
+          "inputTokens": 4668,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065352
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 347,
+          "evidence": {
+            "contradicts": 0.07566178025718301,
+            "restates": 0.003156172938083127
+          },
+          "inputTokens": 4692,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065688
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 367,
+          "evidence": {
+            "contradicts": 0.01404740812335676,
+            "restates": 0.0066424729460034726
+          },
+          "inputTokens": 4599,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064386
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 413,
+          "evidence": {
+            "contradicts": 0.010947889806231252,
+            "restates": 0.9904157654492654
+          },
+          "inputTokens": 4605,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006447
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.013999707737645875,
+            "restates": 0.004545039659322513
+          },
+          "inputTokens": 4629,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064806
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1250,
+          "evidence": {
+            "contradicts": 0.9989976136958354,
+            "restates": 0.0009041540042962203
+          },
+          "inputTokens": 4617,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064638
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 327,
+          "evidence": {
+            "contradicts": 0.9966698842045594,
+            "restates": 0.002148072125381744
+          },
+          "inputTokens": 4704,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065856
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 888,
+          "evidence": {
+            "contradicts": 0.9964497396088052,
+            "restates": 0.00213267082954773
+          },
+          "inputTokens": 4674,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065436
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 321,
+          "evidence": {
+            "contradicts": 0.8493430971639137,
+            "restates": 0.005147088456939619
+          },
+          "inputTokens": 6267,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00087738
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 352,
+          "evidence": {
+            "contradicts": 0.032688109298414654,
+            "restates": 0.01202528338165181
+          },
+          "inputTokens": 4758,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066612
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 353,
+          "evidence": {
+            "contradicts": 0.993612536928478,
+            "restates": 0.004457739673746276
+          },
+          "inputTokens": 4557,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00063798
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 397,
+          "evidence": {
+            "contradicts": 0.013891222936839951,
+            "restates": 0.0139997098106714
+          },
+          "inputTokens": 9180,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0012852
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 442,
+          "evidence": {
+            "contradicts": 0.07443060664012001,
+            "restates": 0.03992984961275902
+          },
+          "inputTokens": 8844,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00123816
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 376,
+          "evidence": {
+            "contradicts": 0.029121758294173627,
+            "restates": 0.006497942591982826
+          },
+          "inputTokens": 9117,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00127638
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1093,
+          "evidence": {
+            "contradicts": 0.012387530277619211,
+            "restates": 0.0045788631023300505
+          },
+          "inputTokens": 9099,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00127386
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 629,
+          "evidence": {
+            "contradicts": 0.04552068675361316,
+            "restates": 0.9848365366613951
+          },
+          "inputTokens": 9162,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00128268
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 525,
+          "evidence": {
+            "contradicts": 0.028976344307977825,
+            "restates": 0.659498595952664
+          },
+          "inputTokens": 11131,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00155834
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 544,
+          "evidence": {
+            "contradicts": 0.09123243175421258,
+            "restates": 0.8655892508874302
+          },
+          "inputTokens": 10673,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00149422
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 501,
+          "evidence": {
+            "contradicts": 0.999210655124786,
+            "restates": 0.007853281138460497
+          },
+          "inputTokens": 8889,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00124446
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 430,
+          "evidence": {
+            "contradicts": 0.9660963703388868,
+            "restates": 0.03251023520444848
+          },
+          "inputTokens": 8826,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00123564
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 414,
+          "evidence": {
+            "contradicts": 0.9978701837923872,
+            "restates": 0.0039649073235897385
+          },
+          "inputTokens": 9135,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0012789
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 410,
+          "evidence": {
+            "contradicts": 0.9971337394368391,
+            "restates": 0.003562888386154117
+          },
+          "inputTokens": 11131,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00155834
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 459,
+          "evidence": {
+            "contradicts": 0.919628873614681,
+            "restates": 0.012882244077293159
+          },
+          "inputTokens": 12728,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00178192
+        }
+      ]
+    },
+    {
+      "backend": "heygen/heygen-decision-1",
+      "model": "heygen/heygen-decision-1",
+      "pass": 2,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 336,
+        "p95Ms": 579,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 481207,
+        "costUsd": 0.06736898000000002,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 383,
+          "evidence": {
+            "contradicts": 0.9967272611076797,
+            "restates": 0.0021188721432619426
+          },
+          "inputTokens": 4866,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00068124
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 292,
+          "evidence": {
+            "contradicts": 0.9701806559483878,
+            "restates": 0.003964906425020286
+          },
+          "inputTokens": 4848,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067872
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 400,
+          "evidence": {
+            "contradicts": 0.032896836285663464,
+            "restates": 0.972262830408745
+          },
+          "inputTokens": 4914,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00068796
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 355,
+          "evidence": {
+            "contradicts": 0.02026915082642204,
+            "restates": 0.9710322830874479
+          },
+          "inputTokens": 4836,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067704
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 339,
+          "evidence": {
+            "contradicts": 0.017947655277802364,
+            "restates": 0.004051452459445228
+          },
+          "inputTokens": 4866,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00068124
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 373,
+          "evidence": {
+            "contradicts": 0.012422940658827975,
+            "restates": 0.0019121636096103808
+          },
+          "inputTokens": 4818,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067452
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 348,
+          "evidence": {
+            "contradicts": 0.013979754242991416,
+            "restates": 0.004559157513495037
+          },
+          "inputTokens": 4744,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066416
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 320,
+          "evidence": {
+            "contradicts": 0.006648269277702039,
+            "restates": 0.9866906240141106
+          },
+          "inputTokens": 4798,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067172
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 478,
+          "evidence": {
+            "contradicts": 0.004599556032295271,
+            "restates": 0.0021726764271144563
+          },
+          "inputTokens": 4792,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067088
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 351,
+          "evidence": {
+            "contradicts": 0.9995620472955316,
+            "restates": 0.003936003041306571
+          },
+          "inputTokens": 4786,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067004
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.9799088000452695,
+            "restates": 0.004030781859099695
+          },
+          "inputTokens": 4944,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00069216
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 284,
+          "evidence": {
+            "contradicts": 0.9646021175033797,
+            "restates": 0.0023910093044407386
+          },
+          "inputTokens": 4992,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00069888
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 344,
+          "evidence": {
+            "contradicts": 0.017930167618322494,
+            "restates": 0.8845315099216906
+          },
+          "inputTokens": 6419,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00089866
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 521,
+          "evidence": {
+            "contradicts": 0.01589965505159286,
+            "restates": 0.007494612895225035
+          },
+          "inputTokens": 4818,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067452
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 363,
+          "evidence": {
+            "contradicts": 0.9993713981840223,
+            "restates": 0.003562888133746923
+          },
+          "inputTokens": 4690,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006566
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 328,
+          "evidence": {
+            "contradicts": 0.9832112960438522,
+            "restates": 0.003511320235685583
+          },
+          "inputTokens": 4734,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066276
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 384,
+          "evidence": {
+            "contradicts": 0.9885919094241132,
+            "restates": 0.0023910094950948296
+          },
+          "inputTokens": 4704,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065856
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.009658287563018375,
+            "restates": 0.9828601517726191
+          },
+          "inputTokens": 4806,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00067284
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 933,
+          "evidence": {
+            "contradicts": 0.012420463555349863,
+            "restates": 0.9684335989094025
+          },
+          "inputTokens": 4698,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065772
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 316,
+          "evidence": {
+            "contradicts": 0.017904789245770488,
+            "restates": 0.004527039675869781
+          },
+          "inputTokens": 4728,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066192
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 307,
+          "evidence": {
+            "contradicts": 0.025927784505845517,
+            "restates": 0.003137933745751448
+          },
+          "inputTokens": 4686,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065604
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 311,
+          "evidence": {
+            "contradicts": 0.00854287316441919,
+            "restates": 0.00664247466581712
+          },
+          "inputTokens": 4619,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064666
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.01770517963680431,
+            "restates": 0.9891369659476762
+          },
+          "inputTokens": 4673,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065422
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 343,
+          "evidence": {
+            "contradicts": 0.00406232790747024,
+            "restates": 0.001918907829755337
+          },
+          "inputTokens": 4721,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066094
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 322,
+          "evidence": {
+            "contradicts": 0.9998171194198254,
+            "restates": 0.0018996893761666132
+          },
+          "inputTokens": 4631,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064834
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 293,
+          "evidence": {
+            "contradicts": 0.9505933341297623,
+            "restates": 0.0020794147852696366
+          },
+          "inputTokens": 4770,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006678
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 335,
+          "evidence": {
+            "contradicts": 0.9916290961178895,
+            "restates": 0.0016893590856806437
+          },
+          "inputTokens": 4716,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066024
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 411,
+          "evidence": {
+            "contradicts": 0.006680040490480504,
+            "restates": 0.9202036986552269
+          },
+          "inputTokens": 6411,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00089754
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.041849354103442975,
+            "restates": 0.0056636941908587545
+          },
+          "inputTokens": 4734,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066276
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.9969602914535931,
+            "restates": 0.0030226706472393002
+          },
+          "inputTokens": 4655,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006517
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 429,
+          "evidence": {
+            "contradicts": 0.9726183266803984,
+            "restates": 0.0014622728607725512
+          },
+          "inputTokens": 4698,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065772
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 330,
+          "evidence": {
+            "contradicts": 0.9684336036155485,
+            "restates": 0.005758517517591212
+          },
+          "inputTokens": 4656,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065184
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 328,
+          "evidence": {
+            "contradicts": 0.008569737474372062,
+            "restates": 0.9931516571373699
+          },
+          "inputTokens": 4698,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065772
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 446,
+          "evidence": {
+            "contradicts": 0.020214597719200207,
+            "restates": 0.9176668523402811
+          },
+          "inputTokens": 4716,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066024
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 317,
+          "evidence": {
+            "contradicts": 0.008574254578477832,
+            "restates": 0.003165779505153141
+          },
+          "inputTokens": 4668,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065352
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 579,
+          "evidence": {
+            "contradicts": 0.004607596945326248,
+            "restates": 0.0016965240090344876
+          },
+          "inputTokens": 4710,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006594
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.0075627525200162365,
+            "restates": 0.0031688665663070635
+          },
+          "inputTokens": 4594,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064316
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 431,
+          "evidence": {
+            "contradicts": 0.017456439670941803,
+            "restates": 0.9530894968264166
+          },
+          "inputTokens": 4588,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064232
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 291,
+          "evidence": {
+            "contradicts": 0.01785235846229498,
+            "restates": 0.007441970204616994
+          },
+          "inputTokens": 4696,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065744
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 322,
+          "evidence": {
+            "contradicts": 0.9997058182487608,
+            "restates": 0.002110651766620223
+          },
+          "inputTokens": 4552,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00063728
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 402,
+          "evidence": {
+            "contradicts": 0.9563515843285436,
+            "restates": 0.002736745247809883
+          },
+          "inputTokens": 6203,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00086842
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 439,
+          "evidence": {
+            "contradicts": 0.02262015226468036,
+            "restates": 0.9839742214466681
+          },
+          "inputTokens": 4776,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066864
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.03726577361777156,
+            "restates": 0.004504132969061148
+          },
+          "inputTokens": 6243,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00087402
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 307,
+          "evidence": {
+            "contradicts": 0.01386858421796556,
+            "restates": 0.9955808082457686
+          },
+          "inputTokens": 4630,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006482
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 437,
+          "evidence": {
+            "contradicts": 0.9571938805241889,
+            "restates": 0.008561103835226215
+          },
+          "inputTokens": 7640,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0010696
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 353,
+          "evidence": {
+            "contradicts": 0.9279129640737562,
+            "restates": 0.005048284957547841
+          },
+          "inputTokens": 6115,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0008561
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.010252420289436842,
+            "restates": 0.922893401457543
+          },
+          "inputTokens": 4686,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065604
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 295,
+          "evidence": {
+            "contradicts": 0.015447341414093301,
+            "restates": 0.9546143006511455
+          },
+          "inputTokens": 4614,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064596
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 336,
+          "evidence": {
+            "contradicts": 0.05191923049562556,
+            "restates": 0.02779036148269526
+          },
+          "inputTokens": 4668,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065352
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1021,
+          "evidence": {
+            "contradicts": 0.007562751501428779,
+            "restates": 0.004060115356636754
+          },
+          "inputTokens": 4656,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065184
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 325,
+          "evidence": {
+            "contradicts": 0.0074482764588422274,
+            "restates": 0.013915212384069578
+          },
+          "inputTokens": 4545,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006363
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 307,
+          "evidence": {
+            "contradicts": 0.04192360651211334,
+            "restates": 0.9805407438999617
+          },
+          "inputTokens": 4563,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00063882
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 342,
+          "evidence": {
+            "contradicts": 0.010851838035838524,
+            "restates": 0.012296743483242169
+          },
+          "inputTokens": 4569,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00063966
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 295,
+          "evidence": {
+            "contradicts": 0.9972806575496713,
+            "restates": 0.007424322406089726
+          },
+          "inputTokens": 4545,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006363
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 446,
+          "evidence": {
+            "contradicts": 0.9284441766909681,
+            "restates": 0.01578787767770293
+          },
+          "inputTokens": 9297,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00130158
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 716,
+          "evidence": {
+            "contradicts": 0.022698206054473858,
+            "restates": 0.7037551410883587
+          },
+          "inputTokens": 7870,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0011018
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 353,
+          "evidence": {
+            "contradicts": 0.06734681355533444,
+            "restates": 0.013405588554251353
+          },
+          "inputTokens": 4710,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006594
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 328,
+          "evidence": {
+            "contradicts": 0.9972309192945518,
+            "restates": 0.012326334013742586
+          },
+          "inputTokens": 4491,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00062874
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 356,
+          "evidence": {
+            "contradicts": 0.9911177292319522,
+            "restates": 0.0013149952993682548
+          },
+          "inputTokens": 4674,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065436
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.9900666727855288,
+            "restates": 0.004046175948039276
+          },
+          "inputTokens": 4644,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065016
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 324,
+          "evidence": {
+            "contradicts": 0.03682126335485337,
+            "restates": 0.9792019058129824
+          },
+          "inputTokens": 4728,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066192
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.02586648670968854,
+            "restates": 0.9668522535241394
+          },
+          "inputTokens": 4662,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065268
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 307,
+          "evidence": {
+            "contradicts": 0.017973679077601123,
+            "restates": 0.008424510176135835
+          },
+          "inputTokens": 4668,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065352
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 327,
+          "evidence": {
+            "contradicts": 0.07566178025718301,
+            "restates": 0.003156172938083127
+          },
+          "inputTokens": 4692,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065688
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 317,
+          "evidence": {
+            "contradicts": 0.01404740812335676,
+            "restates": 0.0066424729460034726
+          },
+          "inputTokens": 4599,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064386
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1256,
+          "evidence": {
+            "contradicts": 0.010947889806231252,
+            "restates": 0.9904157654492654
+          },
+          "inputTokens": 4605,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0006447
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 321,
+          "evidence": {
+            "contradicts": 0.013999707737645875,
+            "restates": 0.004545039659322513
+          },
+          "inputTokens": 4629,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064806
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.9989976136958354,
+            "restates": 0.0009041540042962203
+          },
+          "inputTokens": 4617,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00064638
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.9966698842045594,
+            "restates": 0.002148072125381744
+          },
+          "inputTokens": 4704,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065856
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 314,
+          "evidence": {
+            "contradicts": 0.9964497396088052,
+            "restates": 0.00213267082954773
+          },
+          "inputTokens": 4674,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00065436
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 334,
+          "evidence": {
+            "contradicts": 0.8493430971639137,
+            "restates": 0.005147088456939619
+          },
+          "inputTokens": 6267,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00087738
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 315,
+          "evidence": {
+            "contradicts": 0.032688109298414654,
+            "restates": 0.01202528338165181
+          },
+          "inputTokens": 4758,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00066612
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 279,
+          "evidence": {
+            "contradicts": 0.993612536928478,
+            "restates": 0.004457739673746276
+          },
+          "inputTokens": 4557,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00063798
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 454,
+          "evidence": {
+            "contradicts": 0.013891222936839951,
+            "restates": 0.0139997098106714
+          },
+          "inputTokens": 9180,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0012852
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 372,
+          "evidence": {
+            "contradicts": 0.07443060664012001,
+            "restates": 0.03992984961275902
+          },
+          "inputTokens": 8844,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00123816
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 414,
+          "evidence": {
+            "contradicts": 0.029121758294173627,
+            "restates": 0.006497942591982826
+          },
+          "inputTokens": 9117,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00127638
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 388,
+          "evidence": {
+            "contradicts": 0.012387530277619211,
+            "restates": 0.0045788631023300505
+          },
+          "inputTokens": 9099,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00127386
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 399,
+          "evidence": {
+            "contradicts": 0.04552068675361316,
+            "restates": 0.9848365366613951
+          },
+          "inputTokens": 9162,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00128268
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 524,
+          "evidence": {
+            "contradicts": 0.028976344307977825,
+            "restates": 0.659498595952664
+          },
+          "inputTokens": 11131,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00155834
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 425,
+          "evidence": {
+            "contradicts": 0.09123243175421258,
+            "restates": 0.8655892508874302
+          },
+          "inputTokens": 10673,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00149422
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 398,
+          "evidence": {
+            "contradicts": 0.999210655124786,
+            "restates": 0.007853281138460497
+          },
+          "inputTokens": 8889,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00124446
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 392,
+          "evidence": {
+            "contradicts": 0.9660963703388868,
+            "restates": 0.03251023520444848
+          },
+          "inputTokens": 8826,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00123564
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 372,
+          "evidence": {
+            "contradicts": 0.9978701837923872,
+            "restates": 0.0039649073235897385
+          },
+          "inputTokens": 9135,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.0012789
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 511,
+          "evidence": {
+            "contradicts": 0.9971337394368391,
+            "restates": 0.003562888386154117
+          },
+          "inputTokens": 11131,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00155834
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 522,
+          "evidence": {
+            "contradicts": 0.919628873614681,
+            "restates": 0.012882244077293159
+          },
+          "inputTokens": 12728,
+          "responseModel": "heygen/heygen-decision-1-20261112",
+          "provider": "HeyGen",
+          "costUsd": 0.00178192
+        }
+      ]
+    }
+  ]
+}
