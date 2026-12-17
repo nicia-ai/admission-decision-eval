@@ -8,6 +8,7 @@
   "scripts": {
     "eval": "node run.mjs",
     "coverage": "node coverage.mjs",
+    "table": "node table.mjs",
     "sync-models": "node sync-models.mjs",
     "test": "node --test"
   }
