@@ -1,0 +1,2437 @@
+{
+  "ranAt": "2026-12-17T01:56:13.348Z",
+  "order": "reversed",
+  "concurrency": 6,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "baseten/mammoth-1",
+      "model": "baseten/mammoth-1",
+      "pass": 1,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 270,
+        "p95Ms": 1856,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 170057,
+        "costUsd": 0.0170057,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 317,
+          "evidence": {
+            "contradicts": 0.9955958191074523,
+            "restates": 0.009028641454215463
+          },
+          "inputTokens": 1912,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001912
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 307,
+          "evidence": {
+            "contradicts": 0.9740665331159848,
+            "restates": 0.012852921736021457
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001909
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 312,
+          "evidence": {
+            "contradicts": 0.003236532955657273,
+            "restates": 0.9938963515068167
+          },
+          "inputTokens": 1919,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001919
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.005312821313643908,
+            "restates": 0.9893225018434278
+          },
+          "inputTokens": 1907,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001907
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.0024139994043319343,
+            "restates": 0.013840603491019518
+          },
+          "inputTokens": 1911,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001911
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 303,
+          "evidence": {
+            "contradicts": 0.0003601139532305991,
+            "restates": 0.0005718687099215228
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001904
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 266,
+          "evidence": {
+            "contradicts": 0.021571409127699077,
+            "restates": 0.05660696028685447
+          },
+          "inputTokens": 1858,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001858
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.026088823231142023,
+            "restates": 0.779245844111437
+          },
+          "inputTokens": 1863,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001863
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.008185976066494873,
+            "restates": 0.010965664912019115
+          },
+          "inputTokens": 1867,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001867
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 390,
+          "evidence": {
+            "contradicts": 0.9903548725416955,
+            "restates": 0.0034798889316859506
+          },
+          "inputTokens": 1862,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001862
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.9744670674878309,
+            "restates": 0.02187781526783422
+          },
+          "inputTokens": 1924,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001924
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 423,
+          "evidence": {
+            "contradicts": 0.991747501580524,
+            "restates": 0.005794959181315688
+          },
+          "inputTokens": 1935,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001935
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.00854480536746264,
+            "restates": 0.9557522777745517
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001909
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.025700152760254797,
+            "restates": 0.01941009693503742
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001904
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.9827115001525327,
+            "restates": 0.014197196336974674
+          },
+          "inputTokens": 1847,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001847
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.9767836335500532,
+            "restates": 0.0029105422856764234
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001892
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 283,
+          "evidence": {
+            "contradicts": 0.986966704458279,
+            "restates": 0.006608969970284989
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001886
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.023654624371403303,
+            "restates": 0.9970409850836609
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001904
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.0023684244506196406,
+            "restates": 0.9929984002368153
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001884
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 259,
+          "evidence": {
+            "contradicts": 0.002415898537211155,
+            "restates": 0.010182804184873795
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000189
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 383,
+          "evidence": {
+            "contradicts": 0.0017094471452024824,
+            "restates": 0.004043568660485946
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001884
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.0006403080444926183,
+            "restates": 0.0059714587658084815
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001838
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 258,
+          "evidence": {
+            "contradicts": 0.010908739227357552,
+            "restates": 0.9342702500781896
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001845
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 274,
+          "evidence": {
+            "contradicts": 0.0008714672627914453,
+            "restates": 0.0007787321449887801
+          },
+          "inputTokens": 1856,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001856
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.997232875589397,
+            "restates": 0.0011566203008872749
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001838
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.9906271247307114,
+            "restates": 0.009790343200166522
+          },
+          "inputTokens": 1898,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001898
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.9937887005925965,
+            "restates": 0.010663090725133271
+          },
+          "inputTokens": 1889,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001889
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 320,
+          "evidence": {
+            "contradicts": 0.0025811239177221733,
+            "restates": 0.652557487406852
+          },
+          "inputTokens": 1908,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001908
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 269,
+          "evidence": {
+            "contradicts": 0.018572234651078028,
+            "restates": 0.009966887758484129
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001892
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.9991768315388901,
+            "restates": 0.0023597025369239077
+          },
+          "inputTokens": 1844,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001844
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.9877040034514643,
+            "restates": 0.0037578426765393852
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.9964927346659023,
+            "restates": 0.004522412810118591
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001879
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 263,
+          "evidence": {
+            "contradicts": 0.001140932434721216,
+            "restates": 0.997329579511761
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 2498,
+          "evidence": {
+            "contradicts": 0.0010914339554336427,
+            "restates": 0.9887836995410831
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001893
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1906,
+          "evidence": {
+            "contradicts": 0.003978977422743633,
+            "restates": 0.020949639324414265
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001883
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 2493,
+          "evidence": {
+            "contradicts": 0.0002140015855980036,
+            "restates": 0.0002840391732801438
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000189
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1856,
+          "evidence": {
+            "contradicts": 0.004111795750555684,
+            "restates": 0.006967748407586317
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001834
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1366,
+          "evidence": {
+            "contradicts": 0.007289136765170054,
+            "restates": 0.9157871277878536
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001834
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.001107293374553963,
+            "restates": 0.0029577493029395467
+          },
+          "inputTokens": 1848,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001848
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 970,
+          "evidence": {
+            "contradicts": 0.999544982990174,
+            "restates": 0.000545522540057664
+          },
+          "inputTokens": 1828,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001828
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.984962083654303,
+            "restates": 0.0021538693698325796
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001886
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 259,
+          "evidence": {
+            "contradicts": 0.002465357242214441,
+            "restates": 0.9937107517049467
+          },
+          "inputTokens": 1901,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001901
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 254,
+          "evidence": {
+            "contradicts": 0.042494111794954825,
+            "restates": 0.005571245602800459
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.013692995373075723,
+            "restates": 0.8103004017969335
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000184
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 281,
+          "evidence": {
+            "contradicts": 0.9895340567041834,
+            "restates": 0.010490165819033595
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001883
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.993847894072664,
+            "restates": 0.01098396367173798
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001879
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.003247758631565532,
+            "restates": 0.9700181439342122
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001892
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 317,
+          "evidence": {
+            "contradicts": 0.004743136143811576,
+            "restates": 0.9833534859766077
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001879
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1756,
+          "evidence": {
+            "contradicts": 0.00279004219679778,
+            "restates": 0.04120885479888634
+          },
+          "inputTokens": 1891,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001891
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 494,
+          "evidence": {
+            "contradicts": 0.00041318987603643383,
+            "restates": 0.0004106791706713855
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001885
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1651,
+          "evidence": {
+            "contradicts": 0.006915883050134494,
+            "restates": 0.04072459257603709
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001835
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 2096,
+          "evidence": {
+            "contradicts": 0.004172591528346051,
+            "restates": 0.9308664142980914
+          },
+          "inputTokens": 1833,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001833
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 307,
+          "evidence": {
+            "contradicts": 0.0013227751848511927,
+            "restates": 0.008699088180178964
+          },
+          "inputTokens": 1836,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001836
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.9911525452581371,
+            "restates": 0.003001296166167257
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001835
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.9817827986026766,
+            "restates": 0.015510327659141834
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001897
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 259,
+          "evidence": {
+            "contradicts": 0.0013433373221819948,
+            "restates": 0.9578398471841323
+          },
+          "inputTokens": 1906,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001906
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.02085764769376159,
+            "restates": 0.00393083381117837
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001893
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.9837769959141393,
+            "restates": 0.018906851898275696
+          },
+          "inputTokens": 1822,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001822
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.999296795221279,
+            "restates": 0.005862052875424977
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001892
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 324,
+          "evidence": {
+            "contradicts": 0.9956434671866367,
+            "restates": 0.004244607974727172
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001885
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.0027089332002923085,
+            "restates": 0.9932318913392957
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001897
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.00521036468573341,
+            "restates": 0.9978814105807944
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 293,
+          "evidence": {
+            "contradicts": 0.022311611454599287,
+            "restates": 0.02196215156054194
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.003656279188414051,
+            "restates": 0.033226113611817334
+          },
+          "inputTokens": 1894,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001894
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.002895679509954618,
+            "restates": 0.012484730614253791
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000184
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.006363582528131881,
+            "restates": 0.8407647609074899
+          },
+          "inputTokens": 1842,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001842
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.004666937308814844,
+            "restates": 0.015638321821039587
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001845
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.9916943603912114,
+            "restates": 0.005624724130823591
+          },
+          "inputTokens": 1841,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001841
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 254,
+          "evidence": {
+            "contradicts": 0.9798156770086492,
+            "restates": 0.004513222832649234
+          },
+          "inputTokens": 1895,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001895
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 323,
+          "evidence": {
+            "contradicts": 0.9959171652458382,
+            "restates": 0.007874327510667788
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000189
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 290,
+          "evidence": {
+            "contradicts": 0.9363793334670591,
+            "restates": 0.01313523069071751
+          },
+          "inputTokens": 1899,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001899
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 283,
+          "evidence": {
+            "contradicts": 0.021106661989863166,
+            "restates": 0.030844588494799027
+          },
+          "inputTokens": 1903,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001903
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 316,
+          "evidence": {
+            "contradicts": 0.9759079720060909,
+            "restates": 0.011051354741490844
+          },
+          "inputTokens": 1832,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001832
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 269,
+          "evidence": {
+            "contradicts": 0.0035811747201543453,
+            "restates": 0.027829822786229252
+          },
+          "inputTokens": 2783,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002783
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1345,
+          "evidence": {
+            "contradicts": 0.005730846854850127,
+            "restates": 0.05317346189449267
+          },
+          "inputTokens": 2707,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002707
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1125,
+          "evidence": {
+            "contradicts": 0.0015915318746628376,
+            "restates": 0.002309088147430227
+          },
+          "inputTokens": 2776,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002776
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1131,
+          "evidence": {
+            "contradicts": 0.0018256446123126756,
+            "restates": 0.0036818886242815803
+          },
+          "inputTokens": 2775,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002775
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 921,
+          "evidence": {
+            "contradicts": 0.003922416647215245,
+            "restates": 0.9975541647549089
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002782
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 422,
+          "evidence": {
+            "contradicts": 0.010357346739011978,
+            "restates": 0.8464458056774918
+          },
+          "inputTokens": 2780,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000278
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 268,
+          "evidence": {
+            "contradicts": 0.031778453929425556,
+            "restates": 0.9257437944410634
+          },
+          "inputTokens": 2706,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002706
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.9988590998920953,
+            "restates": 0.045782471409489205
+          },
+          "inputTokens": 2713,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002713
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 273,
+          "evidence": {
+            "contradicts": 0.9849103763861438,
+            "restates": 0.028924209009789027
+          },
+          "inputTokens": 2708,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002708
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 365,
+          "evidence": {
+            "contradicts": 0.9985332510088195,
+            "restates": 0.009682580060629277
+          },
+          "inputTokens": 2779,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002779
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.9989838067750021,
+            "restates": 0.005387116939198568
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002782
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.9673370537429749,
+            "restates": 0.11993167748473092
+          },
+          "inputTokens": 2710,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000271
+        }
+      ]
+    },
+    {
+      "backend": "baseten/mammoth-1",
+      "model": "baseten/mammoth-1",
+      "pass": 2,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 258,
+        "p95Ms": 309,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 170057,
+        "costUsd": 0.0170057,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.9955958191074523,
+            "restates": 0.009028641454215463
+          },
+          "inputTokens": 1912,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001912
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 263,
+          "evidence": {
+            "contradicts": 0.9740665331159848,
+            "restates": 0.012852921736021457
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001909
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.003236532955657273,
+            "restates": 0.9938963515068167
+          },
+          "inputTokens": 1919,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001919
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.005312821313643908,
+            "restates": 0.9893225018434278
+          },
+          "inputTokens": 1907,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001907
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.0024139994043319343,
+            "restates": 0.013840603491019518
+          },
+          "inputTokens": 1911,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001911
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.0003601139532305991,
+            "restates": 0.0005718687099215228
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001904
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.021571409127699077,
+            "restates": 0.05660696028685447
+          },
+          "inputTokens": 1858,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001858
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.026088823231142023,
+            "restates": 0.779245844111437
+          },
+          "inputTokens": 1863,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001863
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.008185976066494873,
+            "restates": 0.010965664912019115
+          },
+          "inputTokens": 1867,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001867
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.9903548725416955,
+            "restates": 0.0034798889316859506
+          },
+          "inputTokens": 1862,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001862
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.9744670674878309,
+            "restates": 0.02187781526783422
+          },
+          "inputTokens": 1924,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001924
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.9915775062871992,
+            "restates": 0.007143528076393881
+          },
+          "inputTokens": 1935,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001935
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.00854480536746264,
+            "restates": 0.9557522777745517
+          },
+          "inputTokens": 1909,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001909
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 266,
+          "evidence": {
+            "contradicts": 0.025700152760254797,
+            "restates": 0.01941009693503742
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001904
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 263,
+          "evidence": {
+            "contradicts": 0.9827115001525327,
+            "restates": 0.014197196336974674
+          },
+          "inputTokens": 1847,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001847
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 263,
+          "evidence": {
+            "contradicts": 0.9767836335500532,
+            "restates": 0.0029105422856764234
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001892
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.986966704458279,
+            "restates": 0.006608969970284989
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001886
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.023654624371403303,
+            "restates": 0.9970409850836609
+          },
+          "inputTokens": 1904,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001904
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.0023684244506196406,
+            "restates": 0.9929984002368153
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001884
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.002415898537211155,
+            "restates": 0.010182804184873795
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000189
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.0017094471452024824,
+            "restates": 0.004043568660485946
+          },
+          "inputTokens": 1884,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001884
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.0006403080444926183,
+            "restates": 0.0059714587658084815
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001838
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.010908739227357552,
+            "restates": 0.9342702500781896
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001845
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.0008714672627914453,
+            "restates": 0.0007787321449887801
+          },
+          "inputTokens": 1856,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001856
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.997232875589397,
+            "restates": 0.0011566203008872749
+          },
+          "inputTokens": 1838,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001838
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.9906271247307114,
+            "restates": 0.009790343200166522
+          },
+          "inputTokens": 1898,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001898
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.9937887005925965,
+            "restates": 0.010663090725133271
+          },
+          "inputTokens": 1889,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001889
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.0025811239177221733,
+            "restates": 0.652557487406852
+          },
+          "inputTokens": 1908,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001908
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.018572234651078028,
+            "restates": 0.009966887758484129
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001892
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.9991768315388901,
+            "restates": 0.0023597025369239077
+          },
+          "inputTokens": 1844,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001844
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.9877040034514643,
+            "restates": 0.0037578426765393852
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.9964927346659023,
+            "restates": 0.004522412810118591
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001879
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.001140932434721216,
+            "restates": 0.997329579511761
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.001135977325728562,
+            "restates": 0.9884852520132426
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001893
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 420,
+          "evidence": {
+            "contradicts": 0.003542281027361427,
+            "restates": 0.02058967431282208
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001883
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.00018047017890816553,
+            "restates": 0.00023758695851953845
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000189
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 286,
+          "evidence": {
+            "contradicts": 0.004936177781980864,
+            "restates": 0.009898691252901465
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001834
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 284,
+          "evidence": {
+            "contradicts": 0.005978352685230037,
+            "restates": 0.9312864585585515
+          },
+          "inputTokens": 1834,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001834
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.001107293374553963,
+            "restates": 0.0029577493029395467
+          },
+          "inputTokens": 1848,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001848
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 262,
+          "evidence": {
+            "contradicts": 0.9992550728256826,
+            "restates": 0.00042526726956748883
+          },
+          "inputTokens": 1828,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001828
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.984962083654303,
+            "restates": 0.0021538693698325796
+          },
+          "inputTokens": 1886,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001886
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.002465357242214441,
+            "restates": 0.9937107517049467
+          },
+          "inputTokens": 1901,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001901
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.042494111794954825,
+            "restates": 0.005571245602800459
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.013692995373075723,
+            "restates": 0.8103004017969335
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000184
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 410,
+          "evidence": {
+            "contradicts": 0.9895340567041834,
+            "restates": 0.010490165819033595
+          },
+          "inputTokens": 1883,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001883
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 236,
+          "evidence": {
+            "contradicts": 0.993847894072664,
+            "restates": 0.01098396367173798
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001879
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.003247758631565532,
+            "restates": 0.9700181439342122
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001892
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.004743136143811576,
+            "restates": 0.9833534859766077
+          },
+          "inputTokens": 1879,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001879
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.002651072527485076,
+            "restates": 0.0377610872788751
+          },
+          "inputTokens": 1891,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001891
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.0004136438394937218,
+            "restates": 0.00044746617611590586
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001885
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.003861197720808914,
+            "restates": 0.03740132891155129
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001835
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 283,
+          "evidence": {
+            "contradicts": 0.004475170575279502,
+            "restates": 0.9222077816359227
+          },
+          "inputTokens": 1833,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001833
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.0013227751848511927,
+            "restates": 0.008699088180178964
+          },
+          "inputTokens": 1836,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001836
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.9911525452581371,
+            "restates": 0.003001296166167257
+          },
+          "inputTokens": 1835,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001835
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.9817827986026766,
+            "restates": 0.015510327659141834
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001897
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.0013433373221819948,
+            "restates": 0.9578398471841323
+          },
+          "inputTokens": 1906,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001906
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 237,
+          "evidence": {
+            "contradicts": 0.02085764769376159,
+            "restates": 0.00393083381117837
+          },
+          "inputTokens": 1893,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001893
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.9837769959141393,
+            "restates": 0.018906851898275696
+          },
+          "inputTokens": 1822,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001822
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 237,
+          "evidence": {
+            "contradicts": 0.999296795221279,
+            "restates": 0.005862052875424977
+          },
+          "inputTokens": 1892,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001892
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.9956434671866367,
+            "restates": 0.004244607974727172
+          },
+          "inputTokens": 1885,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001885
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.0027089332002923085,
+            "restates": 0.9932318913392957
+          },
+          "inputTokens": 1897,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001897
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 295,
+          "evidence": {
+            "contradicts": 0.00521036468573341,
+            "restates": 0.9978814105807944
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 293,
+          "evidence": {
+            "contradicts": 0.022311611454599287,
+            "restates": 0.02196215156054194
+          },
+          "inputTokens": 1888,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001888
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.003656279188414051,
+            "restates": 0.033226113611817334
+          },
+          "inputTokens": 1894,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001894
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.002895679509954618,
+            "restates": 0.012484730614253791
+          },
+          "inputTokens": 1840,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000184
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.006363582528131881,
+            "restates": 0.8407647609074899
+          },
+          "inputTokens": 1842,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001842
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 275,
+          "evidence": {
+            "contradicts": 0.004666937308814844,
+            "restates": 0.015638321821039587
+          },
+          "inputTokens": 1845,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001845
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.9916943603912114,
+            "restates": 0.005624724130823591
+          },
+          "inputTokens": 1841,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001841
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.9798156770086492,
+            "restates": 0.004513222832649234
+          },
+          "inputTokens": 1895,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001895
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.9959171652458382,
+            "restates": 0.007874327510667788
+          },
+          "inputTokens": 1890,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000189
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.9363793334670591,
+            "restates": 0.01313523069071751
+          },
+          "inputTokens": 1899,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001899
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.021106661989863166,
+            "restates": 0.030844588494799027
+          },
+          "inputTokens": 1903,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001903
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.9759079720060909,
+            "restates": 0.011051354741490844
+          },
+          "inputTokens": 1832,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0001832
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 284,
+          "evidence": {
+            "contradicts": 0.0035811747201543453,
+            "restates": 0.027829822786229252
+          },
+          "inputTokens": 2783,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002783
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 280,
+          "evidence": {
+            "contradicts": 0.006632353224564161,
+            "restates": 0.06192874274697439
+          },
+          "inputTokens": 2707,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002707
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 258,
+          "evidence": {
+            "contradicts": 0.0014289576921506688,
+            "restates": 0.002913804723685399
+          },
+          "inputTokens": 2776,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002776
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 262,
+          "evidence": {
+            "contradicts": 0.0015650119909025116,
+            "restates": 0.002626885157172681
+          },
+          "inputTokens": 2775,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002775
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 325,
+          "evidence": {
+            "contradicts": 0.0036136960417214948,
+            "restates": 0.9976632157602272
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002782
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 265,
+          "evidence": {
+            "contradicts": 0.010357346739011978,
+            "restates": 0.8464458056774918
+          },
+          "inputTokens": 2780,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000278
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.031778453929425556,
+            "restates": 0.9257437944410634
+          },
+          "inputTokens": 2706,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002706
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 271,
+          "evidence": {
+            "contradicts": 0.9988590998920953,
+            "restates": 0.045782471409489205
+          },
+          "inputTokens": 2713,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002713
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.9849103763861438,
+            "restates": 0.028924209009789027
+          },
+          "inputTokens": 2708,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002708
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.9985332510088195,
+            "restates": 0.009682580060629277
+          },
+          "inputTokens": 2779,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002779
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 402,
+          "evidence": {
+            "contradicts": 0.9989838067750021,
+            "restates": 0.005387116939198568
+          },
+          "inputTokens": 2782,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.0002782
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 271,
+          "evidence": {
+            "contradicts": 0.9673370537429749,
+            "restates": 0.11993167748473092
+          },
+          "inputTokens": 2710,
+          "responseModel": "baseten/mammoth-1-20261021",
+          "provider": "BaseTen",
+          "costUsd": 0.000271
+        }
+      ]
+    }
+  ]
+}

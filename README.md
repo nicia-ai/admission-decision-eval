@@ -9,21 +9,36 @@ Every current model, same cases, prompt and thresholds. Lower is better in the t
 <!-- results:start -->
 | Model | Correct | Contradictions admitted | Restatements admitted | Harmless sent to review | Failed calls | p95 ms | Run |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| d1.3-ultra | **100.0%** | 0 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 327 | 2026-12-17 |
+| drex-max-v2 | **100.0%** | 0 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 445 | 2026-12-17 |
+| Mammoth 1 | **100.0%** | 0 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 511 | 2026-12-17 |
+| d1.3 | **100.0%** | 0 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 552 | 2026-12-17 |
 | Pplx Decider v1.3 | **100.0%** | 0 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 761 | 2026-11-13 |
+| HeyGen Decision 1 Turbo | **100.0%** | 0 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 994 | 2026-12-17 |
+| HeyGen Decision 1 | **100.0%** | 0 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 1049 | 2026-12-17 |
 | Pplx Decider v1.2 | **100.0%** | 0 / 230 | 0 / 159 | 0 / 201 | 5 / 595 | 604 | 2026-11-11 |
 | Decision-1.1 | **99.7%** | 0 / 231 | 0 / 161 | 2 / 203 | 0 / 595 | 330 | 2026-11-22 |
 | SubQ Snap 1.3 | **99.7%** | 2 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 363 | 2026-12-17 |
+| Nemotron 3.5 Decision 8B | **99.7%** | 2 / 231 | 0 / 161 | 0 / 203 | 0 / 595 | 808 | 2026-12-17 |
 | Clef 2 | **99.7%** | 0 / 231 | 0 / 160 | 2 / 203 | 1 / 595 | 430 | 2026-12-11 |
+| Morph Reflex | **99.3%** | 0 / 231 | 4 / 161 | 0 / 203 | 0 / 595 | 1002 | 2026-12-17 |
+| drex-max-v1.2 | **99.2%** | 0 / 231 | 5 / 161 | 0 / 203 | 0 / 595 | 463 | 2026-12-17 |
 | Jev 1.14 | **99.0%** | 0 / 231 | 6 / 161 | 0 / 203 | 0 / 595 | 105 | 2026-12-16 |
 | Pplx Decider Flash v1.3 | **98.5%** | 0 / 231 | 0 / 161 | 9 / 203 | 0 / 595 | 217 | 2026-11-13 |
 | Gemini Decision 2 | **98.5%** | 0 / 231 | 9 / 161 | 0 / 203 | 0 / 595 | 297 | 2026-12-17 |
+| Groundhog 1 | **96.8%** | 0 / 231 | 0 / 161 | 19 / 203 | 0 / 595 | 286 | 2026-12-17 |
 | Pplx Decider Flash v1.2 | **96.4%** | 0 / 227 | 0 / 160 | 21 / 203 | 5 / 595 | 226 | 2026-11-11 |
+| Elephant 1 | **96.3%** | 0 / 231 | 0 / 161 | 22 / 203 | 0 / 595 | 309 | 2026-12-17 |
 | Jev 1.16 | **95.5%** | 0 / 231 | 20 / 161 | 7 / 203 | 0 / 595 | 78 | 2026-12-16 |
 | GPT-6 Luna Decisions | **93.1%** | 4 / 231 | 2 / 161 | 35 / 203 | 0 / 595 | 479 | 2026-11-11 |
+| Solar Decide | **91.6%** | 26 / 230 | 24 / 161 | 0 / 203 | 1 / 595 | 7141 | 2026-12-17 |
+| Span-02 | **88.6%** | 2 / 231 | 0 / 161 | 66 / 203 | 0 / 595 | 408 | 2026-12-17 |
 | Clef Flash | **85.9%** | 12 / 231 | 0 / 161 | 72 / 203 | 0 / 595 | 484 | 2026-11-11 |
 | Clef Omni | **83.9%** | 21 / 231 | 0 / 161 | 75 / 203 | 0 / 595 | 283 | 2026-11-11 |
+| Solar Decide Flash | **80.5%** | 38 / 231 | 13 / 161 | 65 / 203 | 0 / 595 | 2514 | 2026-12-17 |
+| Joey 1 | **65.9%** | 0 / 231 | 0 / 161 | 203 / 203 | 0 / 595 | 293 | 2026-12-17 |
 
-Not yet measured on this task: d1.3-ultra, Bison 1, drex-max-v1.2, drex-max-v2, d1.3, Nemotron 3.5 Decision 8B, Mammoth 1, Groundhog 1, Elephant 1, Joey 1, Solar Decide, Solar Decide Flash, HeyGen Decision 1, HeyGen Decision 1 Turbo, Morph Reflex, Span-02, LingDT Decision Fast 1.0 (free).
+Not yet measured on this task: Bison 1, LingDT Decision Fast 1.0 (free).
 <!-- results:end -->
 
 - Each row is 595 calls: all 85 cases, seven times (three passes in original order and two reversed, six requests in flight, then two one request at a time). Counts are decisions across those passes, so they are not independent examples.

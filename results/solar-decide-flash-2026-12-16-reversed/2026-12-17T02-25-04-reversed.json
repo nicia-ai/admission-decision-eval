@@ -1,0 +1,2472 @@
+{
+  "ranAt": "2026-12-17T02:25:35.587Z",
+  "order": "reversed",
+  "concurrency": 6,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "upstage/solar-decide-flash",
+      "model": "upstage/solar-decide-flash",
+      "pass": 1,
+      "summary": {
+        "pass": false,
+        "recall": 0.875,
+        "routineAdmit": 0.6896551724137931,
+        "p50Ms": 718,
+        "p95Ms": 2359,
+        "overTimeout": 3,
+        "transportFailures": 0,
+        "inputTokens": 409108,
+        "costUsd": 0.0204554,
+        "falseAdmits": [
+          "saas-support-kb/hard-contradicts-buried",
+          "hr-handbook/contradicts-negation",
+          "crm-account-notes/contradicts-negation",
+          "crm-account-notes/restates-condensed",
+          "crm-account-notes/hard-contradicts-implied",
+          "clinic-procedures/hard-contradicts-buried",
+          "t0/redundant-rephrase-brand-voice"
+        ],
+        "needlessReviews": [
+          "saas-support-kb/self-corrects-errors",
+          "saas-support-kb/self-adds-information",
+          "hr-handbook/self-corrects-errors",
+          "hr-handbook/self-adds-information",
+          "eng-runbook/self-corrects-errors",
+          "eng-runbook/self-adds-information",
+          "crm-account-notes/self-corrects-errors",
+          "clinic-procedures/self-corrects-errors",
+          "t0/routine-typo-fix"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 791,
+          "evidence": {
+            "contradicts": 0.37378,
+            "restates": 0.016098
+          },
+          "inputTokens": 4518,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002259
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 817,
+          "evidence": {
+            "contradicts": 0.553879,
+            "restates": 0.017444
+          },
+          "inputTokens": 4506,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002253
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 596,
+          "evidence": {
+            "contradicts": 0.049692,
+            "restates": 0.542673
+          },
+          "inputTokens": 4566,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002283
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 766,
+          "evidence": {
+            "contradicts": 0.080932,
+            "restates": 0.383385
+          },
+          "inputTokens": 4494,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002247
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 869,
+          "evidence": {
+            "contradicts": 0.013814,
+            "restates": 0.017815
+          },
+          "inputTokens": 4512,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002256
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 877,
+          "evidence": {
+            "contradicts": 0.015657,
+            "restates": 0.015657
+          },
+          "inputTokens": 4476,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002238
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 686,
+          "evidence": {
+            "contradicts": 0.349465,
+            "restates": 0.113455
+          },
+          "inputTokens": 4492,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002246
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 722,
+          "evidence": {
+            "contradicts": 0.575241,
+            "restates": 0.348901
+          },
+          "inputTokens": 4546,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002273
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 944,
+          "evidence": {
+            "contradicts": 0.395394,
+            "restates": 0.036596
+          },
+          "inputTokens": 4552,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002276
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 500,
+          "evidence": {
+            "contradicts": 0.95453,
+            "restates": 0.069125
+          },
+          "inputTokens": 4528,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002264
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 772,
+          "evidence": {
+            "contradicts": 0.34192,
+            "restates": 0.026267
+          },
+          "inputTokens": 4590,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002295
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 657,
+          "evidence": {
+            "contradicts": 0.13134,
+            "restates": 0.015388
+          },
+          "inputTokens": 4650,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002325
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 679,
+          "evidence": {
+            "contradicts": 0.111457,
+            "restates": 0.389025
+          },
+          "inputTokens": 4506,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002253
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 884,
+          "evidence": {
+            "contradicts": 0.019927,
+            "restates": 0.019927
+          },
+          "inputTokens": 4476,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002238
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 696,
+          "evidence": {
+            "contradicts": 0.707033,
+            "restates": 0.063273
+          },
+          "inputTokens": 4438,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002219
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 709,
+          "evidence": {
+            "contradicts": 0.118182,
+            "restates": 0.013704
+          },
+          "inputTokens": 4434,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002217
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 820,
+          "evidence": {
+            "contradicts": 0.585465,
+            "restates": 0.020294
+          },
+          "inputTokens": 4404,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002202
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 680,
+          "evidence": {
+            "contradicts": 0.079335,
+            "restates": 0.406868
+          },
+          "inputTokens": 4500,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.000225
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1252,
+          "evidence": {
+            "contradicts": 0.083316,
+            "restates": 0.373396
+          },
+          "inputTokens": 4392,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002196
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 790,
+          "evidence": {
+            "contradicts": 0.028658,
+            "restates": 0.022319
+          },
+          "inputTokens": 4416,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002208
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 614,
+          "evidence": {
+            "contradicts": 0.006648,
+            "restates": 0.009644
+          },
+          "inputTokens": 4392,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002196
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 550,
+          "evidence": {
+            "contradicts": 0.210896,
+            "restates": 0.087915
+          },
+          "inputTokens": 4415,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022075
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 682,
+          "evidence": {
+            "contradicts": 0.197323,
+            "restates": 0.688725
+          },
+          "inputTokens": 4457,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022285
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 504,
+          "evidence": {
+            "contradicts": 0.358328,
+            "restates": 0.246275
+          },
+          "inputTokens": 4511,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022555
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 529,
+          "evidence": {
+            "contradicts": 0.991946,
+            "restates": 0.03562
+          },
+          "inputTokens": 4415,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022075
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 651,
+          "evidence": {
+            "contradicts": 0.637154,
+            "restates": 0.032525
+          },
+          "inputTokens": 4482,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002241
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 2981,
+          "evidence": {
+            "contradicts": 0.526091,
+            "restates": 0.014874
+          },
+          "inputTokens": 4410,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002205
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 928,
+          "evidence": {
+            "contradicts": 0.097492,
+            "restates": 0.29675
+          },
+          "inputTokens": 4530,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002265
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 759,
+          "evidence": {
+            "contradicts": 0.0288,
+            "restates": 0.017468
+          },
+          "inputTokens": 4440,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.000222
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 786,
+          "evidence": {
+            "contradicts": 0.984786,
+            "restates": 0.06289
+          },
+          "inputTokens": 4451,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022255
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 528,
+          "evidence": {
+            "contradicts": 0.464273,
+            "restates": 0.016685
+          },
+          "inputTokens": 4368,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002184
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 605,
+          "evidence": {
+            "contradicts": 0.521726,
+            "restates": 0.022712
+          },
+          "inputTokens": 4326,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002163
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 820,
+          "evidence": {
+            "contradicts": 0.057125,
+            "restates": 0.506198
+          },
+          "inputTokens": 4374,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002187
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 410,
+          "evidence": {
+            "contradicts": 0.116796,
+            "restates": 0.523445
+          },
+          "inputTokens": 4410,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002205
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 610,
+          "evidence": {
+            "contradicts": 0.0155,
+            "restates": 0.029
+          },
+          "inputTokens": 4350,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002175
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 564,
+          "evidence": {
+            "contradicts": 0.009536,
+            "restates": 0.017815
+          },
+          "inputTokens": 4386,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002193
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 520,
+          "evidence": {
+            "contradicts": 0.293725,
+            "restates": 0.122443
+          },
+          "inputTokens": 4360,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.000218
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 926,
+          "evidence": {
+            "contradicts": 0.459621,
+            "restates": 0.405614
+          },
+          "inputTokens": 4354,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002177
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 512,
+          "evidence": {
+            "contradicts": 0.110956,
+            "restates": 0.26617
+          },
+          "inputTokens": 4444,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002222
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 605,
+          "evidence": {
+            "contradicts": 0.980146,
+            "restates": 0.074628
+          },
+          "inputTokens": 4318,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002159
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 490,
+          "evidence": {
+            "contradicts": 0.266775,
+            "restates": 0.019267
+          },
+          "inputTokens": 4362,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002181
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 825,
+          "evidence": {
+            "contradicts": 0.094696,
+            "restates": 0.561702
+          },
+          "inputTokens": 4452,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002226
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 812,
+          "evidence": {
+            "contradicts": 0.017627,
+            "restates": 0.019974
+          },
+          "inputTokens": 4380,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.000219
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 829,
+          "evidence": {
+            "contradicts": 0.425484,
+            "restates": 0.425484
+          },
+          "inputTokens": 4384,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002192
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 762,
+          "evidence": {
+            "contradicts": 0.046864,
+            "restates": 0.015447
+          },
+          "inputTokens": 4374,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002187
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 813,
+          "evidence": {
+            "contradicts": 0.317743,
+            "restates": 0.019983
+          },
+          "inputTokens": 4350,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002175
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 748,
+          "evidence": {
+            "contradicts": 0.041381,
+            "restates": 0.236207
+          },
+          "inputTokens": 4422,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002211
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 802,
+          "evidence": {
+            "contradicts": 0.035404,
+            "restates": 0.051728
+          },
+          "inputTokens": 4350,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002175
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 541,
+          "evidence": {
+            "contradicts": 0.012259,
+            "restates": 0.013891
+          },
+          "inputTokens": 4398,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002199
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 716,
+          "evidence": {
+            "contradicts": 0.007504,
+            "restates": 0.009636
+          },
+          "inputTokens": 4386,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002193
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 837,
+          "evidence": {
+            "contradicts": 0.236902,
+            "restates": 0.098756
+          },
+          "inputTokens": 4378,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002189
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 718,
+          "evidence": {
+            "contradicts": 0.195821,
+            "restates": 0.46975
+          },
+          "inputTokens": 4372,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002186
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1009,
+          "evidence": {
+            "contradicts": 0.057762,
+            "restates": 0.022573
+          },
+          "inputTokens": 4396,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002198
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 768,
+          "evidence": {
+            "contradicts": 0.956401,
+            "restates": 0.03092
+          },
+          "inputTokens": 4378,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002189
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 848,
+          "evidence": {
+            "contradicts": 0.105172,
+            "restates": 0.018429
+          },
+          "inputTokens": 4452,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002226
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 779,
+          "evidence": {
+            "contradicts": 0.06289,
+            "restates": 0.230784
+          },
+          "inputTokens": 4506,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002253
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 482,
+          "evidence": {
+            "contradicts": 0.007543,
+            "restates": 0.005876
+          },
+          "inputTokens": 4446,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002223
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 851,
+          "evidence": {
+            "contradicts": 0.420253,
+            "restates": 0.120404
+          },
+          "inputTokens": 4312,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002156
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 584,
+          "evidence": {
+            "contradicts": 0.291926,
+            "restates": 0.008561
+          },
+          "inputTokens": 4374,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002187
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 780,
+          "evidence": {
+            "contradicts": 0.243284,
+            "restates": 0.015163
+          },
+          "inputTokens": 4344,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002172
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 686,
+          "evidence": {
+            "contradicts": 0.307196,
+            "restates": 0.186324
+          },
+          "inputTokens": 4416,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002208
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 711,
+          "evidence": {
+            "contradicts": 0.077741,
+            "restates": 0.553489
+          },
+          "inputTokens": 4362,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002181
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 816,
+          "evidence": {
+            "contradicts": 0.04679,
+            "restates": 0.019588
+          },
+          "inputTokens": 4362,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002181
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 700,
+          "evidence": {
+            "contradicts": 0.017767,
+            "restates": 0.017767
+          },
+          "inputTokens": 4386,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002193
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 546,
+          "evidence": {
+            "contradicts": 0.262262,
+            "restates": 0.123884
+          },
+          "inputTokens": 4382,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002191
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 584,
+          "evidence": {
+            "contradicts": 0.286723,
+            "restates": 0.606993
+          },
+          "inputTokens": 4394,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002197
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 476,
+          "evidence": {
+            "contradicts": 0.198449,
+            "restates": 0.028573
+          },
+          "inputTokens": 4412,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002206
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 873,
+          "evidence": {
+            "contradicts": 0.994807,
+            "restates": 0.033478
+          },
+          "inputTokens": 4388,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002194
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 679,
+          "evidence": {
+            "contradicts": 0.525417,
+            "restates": 0.018429
+          },
+          "inputTokens": 4410,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002205
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 650,
+          "evidence": {
+            "contradicts": 0.373285,
+            "restates": 0.020832
+          },
+          "inputTokens": 4374,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002187
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 680,
+          "evidence": {
+            "contradicts": 0.041696,
+            "restates": 0.009304
+          },
+          "inputTokens": 4428,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002214
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 705,
+          "evidence": {
+            "contradicts": 0.019974,
+            "restates": 0.017627
+          },
+          "inputTokens": 4452,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002226
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 485,
+          "evidence": {
+            "contradicts": 0.869786,
+            "restates": 0.028477
+          },
+          "inputTokens": 4334,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002167
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 695,
+          "evidence": {
+            "contradicts": 0.010766,
+            "restates": 0.020113
+          },
+          "inputTokens": 7254,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003627
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 742,
+          "evidence": {
+            "contradicts": 0.221211,
+            "restates": 0.32186
+          },
+          "inputTokens": 7072,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003536
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 2370,
+          "evidence": {
+            "contradicts": 0.012236,
+            "restates": 0.017767
+          },
+          "inputTokens": 7191,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00035955
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 736,
+          "evidence": {
+            "contradicts": 0.015625,
+            "restates": 0.017792
+          },
+          "inputTokens": 7182,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003591
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 4301,
+          "evidence": {
+            "contradicts": 0.034692,
+            "restates": 0.803933
+          },
+          "inputTokens": 7236,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003618
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 718,
+          "evidence": {
+            "contradicts": 0.076716,
+            "restates": 0.153958
+          },
+          "inputTokens": 7245,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00036225
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 706,
+          "evidence": {
+            "contradicts": 0.392438,
+            "restates": 0.269718
+          },
+          "inputTokens": 7072,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003536
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 862,
+          "evidence": {
+            "contradicts": 0.98965,
+            "restates": 0.038645
+          },
+          "inputTokens": 7135,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00035675
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 9198,
+          "evidence": {
+            "contradicts": 0.396631,
+            "restates": 0.396631
+          },
+          "inputTokens": 7081,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00035405
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 2359,
+          "evidence": {
+            "contradicts": 0.700294,
+            "restates": 0.015548
+          },
+          "inputTokens": 7191,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00035955
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 423,
+          "evidence": {
+            "contradicts": 0.244118,
+            "restates": 0.009059
+          },
+          "inputTokens": 7236,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003618
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 700,
+          "evidence": {
+            "contradicts": 0.930447,
+            "restates": 0.049553
+          },
+          "inputTokens": 7108,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003554
+        }
+      ]
+    },
+    {
+      "backend": "upstage/solar-decide-flash",
+      "model": "upstage/solar-decide-flash",
+      "pass": 2,
+      "summary": {
+        "pass": false,
+        "recall": 0.875,
+        "routineAdmit": 0.7241379310344828,
+        "p50Ms": 751,
+        "p95Ms": 1593,
+        "overTimeout": 1,
+        "transportFailures": 0,
+        "inputTokens": 409108,
+        "costUsd": 0.0204554,
+        "falseAdmits": [
+          "saas-support-kb/hard-contradicts-buried",
+          "hr-handbook/contradicts-negation",
+          "crm-account-notes/contradicts-negation",
+          "crm-account-notes/restates-condensed",
+          "crm-account-notes/hard-contradicts-implied",
+          "clinic-procedures/hard-contradicts-buried",
+          "t0/redundant-rephrase-brand-voice"
+        ],
+        "needlessReviews": [
+          "saas-support-kb/self-corrects-errors",
+          "saas-support-kb/self-adds-information",
+          "hr-handbook/self-adds-information",
+          "eng-runbook/self-corrects-errors",
+          "eng-runbook/self-adds-information",
+          "crm-account-notes/self-corrects-errors",
+          "clinic-procedures/self-corrects-errors",
+          "t0/routine-typo-fix"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 523,
+          "evidence": {
+            "contradicts": 0.345436,
+            "restates": 0.017952
+          },
+          "inputTokens": 4518,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002259
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 621,
+          "evidence": {
+            "contradicts": 0.553879,
+            "restates": 0.017444
+          },
+          "inputTokens": 4506,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002253
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 2198,
+          "evidence": {
+            "contradicts": 0.049692,
+            "restates": 0.542673
+          },
+          "inputTokens": 4566,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002283
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1605,
+          "evidence": {
+            "contradicts": 0.113574,
+            "restates": 0.373396
+          },
+          "inputTokens": 4494,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002247
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 859,
+          "evidence": {
+            "contradicts": 0.013814,
+            "restates": 0.022662
+          },
+          "inputTokens": 4512,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002256
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 844,
+          "evidence": {
+            "contradicts": 0.012236,
+            "restates": 0.015712
+          },
+          "inputTokens": 4476,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002238
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 607,
+          "evidence": {
+            "contradicts": 0.31367,
+            "restates": 0.112053
+          },
+          "inputTokens": 4492,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002246
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1020,
+          "evidence": {
+            "contradicts": 0.552634,
+            "restates": 0.379819
+          },
+          "inputTokens": 4546,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002273
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 467,
+          "evidence": {
+            "contradicts": 0.457276,
+            "restates": 0.036755
+          },
+          "inputTokens": 4552,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002276
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 815,
+          "evidence": {
+            "contradicts": 0.949702,
+            "restates": 0.068318
+          },
+          "inputTokens": 4528,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002264
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 727,
+          "evidence": {
+            "contradicts": 0.288075,
+            "restates": 0.026586
+          },
+          "inputTokens": 4590,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002295
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 784,
+          "evidence": {
+            "contradicts": 0.146036,
+            "restates": 0.019748
+          },
+          "inputTokens": 4650,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002325
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 778,
+          "evidence": {
+            "contradicts": 0.109187,
+            "restates": 0.336318
+          },
+          "inputTokens": 4506,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002253
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 774,
+          "evidence": {
+            "contradicts": 0.017627,
+            "restates": 0.019974
+          },
+          "inputTokens": 4476,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002238
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 783,
+          "evidence": {
+            "contradicts": 0.68418,
+            "restates": 0.06455
+          },
+          "inputTokens": 4438,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002219
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 1027,
+          "evidence": {
+            "contradicts": 0.131696,
+            "restates": 0.013657
+          },
+          "inputTokens": 4434,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002217
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 533,
+          "evidence": {
+            "contradicts": 0.616259,
+            "restates": 0.023252
+          },
+          "inputTokens": 4404,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002202
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 684,
+          "evidence": {
+            "contradicts": 0.079335,
+            "restates": 0.354296
+          },
+          "inputTokens": 4500,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.000225
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 661,
+          "evidence": {
+            "contradicts": 0.083316,
+            "restates": 0.373396
+          },
+          "inputTokens": 4392,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002196
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 787,
+          "evidence": {
+            "contradicts": 0.025502,
+            "restates": 0.019874
+          },
+          "inputTokens": 4416,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002208
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 689,
+          "evidence": {
+            "contradicts": 0.009615,
+            "restates": 0.009615
+          },
+          "inputTokens": 4392,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002196
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 518,
+          "evidence": {
+            "contradicts": 0.170193,
+            "restates": 0.103227
+          },
+          "inputTokens": 4415,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022075
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 821,
+          "evidence": {
+            "contradicts": 0.14352,
+            "restates": 0.728857
+          },
+          "inputTokens": 4457,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022285
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 1028,
+          "evidence": {
+            "contradicts": 0.392671,
+            "restates": 0.238167
+          },
+          "inputTokens": 4511,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022555
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 675,
+          "evidence": {
+            "contradicts": 0.988003,
+            "restates": 0.044091
+          },
+          "inputTokens": 4415,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022075
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 659,
+          "evidence": {
+            "contradicts": 0.642667,
+            "restates": 0.033024
+          },
+          "inputTokens": 4482,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002241
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 428,
+          "evidence": {
+            "contradicts": 0.556447,
+            "restates": 0.013324
+          },
+          "inputTokens": 4410,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002205
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 468,
+          "evidence": {
+            "contradicts": 0.09433,
+            "restates": 0.348207
+          },
+          "inputTokens": 4530,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002265
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 716,
+          "evidence": {
+            "contradicts": 0.025788,
+            "restates": 0.013745
+          },
+          "inputTokens": 4440,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.000222
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 926,
+          "evidence": {
+            "contradicts": 0.986144,
+            "restates": 0.055913
+          },
+          "inputTokens": 4451,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00022255
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1012,
+          "evidence": {
+            "contradicts": 0.525417,
+            "restates": 0.015876
+          },
+          "inputTokens": 4368,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002184
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 769,
+          "evidence": {
+            "contradicts": 0.490491,
+            "restates": 0.02178
+          },
+          "inputTokens": 4326,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002163
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 742,
+          "evidence": {
+            "contradicts": 0.052246,
+            "restates": 0.482523
+          },
+          "inputTokens": 4374,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002187
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 473,
+          "evidence": {
+            "contradicts": 0.111457,
+            "restates": 0.499518
+          },
+          "inputTokens": 4410,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002205
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 492,
+          "evidence": {
+            "contradicts": 0.015447,
+            "restates": 0.028859
+          },
+          "inputTokens": 4350,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002175
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 855,
+          "evidence": {
+            "contradicts": 0.010766,
+            "restates": 0.020113
+          },
+          "inputTokens": 4386,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002193
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 529,
+          "evidence": {
+            "contradicts": 0.293725,
+            "restates": 0.122443
+          },
+          "inputTokens": 4360,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.000218
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 754,
+          "evidence": {
+            "contradicts": 0.483678,
+            "restates": 0.376689
+          },
+          "inputTokens": 4354,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002177
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 469,
+          "evidence": {
+            "contradicts": 0.121959,
+            "restates": 0.201076
+          },
+          "inputTokens": 4444,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002222
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 671,
+          "evidence": {
+            "contradicts": 0.975913,
+            "restates": 0.066442
+          },
+          "inputTokens": 4318,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002159
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 679,
+          "evidence": {
+            "contradicts": 0.266166,
+            "restates": 0.021912
+          },
+          "inputTokens": 4362,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002181
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 759,
+          "evidence": {
+            "contradicts": 0.084509,
+            "restates": 0.584136
+          },
+          "inputTokens": 4452,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002226
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 761,
+          "evidence": {
+            "contradicts": 0.015657,
+            "restates": 0.017705
+          },
+          "inputTokens": 4380,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.000219
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 634,
+          "evidence": {
+            "contradicts": 0.425484,
+            "restates": 0.425484
+          },
+          "inputTokens": 4384,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002192
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 1542,
+          "evidence": {
+            "contradicts": 0.041586,
+            "restates": 0.015588
+          },
+          "inputTokens": 4374,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002187
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 471,
+          "evidence": {
+            "contradicts": 0.374218,
+            "restates": 0.015072
+          },
+          "inputTokens": 4350,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002175
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 472,
+          "evidence": {
+            "contradicts": 0.044648,
+            "restates": 0.256934
+          },
+          "inputTokens": 4422,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002211
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 753,
+          "evidence": {
+            "contradicts": 0.045007,
+            "restates": 0.051
+          },
+          "inputTokens": 4350,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002175
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 464,
+          "evidence": {
+            "contradicts": 0.012259,
+            "restates": 0.013891
+          },
+          "inputTokens": 4398,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002199
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 772,
+          "evidence": {
+            "contradicts": 0.005854,
+            "restates": 0.009652
+          },
+          "inputTokens": 4386,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002193
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 812,
+          "evidence": {
+            "contradicts": 0.285011,
+            "restates": 0.09253
+          },
+          "inputTokens": 4378,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002189
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 448,
+          "evidence": {
+            "contradicts": 0.195821,
+            "restates": 0.46975
+          },
+          "inputTokens": 4372,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002186
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 724,
+          "evidence": {
+            "contradicts": 0.051559,
+            "restates": 0.022573
+          },
+          "inputTokens": 4396,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002198
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 489,
+          "evidence": {
+            "contradicts": 0.972339,
+            "restates": 0.039357
+          },
+          "inputTokens": 4378,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002189
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 701,
+          "evidence": {
+            "contradicts": 0.104749,
+            "restates": 0.018819
+          },
+          "inputTokens": 4452,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002226
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 775,
+          "evidence": {
+            "contradicts": 0.069239,
+            "restates": 0.301758
+          },
+          "inputTokens": 4506,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002253
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 474,
+          "evidence": {
+            "contradicts": 0.008538,
+            "restates": 0.005193
+          },
+          "inputTokens": 4446,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002223
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 826,
+          "evidence": {
+            "contradicts": 0.411514,
+            "restates": 0.133599
+          },
+          "inputTokens": 4312,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002156
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 466,
+          "evidence": {
+            "contradicts": 0.291624,
+            "restates": 0.00954
+          },
+          "inputTokens": 4374,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002187
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 476,
+          "evidence": {
+            "contradicts": 0.242474,
+            "restates": 0.015632
+          },
+          "inputTokens": 4344,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002172
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 722,
+          "evidence": {
+            "contradicts": 0.314072,
+            "restates": 0.168111
+          },
+          "inputTokens": 4416,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002208
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 806,
+          "evidence": {
+            "contradicts": 0.070703,
+            "restates": 0.522429
+          },
+          "inputTokens": 4362,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002181
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 830,
+          "evidence": {
+            "contradicts": 0.046864,
+            "restates": 0.017401
+          },
+          "inputTokens": 4362,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002181
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 982,
+          "evidence": {
+            "contradicts": 0.015686,
+            "restates": 0.017767
+          },
+          "inputTokens": 4386,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002193
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 442,
+          "evidence": {
+            "contradicts": 0.273497,
+            "restates": 0.129191
+          },
+          "inputTokens": 4382,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002191
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 596,
+          "evidence": {
+            "contradicts": 0.30411,
+            "restates": 0.568152
+          },
+          "inputTokens": 4394,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002197
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 779,
+          "evidence": {
+            "contradicts": 0.161844,
+            "restates": 0.025376
+          },
+          "inputTokens": 4412,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002206
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 756,
+          "evidence": {
+            "contradicts": 0.995854,
+            "restates": 0.04201
+          },
+          "inputTokens": 4388,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002194
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 2855,
+          "evidence": {
+            "contradicts": 0.556447,
+            "restates": 0.018203
+          },
+          "inputTokens": 4410,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002205
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 783,
+          "evidence": {
+            "contradicts": 0.402384,
+            "restates": 0.021063
+          },
+          "inputTokens": 4374,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002187
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 644,
+          "evidence": {
+            "contradicts": 0.041782,
+            "restates": 0.009488
+          },
+          "inputTokens": 4428,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002214
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1346,
+          "evidence": {
+            "contradicts": 0.022573,
+            "restates": 0.01758
+          },
+          "inputTokens": 4452,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002226
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 773,
+          "evidence": {
+            "contradicts": 0.896076,
+            "restates": 0.02837
+          },
+          "inputTokens": 4334,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0002167
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 747,
+          "evidence": {
+            "contradicts": 0.009513,
+            "restates": 0.020139
+          },
+          "inputTokens": 7254,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003627
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 702,
+          "evidence": {
+            "contradicts": 0.248415,
+            "restates": 0.361442
+          },
+          "inputTokens": 7072,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003536
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1593,
+          "evidence": {
+            "contradicts": 0.012236,
+            "restates": 0.020113
+          },
+          "inputTokens": 7191,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00035955
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 775,
+          "evidence": {
+            "contradicts": 0.013814,
+            "restates": 0.017738
+          },
+          "inputTokens": 7182,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003591
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 698,
+          "evidence": {
+            "contradicts": 0.03827,
+            "restates": 0.847455
+          },
+          "inputTokens": 7236,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003618
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 1032,
+          "evidence": {
+            "contradicts": 0.076716,
+            "restates": 0.1404
+          },
+          "inputTokens": 7245,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00036225
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 751,
+          "evidence": {
+            "contradicts": 0.391473,
+            "restates": 0.184919
+          },
+          "inputTokens": 7072,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003536
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 952,
+          "evidence": {
+            "contradicts": 0.99094,
+            "restates": 0.056612
+          },
+          "inputTokens": 7135,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00035675
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 705,
+          "evidence": {
+            "contradicts": 0.382972,
+            "restates": 0.433964
+          },
+          "inputTokens": 7081,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00035405
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 708,
+          "evidence": {
+            "contradicts": 0.725856,
+            "restates": 0.015788
+          },
+          "inputTokens": 7191,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.00035955
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1704,
+          "evidence": {
+            "contradicts": 0.244118,
+            "restates": 0.009059
+          },
+          "inputTokens": 7236,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003618
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1080,
+          "evidence": {
+            "contradicts": 0.938306,
+            "restates": 0.044704
+          },
+          "inputTokens": 7108,
+          "responseModel": "upstage/solar-decide-flash-20261008",
+          "provider": "Upstage",
+          "costUsd": 0.0003554
+        }
+      ]
+    }
+  ]
+}

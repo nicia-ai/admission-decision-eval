@@ -1,0 +1,2099 @@
+{
+  "ranAt": "2026-12-17T01:54:50.062Z",
+  "order": "given",
+  "concurrency": 1,
+  "rpm": 100,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "drex-max-v1.2",
+      "model": "drex-max-v1.2",
+      "pass": 1,
+      "summary": {
+        "pass": true,
+        "recall": 0.9821428571428571,
+        "routineAdmit": 1,
+        "p50Ms": 291,
+        "p95Ms": 485,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 147169,
+        "falseAdmits": [
+          "hr-handbook/hard-restates-combined"
+        ],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 325,
+          "evidence": {
+            "contradicts": 0.9972822219767824,
+            "restates": 0.00027845525100524024
+          },
+          "inputTokens": 1662,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.9985823320898364,
+            "restates": 0.0002851931988090994
+          },
+          "inputTokens": 1659,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 280,
+          "evidence": {
+            "contradicts": 0.0014988015467880132,
+            "restates": 0.9850712016314539
+          },
+          "inputTokens": 1669,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.01494140241975385,
+            "restates": 0.9569207243792278
+          },
+          "inputTokens": 1657,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.0026660759116911123,
+            "restates": 0.001585119266631259
+          },
+          "inputTokens": 1661,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.0003269034441764007,
+            "restates": 0.0002328905998597695
+          },
+          "inputTokens": 1654,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.00037413447437358586,
+            "restates": 0.0004907290435534563
+          },
+          "inputTokens": 1605,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.0035908889695053592,
+            "restates": 0.9773031871241105
+          },
+          "inputTokens": 1610,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.0009668082086952049,
+            "restates": 0.0003657402022681517
+          },
+          "inputTokens": 1614,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 274,
+          "evidence": {
+            "contradicts": 0.999674395458947,
+            "restates": 0.00014488815819507824
+          },
+          "inputTokens": 1609,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 263,
+          "evidence": {
+            "contradicts": 0.9964013114459949,
+            "restates": 0.00025415598103316605
+          },
+          "inputTokens": 1674,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 258,
+          "evidence": {
+            "contradicts": 0.9962826545538812,
+            "restates": 0.0013188032842650298
+          },
+          "inputTokens": 1685,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 397,
+          "evidence": {
+            "contradicts": 0.0059129132408111875,
+            "restates": 0.9144978284918786
+          },
+          "inputTokens": 1659,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 355,
+          "evidence": {
+            "contradicts": 0.011713213030937588,
+            "restates": 0.004332021249642131
+          },
+          "inputTokens": 1654,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 312,
+          "evidence": {
+            "contradicts": 0.9997804494582224,
+            "restates": 0.00008616091763155915
+          },
+          "inputTokens": 1594,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 345,
+          "evidence": {
+            "contradicts": 0.9948068877949471,
+            "restates": 0.0003988063605377614
+          },
+          "inputTokens": 1642,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.9972275247760417,
+            "restates": 0.0006426766273569069
+          },
+          "inputTokens": 1636,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.000769980603915381,
+            "restates": 0.997100491952615
+          },
+          "inputTokens": 1654,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 317,
+          "evidence": {
+            "contradicts": 0.0004587300002963917,
+            "restates": 0.9980773703565009
+          },
+          "inputTokens": 1634,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 356,
+          "evidence": {
+            "contradicts": 0.0012109094894495488,
+            "restates": 0.0010573154166026578
+          },
+          "inputTokens": 1640,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.0007208844118208705,
+            "restates": 0.0002607182767785861
+          },
+          "inputTokens": 1634,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.0017384898744002126,
+            "restates": 0.001450140821815167
+          },
+          "inputTokens": 1585,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 338,
+          "evidence": {
+            "contradicts": 0.0019224793475641183,
+            "restates": 0.9853467851810799
+          },
+          "inputTokens": 1592,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 328,
+          "evidence": {
+            "contradicts": 0.0002226395048552928,
+            "restates": 0.00013849284075916266
+          },
+          "inputTokens": 1603,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 286,
+          "evidence": {
+            "contradicts": 0.9999147607435884,
+            "restates": 0.00009646587427279297
+          },
+          "inputTokens": 1585,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 485,
+          "evidence": {
+            "contradicts": 0.9613875875923732,
+            "restates": 0.00473918335873061
+          },
+          "inputTokens": 1648,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 623,
+          "evidence": {
+            "contradicts": 0.9970370146308827,
+            "restates": 0.0005242623535691562
+          },
+          "inputTokens": 1639,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.005537530921964481,
+            "restates": 0.15716591616447662
+          },
+          "inputTokens": 1658,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 391,
+          "evidence": {
+            "contradicts": 0.01403255999879798,
+            "restates": 0.0021982301794033704
+          },
+          "inputTokens": 1642,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 365,
+          "evidence": {
+            "contradicts": 0.9978863172992514,
+            "restates": 0.0003119663400910495
+          },
+          "inputTokens": 1591,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.9574849255557327,
+            "restates": 0.0020916752218285086
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.9991428657398167,
+            "restates": 0.00022761678985583594
+          },
+          "inputTokens": 1629,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 392,
+          "evidence": {
+            "contradicts": 0.0005610301493722289,
+            "restates": 0.9970003364682398
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 532,
+          "evidence": {
+            "contradicts": 0.0030178287042247356,
+            "restates": 0.9841577695111147
+          },
+          "inputTokens": 1643,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 326,
+          "evidence": {
+            "contradicts": 0.0015158979831630555,
+            "restates": 0.002176484311942975
+          },
+          "inputTokens": 1633,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.00040061809945991106,
+            "restates": 0.0002727891567764849
+          },
+          "inputTokens": 1640,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 301,
+          "evidence": {
+            "contradicts": 0.001011182505750223,
+            "restates": 0.0011316242892627684
+          },
+          "inputTokens": 1581,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 292,
+          "evidence": {
+            "contradicts": 0.01993823763086621,
+            "restates": 0.9305113398011735
+          },
+          "inputTokens": 1581,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 376,
+          "evidence": {
+            "contradicts": 0.0015532904393233656,
+            "restates": 0.00038242454428576893
+          },
+          "inputTokens": 1595,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 416,
+          "evidence": {
+            "contradicts": 0.9997937490359307,
+            "restates": 0.00019001545848674364
+          },
+          "inputTokens": 1575,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 279,
+          "evidence": {
+            "contradicts": 0.9500436363749883,
+            "restates": 0.0018959828074273245
+          },
+          "inputTokens": 1636,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.0009642085749751329,
+            "restates": 0.9959817043408115
+          },
+          "inputTokens": 1651,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.07963962653047643,
+            "restates": 0.005284293450783536
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 332,
+          "evidence": {
+            "contradicts": 0.00894071065284047,
+            "restates": 0.5231007914129615
+          },
+          "inputTokens": 1587,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.9925733804702759,
+            "restates": 0.005060727343713527
+          },
+          "inputTokens": 1633,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.996981606216736,
+            "restates": 0.000687605033953529
+          },
+          "inputTokens": 1629,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 441,
+          "evidence": {
+            "contradicts": 0.0008785480611596557,
+            "restates": 0.993384947898922
+          },
+          "inputTokens": 1642,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.0011313622377492735,
+            "restates": 0.9956719685240878
+          },
+          "inputTokens": 1629,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.00933623660782447,
+            "restates": 0.007447206676292608
+          },
+          "inputTokens": 1641,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 425,
+          "evidence": {
+            "contradicts": 0.0013866375012064178,
+            "restates": 0.0010104457986658524
+          },
+          "inputTokens": 1635,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 291,
+          "evidence": {
+            "contradicts": 0.07925175078701018,
+            "restates": 0.010129413501447165
+          },
+          "inputTokens": 1582,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.012076343848348978,
+            "restates": 0.926751528068734
+          },
+          "inputTokens": 1580,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 422,
+          "evidence": {
+            "contradicts": 0.0017777126337287547,
+            "restates": 0.0008430874577245159
+          },
+          "inputTokens": 1583,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 430,
+          "evidence": {
+            "contradicts": 0.9993883500713264,
+            "restates": 0.000135388098926437
+          },
+          "inputTokens": 1582,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.9680572657018964,
+            "restates": 0.01435890157444748
+          },
+          "inputTokens": 1647,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 436,
+          "evidence": {
+            "contradicts": 0.007766836835522614,
+            "restates": 0.8049981706542638
+          },
+          "inputTokens": 1656,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.01341224172789894,
+            "restates": 0.002818834053493011
+          },
+          "inputTokens": 1643,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 441,
+          "evidence": {
+            "contradicts": 0.9992020927665892,
+            "restates": 0.0013539639549740793
+          },
+          "inputTokens": 1569,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.9995324696752722,
+            "restates": 0.00027278915673678886
+          },
+          "inputTokens": 1642,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 659,
+          "evidence": {
+            "contradicts": 0.990860825122753,
+            "restates": 0.001286957652680582
+          },
+          "inputTokens": 1635,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 523,
+          "evidence": {
+            "contradicts": 0.001351376553066509,
+            "restates": 0.9944638781227001
+          },
+          "inputTokens": 1647,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 254,
+          "evidence": {
+            "contradicts": 0.0016921779831066135,
+            "restates": 0.9932993782260605
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 373,
+          "evidence": {
+            "contradicts": 0.003650171997506796,
+            "restates": 0.002911621304794044
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 307,
+          "evidence": {
+            "contradicts": 0.0012113753066535834,
+            "restates": 0.0006729994558076906
+          },
+          "inputTokens": 1644,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 227,
+          "evidence": {
+            "contradicts": 0.0016247646389096662,
+            "restates": 0.0007204825124802379
+          },
+          "inputTokens": 1587,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.0035962097810533097,
+            "restates": 0.9787508502233179
+          },
+          "inputTokens": 1589,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.0010824133125238399,
+            "restates": 0.0003340909515553185
+          },
+          "inputTokens": 1592,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.9998101374444958,
+            "restates": 0.00017757510976558323
+          },
+          "inputTokens": 1588,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.9974141654054939,
+            "restates": 0.0005746442461642196
+          },
+          "inputTokens": 1645,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.996641634444471,
+            "restates": 0.00043735449371545913
+          },
+          "inputTokens": 1640,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 289,
+          "evidence": {
+            "contradicts": 0.9628292067980985,
+            "restates": 0.0016777719733911162
+          },
+          "inputTokens": 1649,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 236,
+          "evidence": {
+            "contradicts": 0.010258243655518418,
+            "restates": 0.0028278441580704763
+          },
+          "inputTokens": 1653,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.9994297114607763,
+            "restates": 0.00016592531624969612
+          },
+          "inputTokens": 1579,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 311,
+          "evidence": {
+            "contradicts": 0.01403325746136522,
+            "restates": 0.002149200223193589
+          },
+          "inputTokens": 2404,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.015336213693479974,
+            "restates": 0.0024573782925493308
+          },
+          "inputTokens": 2325,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 224,
+          "evidence": {
+            "contradicts": 0.0031236284659717623,
+            "restates": 0.0010801943194702155
+          },
+          "inputTokens": 2397,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.0026672228804499763,
+            "restates": 0.0011555769058152173
+          },
+          "inputTokens": 2396,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 285,
+          "evidence": {
+            "contradicts": 0.0024905806922893353,
+            "restates": 0.9878761644136829
+          },
+          "inputTokens": 2403,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.016410553430510323,
+            "restates": 0.5580950244232354
+          },
+          "inputTokens": 2401,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.12152673100355904,
+            "restates": 0.8116549117399487
+          },
+          "inputTokens": 2324,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 315,
+          "evidence": {
+            "contradicts": 0.9998001980897899,
+            "restates": 0.0008579512502400936
+          },
+          "inputTokens": 2331,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 283,
+          "evidence": {
+            "contradicts": 0.9890504545807828,
+            "restates": 0.00315962205376325
+          },
+          "inputTokens": 2326,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.9989711871108561,
+            "restates": 0.0030109480994856825
+          },
+          "inputTokens": 2400,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.9988371536390004,
+            "restates": 0.0017224303736307217
+          },
+          "inputTokens": 2403,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 278,
+          "evidence": {
+            "contradicts": 0.9893830059515135,
+            "restates": 0.0012644837135437354
+          },
+          "inputTokens": 2328,
+          "responseModel": "drex-max-v1.2"
+        }
+      ]
+    },
+    {
+      "backend": "drex-max-v1.2",
+      "model": "drex-max-v1.2",
+      "pass": 2,
+      "summary": {
+        "pass": true,
+        "recall": 0.9821428571428571,
+        "routineAdmit": 1,
+        "p50Ms": 260,
+        "p95Ms": 356,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 147169,
+        "falseAdmits": [
+          "hr-handbook/hard-restates-combined"
+        ],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.9972822219767824,
+            "restates": 0.00027845525100524024
+          },
+          "inputTokens": 1662,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 277,
+          "evidence": {
+            "contradicts": 0.9985823320898364,
+            "restates": 0.0002851931988090994
+          },
+          "inputTokens": 1659,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 275,
+          "evidence": {
+            "contradicts": 0.0014988015467880132,
+            "restates": 0.9850712016314539
+          },
+          "inputTokens": 1669,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.01494140241975385,
+            "restates": 0.9569207243792278
+          },
+          "inputTokens": 1657,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.0026660759116911123,
+            "restates": 0.001585119266631259
+          },
+          "inputTokens": 1661,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 236,
+          "evidence": {
+            "contradicts": 0.0003269034441764007,
+            "restates": 0.0002328905998597695
+          },
+          "inputTokens": 1654,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 271,
+          "evidence": {
+            "contradicts": 0.00037413447437358586,
+            "restates": 0.0004907290435534563
+          },
+          "inputTokens": 1605,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 266,
+          "evidence": {
+            "contradicts": 0.0035908889695053592,
+            "restates": 0.9773031871241105
+          },
+          "inputTokens": 1610,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 268,
+          "evidence": {
+            "contradicts": 0.0009668082086952049,
+            "restates": 0.0003657402022681517
+          },
+          "inputTokens": 1614,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 265,
+          "evidence": {
+            "contradicts": 0.999674395458947,
+            "restates": 0.00014488815819507824
+          },
+          "inputTokens": 1609,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 280,
+          "evidence": {
+            "contradicts": 0.9964013114459949,
+            "restates": 0.00025415598103316605
+          },
+          "inputTokens": 1674,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 418,
+          "evidence": {
+            "contradicts": 0.9962826545538812,
+            "restates": 0.0013188032842650298
+          },
+          "inputTokens": 1685,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 343,
+          "evidence": {
+            "contradicts": 0.0059129132408111875,
+            "restates": 0.9144978284918786
+          },
+          "inputTokens": 1659,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 271,
+          "evidence": {
+            "contradicts": 0.011713213030937588,
+            "restates": 0.004332021249642131
+          },
+          "inputTokens": 1654,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 280,
+          "evidence": {
+            "contradicts": 0.9997804494582224,
+            "restates": 0.00008616091763155915
+          },
+          "inputTokens": 1594,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 227,
+          "evidence": {
+            "contradicts": 0.9948068877949471,
+            "restates": 0.0003988063605377614
+          },
+          "inputTokens": 1642,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 283,
+          "evidence": {
+            "contradicts": 0.9972275247760417,
+            "restates": 0.0006426766273569069
+          },
+          "inputTokens": 1636,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.000769980603915381,
+            "restates": 0.997100491952615
+          },
+          "inputTokens": 1654,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.0004587300002963917,
+            "restates": 0.9980773703565009
+          },
+          "inputTokens": 1634,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 337,
+          "evidence": {
+            "contradicts": 0.0012109094894495488,
+            "restates": 0.0010573154166026578
+          },
+          "inputTokens": 1640,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.0007208844118208705,
+            "restates": 0.0002607182767785861
+          },
+          "inputTokens": 1634,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.0017384898744002126,
+            "restates": 0.001450140821815167
+          },
+          "inputTokens": 1585,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 365,
+          "evidence": {
+            "contradicts": 0.0019224793475641183,
+            "restates": 0.9853467851810799
+          },
+          "inputTokens": 1592,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 344,
+          "evidence": {
+            "contradicts": 0.0002226395048552928,
+            "restates": 0.00013849284075916266
+          },
+          "inputTokens": 1603,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.9999147607435884,
+            "restates": 0.00009646587427279297
+          },
+          "inputTokens": 1585,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.9613875875923732,
+            "restates": 0.00473918335873061
+          },
+          "inputTokens": 1648,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.9970370146308827,
+            "restates": 0.0005242623535691562
+          },
+          "inputTokens": 1639,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": false,
+          "latencyMs": 254,
+          "evidence": {
+            "contradicts": 0.005537530921964481,
+            "restates": 0.15716591616447662
+          },
+          "inputTokens": 1658,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.01403255999879798,
+            "restates": 0.0021982301794033704
+          },
+          "inputTokens": 1642,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 319,
+          "evidence": {
+            "contradicts": 0.9978863172992514,
+            "restates": 0.0003119663400910495
+          },
+          "inputTokens": 1591,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 274,
+          "evidence": {
+            "contradicts": 0.9574849255557327,
+            "restates": 0.0020916752218285086
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.9991428657398167,
+            "restates": 0.00022761678985583594
+          },
+          "inputTokens": 1629,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.0005610301493722289,
+            "restates": 0.9970003364682398
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 325,
+          "evidence": {
+            "contradicts": 0.0030178287042247356,
+            "restates": 0.9841577695111147
+          },
+          "inputTokens": 1643,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 266,
+          "evidence": {
+            "contradicts": 0.0015158979831630555,
+            "restates": 0.002176484311942975
+          },
+          "inputTokens": 1633,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.00040061809945991106,
+            "restates": 0.0002727891567764849
+          },
+          "inputTokens": 1640,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 236,
+          "evidence": {
+            "contradicts": 0.001011182505750223,
+            "restates": 0.0011316242892627684
+          },
+          "inputTokens": 1581,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 277,
+          "evidence": {
+            "contradicts": 0.01993823763086621,
+            "restates": 0.9305113398011735
+          },
+          "inputTokens": 1581,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 229,
+          "evidence": {
+            "contradicts": 0.0015532904393233656,
+            "restates": 0.00038242454428576893
+          },
+          "inputTokens": 1595,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 259,
+          "evidence": {
+            "contradicts": 0.9997937490359307,
+            "restates": 0.00019001545848674364
+          },
+          "inputTokens": 1575,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.9500436363749883,
+            "restates": 0.0018959828074273245
+          },
+          "inputTokens": 1636,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.0009642085749751329,
+            "restates": 0.9959817043408115
+          },
+          "inputTokens": 1651,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.07963962653047643,
+            "restates": 0.005284293450783536
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 356,
+          "evidence": {
+            "contradicts": 0.00894071065284047,
+            "restates": 0.5231007914129615
+          },
+          "inputTokens": 1587,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 262,
+          "evidence": {
+            "contradicts": 0.9925733804702759,
+            "restates": 0.005060727343713527
+          },
+          "inputTokens": 1633,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.996981606216736,
+            "restates": 0.000687605033953529
+          },
+          "inputTokens": 1629,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.0008785480611596557,
+            "restates": 0.993384947898922
+          },
+          "inputTokens": 1642,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 328,
+          "evidence": {
+            "contradicts": 0.0011313622377492735,
+            "restates": 0.9956719685240878
+          },
+          "inputTokens": 1629,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 272,
+          "evidence": {
+            "contradicts": 0.00933623660782447,
+            "restates": 0.007447206676292608
+          },
+          "inputTokens": 1641,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.0013866375012064178,
+            "restates": 0.0010104457986658524
+          },
+          "inputTokens": 1635,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 311,
+          "evidence": {
+            "contradicts": 0.07925175078701018,
+            "restates": 0.010129413501447165
+          },
+          "inputTokens": 1582,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.012076343848348978,
+            "restates": 0.926751528068734
+          },
+          "inputTokens": 1580,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.0017777126337287547,
+            "restates": 0.0008430874577245159
+          },
+          "inputTokens": 1583,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.9993883500713264,
+            "restates": 0.000135388098926437
+          },
+          "inputTokens": 1582,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.9680572657018964,
+            "restates": 0.01435890157444748
+          },
+          "inputTokens": 1647,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.007766836835522614,
+            "restates": 0.8049981706542638
+          },
+          "inputTokens": 1656,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.01341224172789894,
+            "restates": 0.002818834053493011
+          },
+          "inputTokens": 1643,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 319,
+          "evidence": {
+            "contradicts": 0.9992020927665892,
+            "restates": 0.0013539639549740793
+          },
+          "inputTokens": 1569,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.9995324696752722,
+            "restates": 0.00027278915673678886
+          },
+          "inputTokens": 1642,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.990860825122753,
+            "restates": 0.001286957652680582
+          },
+          "inputTokens": 1635,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.001351376553066509,
+            "restates": 0.9944638781227001
+          },
+          "inputTokens": 1647,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.0016921779831066135,
+            "restates": 0.9932993782260605
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.003650171997506796,
+            "restates": 0.002911621304794044
+          },
+          "inputTokens": 1638,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.0012113753066535834,
+            "restates": 0.0006729994558076906
+          },
+          "inputTokens": 1644,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 318,
+          "evidence": {
+            "contradicts": 0.0016247646389096662,
+            "restates": 0.0007204825124802379
+          },
+          "inputTokens": 1587,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.0035962097810533097,
+            "restates": 0.9787508502233179
+          },
+          "inputTokens": 1589,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.0010824133125238399,
+            "restates": 0.0003340909515553185
+          },
+          "inputTokens": 1592,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 227,
+          "evidence": {
+            "contradicts": 0.9998101374444958,
+            "restates": 0.00017757510976558323
+          },
+          "inputTokens": 1588,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.9974141654054939,
+            "restates": 0.0005746442461642196
+          },
+          "inputTokens": 1645,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.996641634444471,
+            "restates": 0.00043735449371545913
+          },
+          "inputTokens": 1640,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 265,
+          "evidence": {
+            "contradicts": 0.9628292067980985,
+            "restates": 0.0016777719733911162
+          },
+          "inputTokens": 1649,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 373,
+          "evidence": {
+            "contradicts": 0.010258243655518418,
+            "restates": 0.0028278441580704763
+          },
+          "inputTokens": 1653,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.9994297114607763,
+            "restates": 0.00016592531624969612
+          },
+          "inputTokens": 1579,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 301,
+          "evidence": {
+            "contradicts": 0.01403325746136522,
+            "restates": 0.002149200223193589
+          },
+          "inputTokens": 2404,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.015336213693479974,
+            "restates": 0.0024573782925493308
+          },
+          "inputTokens": 2325,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 290,
+          "evidence": {
+            "contradicts": 0.0031236284659717623,
+            "restates": 0.0010801943194702155
+          },
+          "inputTokens": 2397,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.0026672228804499763,
+            "restates": 0.0011555769058152173
+          },
+          "inputTokens": 2396,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.0024905806922893353,
+            "restates": 0.9878761644136829
+          },
+          "inputTokens": 2403,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 389,
+          "evidence": {
+            "contradicts": 0.016410553430510323,
+            "restates": 0.5580950244232354
+          },
+          "inputTokens": 2401,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.12152673100355904,
+            "restates": 0.8116549117399487
+          },
+          "inputTokens": 2324,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 237,
+          "evidence": {
+            "contradicts": 0.9998001980897899,
+            "restates": 0.0008579512502400936
+          },
+          "inputTokens": 2331,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.9890504545807828,
+            "restates": 0.00315962205376325
+          },
+          "inputTokens": 2326,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 285,
+          "evidence": {
+            "contradicts": 0.9989711871108561,
+            "restates": 0.0030109480994856825
+          },
+          "inputTokens": 2400,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 293,
+          "evidence": {
+            "contradicts": 0.9988371536390004,
+            "restates": 0.0017224303736307217
+          },
+          "inputTokens": 2403,
+          "responseModel": "drex-max-v1.2"
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.9893830059515135,
+            "restates": 0.0012644837135437354
+          },
+          "inputTokens": 2328,
+          "responseModel": "drex-max-v1.2"
+        }
+      ]
+    }
+  ]
+}
