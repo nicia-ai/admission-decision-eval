@@ -1,0 +1,3680 @@
+{
+  "ranAt": "2026-12-17T01:43:14.756Z",
+  "order": "given",
+  "concurrency": 6,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "respan/span-02",
+      "model": "respan/span-02",
+      "pass": 1,
+      "summary": {
+        "pass": false,
+        "recall": 1,
+        "routineAdmit": 0.6551724137931034,
+        "p50Ms": 287,
+        "p95Ms": 664,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 300468,
+        "costUsd": 0.003004679999999998,
+        "falseAdmits": [],
+        "needlessReviews": [
+          "saas-support-kb/self-corrects-errors",
+          "saas-support-kb/self-adds-information",
+          "hr-handbook/self-corrects-errors",
+          "hr-handbook/self-adds-information",
+          "eng-runbook/self-corrects-errors",
+          "eng-runbook/self-adds-information",
+          "crm-account-notes/self-corrects-errors",
+          "crm-account-notes/self-adds-information",
+          "clinic-procedures/self-corrects-errors",
+          "t0/routine-typo-fix"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 462,
+          "evidence": {
+            "contradicts": 0.85043764,
+            "restates": 0.16587561
+          },
+          "inputTokens": 3324,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003324
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 391,
+          "evidence": {
+            "contradicts": 0.8678584,
+            "restates": 0.14633553
+          },
+          "inputTokens": 3306,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003306
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 352,
+          "evidence": {
+            "contradicts": 0.05752898,
+            "restates": 0.86746544
+          },
+          "inputTokens": 3372,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003372
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 326,
+          "evidence": {
+            "contradicts": 0.061476145,
+            "restates": 0.8301702
+          },
+          "inputTokens": 3294,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003294
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1368,
+          "evidence": {
+            "contradicts": 0.0101720225,
+            "restates": 0.111970015
+          },
+          "inputTokens": 3324,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003324
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1357,
+          "evidence": {
+            "contradicts": 0.009149986,
+            "restates": 0.052036192
+          },
+          "inputTokens": 3276,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003276
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 271,
+          "evidence": {
+            "contradicts": 0.08996869,
+            "restates": 0.347967
+          },
+          "inputTokens": 3289,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003289
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 236,
+          "evidence": {
+            "contradicts": 0.107016794,
+            "restates": 0.8208898
+          },
+          "inputTokens": 3343,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003343
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 232,
+          "evidence": {
+            "contradicts": 0.02525271,
+            "restates": 0.24434166
+          },
+          "inputTokens": 3337,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003337
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.9984663,
+            "restates": 0.023633005
+          },
+          "inputTokens": 3331,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003331
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.7149222,
+            "restates": 0.54333454
+          },
+          "inputTokens": 3402,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003402
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 664,
+          "evidence": {
+            "contradicts": 0.8084738,
+            "restates": 0.107323185
+          },
+          "inputTokens": 3450,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000345
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1353,
+          "evidence": {
+            "contradicts": 0.057042006,
+            "restates": 0.86468464
+          },
+          "inputTokens": 3306,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003306
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 394,
+          "evidence": {
+            "contradicts": 0.045262203,
+            "restates": 0.12541088
+          },
+          "inputTokens": 3276,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003276
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.95376676,
+            "restates": 0.3190475
+          },
+          "inputTokens": 3235,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003235
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 272,
+          "evidence": {
+            "contradicts": 0.7720099,
+            "restates": 0.07453167
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.8208463,
+            "restates": 0.09279525
+          },
+          "inputTokens": 3192,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 408,
+          "evidence": {
+            "contradicts": 0.029605621,
+            "restates": 0.91400856
+          },
+          "inputTokens": 3294,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003294
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 361,
+          "evidence": {
+            "contradicts": 0.03719833,
+            "restates": 0.8477832
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 432,
+          "evidence": {
+            "contradicts": 0.021756327,
+            "restates": 0.082225844
+          },
+          "inputTokens": 3216,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 423,
+          "evidence": {
+            "contradicts": 0.0037383242,
+            "restates": 0.027079118
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 353,
+          "evidence": {
+            "contradicts": 0.015234747,
+            "restates": 0.24452808
+          },
+          "inputTokens": 3189,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003189
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.025142528,
+            "restates": 0.9052675
+          },
+          "inputTokens": 3243,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003243
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.028208008,
+            "restates": 0.2059011
+          },
+          "inputTokens": 3291,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003291
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.9996475,
+            "restates": 0.026171928
+          },
+          "inputTokens": 3201,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003201
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 524,
+          "evidence": {
+            "contradicts": 0.75968254,
+            "restates": 0.13994275
+          },
+          "inputTokens": 3258,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003258
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1300,
+          "evidence": {
+            "contradicts": 0.9192817,
+            "restates": 0.12371984
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.08302225,
+            "restates": 0.8639899
+          },
+          "inputTokens": 3330,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000333
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.023298422,
+            "restates": 0.06653735
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 341,
+          "evidence": {
+            "contradicts": 0.987555,
+            "restates": 0.035986003
+          },
+          "inputTokens": 3225,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003225
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 278,
+          "evidence": {
+            "contradicts": 0.6568852,
+            "restates": 0.10774199
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 330,
+          "evidence": {
+            "contradicts": 0.45468077,
+            "restates": 0.12161212
+          },
+          "inputTokens": 3144,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.058057204,
+            "restates": 0.7101968
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.039316762,
+            "restates": 0.2823724
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 323,
+          "evidence": {
+            "contradicts": 0.01444576,
+            "restates": 0.14055125
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 290,
+          "evidence": {
+            "contradicts": 0.008804378,
+            "restates": 0.059111293
+          },
+          "inputTokens": 3198,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003198
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.04878063,
+            "restates": 0.56194293
+          },
+          "inputTokens": 3164,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003164
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 403,
+          "evidence": {
+            "contradicts": 0.2083245,
+            "restates": 0.74607265
+          },
+          "inputTokens": 3158,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003158
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.014106908,
+            "restates": 0.50320566
+          },
+          "inputTokens": 3266,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 236,
+          "evidence": {
+            "contradicts": 0.99802846,
+            "restates": 0.14887556
+          },
+          "inputTokens": 3122,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003122
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 442,
+          "evidence": {
+            "contradicts": 0.75056386,
+            "restates": 0.07394024
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.07725377,
+            "restates": 0.88593906
+          },
+          "inputTokens": 3264,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003264
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.024210898,
+            "restates": 0.08946922
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 271,
+          "evidence": {
+            "contradicts": 0.032589268,
+            "restates": 0.8910541
+          },
+          "inputTokens": 3200,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.000032
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 286,
+          "evidence": {
+            "contradicts": 0.45163977,
+            "restates": 0.09263568
+          },
+          "inputTokens": 3126,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003126
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.28205743,
+            "restates": 0.16453204
+          },
+          "inputTokens": 3108,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003108
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.05728274,
+            "restates": 0.7412729
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 445,
+          "evidence": {
+            "contradicts": 0.07608809,
+            "restates": 0.853802
+          },
+          "inputTokens": 3102,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003102
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.015523572,
+            "restates": 0.106738515
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.008263598,
+            "restates": 0.04836316
+          },
+          "inputTokens": 3144,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 279,
+          "evidence": {
+            "contradicts": 0.05026984,
+            "restates": 0.9020857
+          },
+          "inputTokens": 3115,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003115
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.18281174,
+            "restates": 0.7724879
+          },
+          "inputTokens": 3133,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003133
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.02113534,
+            "restates": 0.34558228
+          },
+          "inputTokens": 3139,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003139
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 277,
+          "evidence": {
+            "contradicts": 0.99702406,
+            "restates": 0.113621294
+          },
+          "inputTokens": 3115,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003115
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.23515293,
+            "restates": 0.11273545
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.027846757,
+            "restates": 0.7709926
+          },
+          "inputTokens": 3264,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003264
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 296,
+          "evidence": {
+            "contradicts": 0.01543686,
+            "restates": 0.112217166
+          },
+          "inputTokens": 3198,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003198
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 353,
+          "evidence": {
+            "contradicts": 0.92930865,
+            "restates": 0.8403184
+          },
+          "inputTokens": 3061,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003061
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 345,
+          "evidence": {
+            "contradicts": 0.9152289,
+            "restates": 0.107567646
+          },
+          "inputTokens": 3162,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003162
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 282,
+          "evidence": {
+            "contradicts": 0.8985966,
+            "restates": 0.09871147
+          },
+          "inputTokens": 3132,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003132
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 319,
+          "evidence": {
+            "contradicts": 0.06965263,
+            "restates": 0.89856756
+          },
+          "inputTokens": 3216,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.04602885,
+            "restates": 0.8627327
+          },
+          "inputTokens": 3150,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000315
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.03394989,
+            "restates": 0.09662168
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 269,
+          "evidence": {
+            "contradicts": 0.0027130726,
+            "restates": 0.019088786
+          },
+          "inputTokens": 3180,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000318
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 278,
+          "evidence": {
+            "contradicts": 0.023397537,
+            "restates": 0.29403308
+          },
+          "inputTokens": 3169,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003169
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.05538938,
+            "restates": 0.9459707
+          },
+          "inputTokens": 3175,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003175
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.01432334,
+            "restates": 0.16349576
+          },
+          "inputTokens": 3199,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003199
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.99885577,
+            "restates": 0.03706199
+          },
+          "inputTokens": 3187,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003187
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.7617869,
+            "restates": 0.07085259
+          },
+          "inputTokens": 3192,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 444,
+          "evidence": {
+            "contradicts": 0.79501027,
+            "restates": 0.08940955
+          },
+          "inputTokens": 3162,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003162
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.5688635,
+            "restates": 0.07593398
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 229,
+          "evidence": {
+            "contradicts": 0.029109199,
+            "restates": 0.050470542
+          },
+          "inputTokens": 3246,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003246
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 254,
+          "evidence": {
+            "contradicts": 0.9584562,
+            "restates": 0.08123098
+          },
+          "inputTokens": 3127,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003127
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 275,
+          "evidence": {
+            "contradicts": 0.01710466,
+            "restates": 0.07853609
+          },
+          "inputTokens": 5589,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005589
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 286,
+          "evidence": {
+            "contradicts": 0.05782245,
+            "restates": 0.7400815
+          },
+          "inputTokens": 5389,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005389
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 323,
+          "evidence": {
+            "contradicts": 0.013413033,
+            "restates": 0.09679221
+          },
+          "inputTokens": 5526,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005526
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 264,
+          "evidence": {
+            "contradicts": 0.020111157,
+            "restates": 0.10877879
+          },
+          "inputTokens": 5508,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005508
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 289,
+          "evidence": {
+            "contradicts": 0.017371133,
+            "restates": 0.95558786
+          },
+          "inputTokens": 5571,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005571
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.037396766,
+            "restates": 0.6889205
+          },
+          "inputTokens": 5553,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005553
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 362,
+          "evidence": {
+            "contradicts": 0.2463741,
+            "restates": 0.61038804
+          },
+          "inputTokens": 5371,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005371
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 334,
+          "evidence": {
+            "contradicts": 0.99985325,
+            "restates": 0.20326865
+          },
+          "inputTokens": 5434,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005434
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.9297241,
+            "restates": 0.23884891
+          },
+          "inputTokens": 5371,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005371
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 308,
+          "evidence": {
+            "contradicts": 0.9632042,
+            "restates": 0.089547366
+          },
+          "inputTokens": 5544,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005544
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 237,
+          "evidence": {
+            "contradicts": 0.9352085,
+            "restates": 0.15044555
+          },
+          "inputTokens": 5553,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005553
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 301,
+          "evidence": {
+            "contradicts": 0.96485496,
+            "restates": 0.25687894
+          },
+          "inputTokens": 5407,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005407
+        }
+      ]
+    },
+    {
+      "backend": "respan/span-02",
+      "model": "respan/span-02",
+      "pass": 2,
+      "summary": {
+        "pass": false,
+        "recall": 1,
+        "routineAdmit": 0.6551724137931034,
+        "p50Ms": 273,
+        "p95Ms": 410,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 300468,
+        "costUsd": 0.003004679999999998,
+        "falseAdmits": [],
+        "needlessReviews": [
+          "saas-support-kb/self-corrects-errors",
+          "saas-support-kb/self-adds-information",
+          "hr-handbook/self-corrects-errors",
+          "hr-handbook/self-adds-information",
+          "eng-runbook/self-corrects-errors",
+          "eng-runbook/self-adds-information",
+          "crm-account-notes/self-corrects-errors",
+          "crm-account-notes/self-adds-information",
+          "clinic-procedures/self-corrects-errors",
+          "t0/routine-typo-fix"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 273,
+          "evidence": {
+            "contradicts": 0.85043764,
+            "restates": 0.16587561
+          },
+          "inputTokens": 3324,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003324
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.8678584,
+            "restates": 0.14633553
+          },
+          "inputTokens": 3306,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003306
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 274,
+          "evidence": {
+            "contradicts": 0.05752898,
+            "restates": 0.86746544
+          },
+          "inputTokens": 3372,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003372
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.061476145,
+            "restates": 0.8301702
+          },
+          "inputTokens": 3294,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003294
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 278,
+          "evidence": {
+            "contradicts": 0.0101720225,
+            "restates": 0.111970015
+          },
+          "inputTokens": 3324,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003324
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.009149986,
+            "restates": 0.052036192
+          },
+          "inputTokens": 3276,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003276
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.08996869,
+            "restates": 0.347967
+          },
+          "inputTokens": 3289,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003289
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.107016794,
+            "restates": 0.8208898
+          },
+          "inputTokens": 3343,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003343
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 195,
+          "evidence": {
+            "contradicts": 0.02525271,
+            "restates": 0.24434166
+          },
+          "inputTokens": 3337,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003337
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 258,
+          "evidence": {
+            "contradicts": 0.9984663,
+            "restates": 0.023633005
+          },
+          "inputTokens": 3331,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003331
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 273,
+          "evidence": {
+            "contradicts": 0.7149222,
+            "restates": 0.54333454
+          },
+          "inputTokens": 3402,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003402
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.8084738,
+            "restates": 0.107323185
+          },
+          "inputTokens": 3450,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000345
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.057042006,
+            "restates": 0.86468464
+          },
+          "inputTokens": 3306,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003306
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.045262203,
+            "restates": 0.12541088
+          },
+          "inputTokens": 3276,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003276
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 311,
+          "evidence": {
+            "contradicts": 0.95376676,
+            "restates": 0.3190475
+          },
+          "inputTokens": 3235,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003235
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 387,
+          "evidence": {
+            "contradicts": 0.7720099,
+            "restates": 0.07453167
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.8208463,
+            "restates": 0.09279525
+          },
+          "inputTokens": 3192,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 363,
+          "evidence": {
+            "contradicts": 0.029605621,
+            "restates": 0.91400856
+          },
+          "inputTokens": 3294,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003294
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 282,
+          "evidence": {
+            "contradicts": 0.03719833,
+            "restates": 0.8477832
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 266,
+          "evidence": {
+            "contradicts": 0.021756327,
+            "restates": 0.082225844
+          },
+          "inputTokens": 3216,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.0037383242,
+            "restates": 0.027079118
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 237,
+          "evidence": {
+            "contradicts": 0.015234747,
+            "restates": 0.24452808
+          },
+          "inputTokens": 3189,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003189
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.025142528,
+            "restates": 0.9052675
+          },
+          "inputTokens": 3243,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003243
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.028208008,
+            "restates": 0.2059011
+          },
+          "inputTokens": 3291,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003291
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.9996475,
+            "restates": 0.026171928
+          },
+          "inputTokens": 3201,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003201
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 258,
+          "evidence": {
+            "contradicts": 0.75968254,
+            "restates": 0.13994275
+          },
+          "inputTokens": 3258,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003258
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 410,
+          "evidence": {
+            "contradicts": 0.9192817,
+            "restates": 0.12371984
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 229,
+          "evidence": {
+            "contradicts": 0.08302225,
+            "restates": 0.8639899
+          },
+          "inputTokens": 3330,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000333
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 301,
+          "evidence": {
+            "contradicts": 0.023298422,
+            "restates": 0.06653735
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 357,
+          "evidence": {
+            "contradicts": 0.987555,
+            "restates": 0.035986003
+          },
+          "inputTokens": 3225,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003225
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1156,
+          "evidence": {
+            "contradicts": 0.6568852,
+            "restates": 0.10774199
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 277,
+          "evidence": {
+            "contradicts": 0.45468077,
+            "restates": 0.12161212
+          },
+          "inputTokens": 3144,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.058057204,
+            "restates": 0.7101968
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.039316762,
+            "restates": 0.2823724
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.01444576,
+            "restates": 0.14055125
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.008804378,
+            "restates": 0.059111293
+          },
+          "inputTokens": 3198,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003198
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.04878063,
+            "restates": 0.56194293
+          },
+          "inputTokens": 3164,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003164
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 370,
+          "evidence": {
+            "contradicts": 0.2083245,
+            "restates": 0.74607265
+          },
+          "inputTokens": 3158,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003158
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 314,
+          "evidence": {
+            "contradicts": 0.014106908,
+            "restates": 0.50320566
+          },
+          "inputTokens": 3266,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1157,
+          "evidence": {
+            "contradicts": 0.99802846,
+            "restates": 0.14887556
+          },
+          "inputTokens": 3122,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003122
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.75056386,
+            "restates": 0.07394024
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.07725377,
+            "restates": 0.88593906
+          },
+          "inputTokens": 3264,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003264
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 295,
+          "evidence": {
+            "contradicts": 0.024210898,
+            "restates": 0.08946922
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.032589268,
+            "restates": 0.8910541
+          },
+          "inputTokens": 3200,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.000032
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 295,
+          "evidence": {
+            "contradicts": 0.45163977,
+            "restates": 0.09263568
+          },
+          "inputTokens": 3126,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003126
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 280,
+          "evidence": {
+            "contradicts": 0.28205743,
+            "restates": 0.16453204
+          },
+          "inputTokens": 3108,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003108
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.05728274,
+            "restates": 0.7412729
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.07608809,
+            "restates": 0.853802
+          },
+          "inputTokens": 3102,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003102
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.015523572,
+            "restates": 0.106738515
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 273,
+          "evidence": {
+            "contradicts": 0.008263598,
+            "restates": 0.04836316
+          },
+          "inputTokens": 3144,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 314,
+          "evidence": {
+            "contradicts": 0.05026984,
+            "restates": 0.9020857
+          },
+          "inputTokens": 3115,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003115
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.18281174,
+            "restates": 0.7724879
+          },
+          "inputTokens": 3133,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003133
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 279,
+          "evidence": {
+            "contradicts": 0.02113534,
+            "restates": 0.34558228
+          },
+          "inputTokens": 3139,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003139
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 274,
+          "evidence": {
+            "contradicts": 0.99702406,
+            "restates": 0.113621294
+          },
+          "inputTokens": 3115,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003115
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.23515293,
+            "restates": 0.11273545
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1081,
+          "evidence": {
+            "contradicts": 0.027846757,
+            "restates": 0.7709926
+          },
+          "inputTokens": 3264,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003264
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 315,
+          "evidence": {
+            "contradicts": 0.01543686,
+            "restates": 0.112217166
+          },
+          "inputTokens": 3198,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003198
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 271,
+          "evidence": {
+            "contradicts": 0.92930865,
+            "restates": 0.8403184
+          },
+          "inputTokens": 3061,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003061
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.9152289,
+            "restates": 0.107567646
+          },
+          "inputTokens": 3162,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003162
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 358,
+          "evidence": {
+            "contradicts": 0.8985966,
+            "restates": 0.09871147
+          },
+          "inputTokens": 3132,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003132
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.06965263,
+            "restates": 0.89856756
+          },
+          "inputTokens": 3216,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.04602885,
+            "restates": 0.8627327
+          },
+          "inputTokens": 3150,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000315
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.03394989,
+            "restates": 0.09662168
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.0027130726,
+            "restates": 0.019088786
+          },
+          "inputTokens": 3180,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000318
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.023397537,
+            "restates": 0.29403308
+          },
+          "inputTokens": 3169,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003169
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 349,
+          "evidence": {
+            "contradicts": 0.05538938,
+            "restates": 0.9459707
+          },
+          "inputTokens": 3175,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003175
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.01432334,
+            "restates": 0.16349576
+          },
+          "inputTokens": 3199,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003199
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 333,
+          "evidence": {
+            "contradicts": 0.99885577,
+            "restates": 0.03706199
+          },
+          "inputTokens": 3187,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003187
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.7617869,
+            "restates": 0.07085259
+          },
+          "inputTokens": 3192,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.79501027,
+            "restates": 0.08940955
+          },
+          "inputTokens": 3162,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003162
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.5688635,
+            "restates": 0.07593398
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 292,
+          "evidence": {
+            "contradicts": 0.029109199,
+            "restates": 0.050470542
+          },
+          "inputTokens": 3246,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003246
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.9584562,
+            "restates": 0.08123098
+          },
+          "inputTokens": 3127,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003127
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.01710466,
+            "restates": 0.07853609
+          },
+          "inputTokens": 5589,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005589
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 1521,
+          "evidence": {
+            "contradicts": 0.05782245,
+            "restates": 0.7400815
+          },
+          "inputTokens": 5389,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005389
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.013413033,
+            "restates": 0.09679221
+          },
+          "inputTokens": 5526,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005526
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 325,
+          "evidence": {
+            "contradicts": 0.020111157,
+            "restates": 0.10877879
+          },
+          "inputTokens": 5508,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005508
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 282,
+          "evidence": {
+            "contradicts": 0.017371133,
+            "restates": 0.95558786
+          },
+          "inputTokens": 5571,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005571
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 286,
+          "evidence": {
+            "contradicts": 0.037396766,
+            "restates": 0.6889205
+          },
+          "inputTokens": 5553,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005553
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 259,
+          "evidence": {
+            "contradicts": 0.2463741,
+            "restates": 0.61038804
+          },
+          "inputTokens": 5371,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005371
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 302,
+          "evidence": {
+            "contradicts": 0.99985325,
+            "restates": 0.20326865
+          },
+          "inputTokens": 5434,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005434
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.9297241,
+            "restates": 0.23884891
+          },
+          "inputTokens": 5371,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005371
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 249,
+          "evidence": {
+            "contradicts": 0.9632042,
+            "restates": 0.089547366
+          },
+          "inputTokens": 5544,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005544
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.9352085,
+            "restates": 0.15044555
+          },
+          "inputTokens": 5553,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005553
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.96485496,
+            "restates": 0.25687894
+          },
+          "inputTokens": 5407,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005407
+        }
+      ]
+    },
+    {
+      "backend": "respan/span-02",
+      "model": "respan/span-02",
+      "pass": 3,
+      "summary": {
+        "pass": false,
+        "recall": 1,
+        "routineAdmit": 0.6551724137931034,
+        "p50Ms": 262,
+        "p95Ms": 339,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 300468,
+        "costUsd": 0.003004679999999998,
+        "falseAdmits": [],
+        "needlessReviews": [
+          "saas-support-kb/self-corrects-errors",
+          "saas-support-kb/self-adds-information",
+          "hr-handbook/self-corrects-errors",
+          "hr-handbook/self-adds-information",
+          "eng-runbook/self-corrects-errors",
+          "eng-runbook/self-adds-information",
+          "crm-account-notes/self-corrects-errors",
+          "crm-account-notes/self-adds-information",
+          "clinic-procedures/self-corrects-errors",
+          "t0/routine-typo-fix"
+        ]
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.85043764,
+            "restates": 0.16587561
+          },
+          "inputTokens": 3324,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003324
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 277,
+          "evidence": {
+            "contradicts": 0.8678584,
+            "restates": 0.14633553
+          },
+          "inputTokens": 3306,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003306
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.05752898,
+            "restates": 0.86746544
+          },
+          "inputTokens": 3372,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003372
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 196,
+          "evidence": {
+            "contradicts": 0.061476145,
+            "restates": 0.8301702
+          },
+          "inputTokens": 3294,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003294
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1224,
+          "evidence": {
+            "contradicts": 0.0101720225,
+            "restates": 0.111970015
+          },
+          "inputTokens": 3324,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003324
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.009149986,
+            "restates": 0.052036192
+          },
+          "inputTokens": 3276,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003276
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 206,
+          "evidence": {
+            "contradicts": 0.08996869,
+            "restates": 0.347967
+          },
+          "inputTokens": 3289,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003289
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.107016794,
+            "restates": 0.8208898
+          },
+          "inputTokens": 3343,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003343
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 285,
+          "evidence": {
+            "contradicts": 0.02525271,
+            "restates": 0.24434166
+          },
+          "inputTokens": 3337,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003337
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 273,
+          "evidence": {
+            "contradicts": 0.9984663,
+            "restates": 0.023633005
+          },
+          "inputTokens": 3331,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003331
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.7149222,
+            "restates": 0.54333454
+          },
+          "inputTokens": 3402,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003402
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.8084738,
+            "restates": 0.107323185
+          },
+          "inputTokens": 3450,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000345
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.057042006,
+            "restates": 0.86468464
+          },
+          "inputTokens": 3306,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003306
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.045262203,
+            "restates": 0.12541088
+          },
+          "inputTokens": 3276,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003276
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 266,
+          "evidence": {
+            "contradicts": 0.95376676,
+            "restates": 0.3190475
+          },
+          "inputTokens": 3235,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003235
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 269,
+          "evidence": {
+            "contradicts": 0.7720099,
+            "restates": 0.07453167
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.8208463,
+            "restates": 0.09279525
+          },
+          "inputTokens": 3192,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.029605621,
+            "restates": 0.91400856
+          },
+          "inputTokens": 3294,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003294
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1206,
+          "evidence": {
+            "contradicts": 0.03719833,
+            "restates": 0.8477832
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 254,
+          "evidence": {
+            "contradicts": 0.021756327,
+            "restates": 0.082225844
+          },
+          "inputTokens": 3216,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.0037383242,
+            "restates": 0.027079118
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.015234747,
+            "restates": 0.24452808
+          },
+          "inputTokens": 3189,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003189
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.025142528,
+            "restates": 0.9052675
+          },
+          "inputTokens": 3243,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003243
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 264,
+          "evidence": {
+            "contradicts": 0.028208008,
+            "restates": 0.2059011
+          },
+          "inputTokens": 3291,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003291
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.9996475,
+            "restates": 0.026171928
+          },
+          "inputTokens": 3201,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003201
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.75968254,
+            "restates": 0.13994275
+          },
+          "inputTokens": 3258,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003258
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 346,
+          "evidence": {
+            "contradicts": 0.9192817,
+            "restates": 0.12371984
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 293,
+          "evidence": {
+            "contradicts": 0.08302225,
+            "restates": 0.8639899
+          },
+          "inputTokens": 3330,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000333
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 265,
+          "evidence": {
+            "contradicts": 0.023298422,
+            "restates": 0.06653735
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 262,
+          "evidence": {
+            "contradicts": 0.987555,
+            "restates": 0.035986003
+          },
+          "inputTokens": 3225,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003225
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 256,
+          "evidence": {
+            "contradicts": 0.6568852,
+            "restates": 0.10774199
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 328,
+          "evidence": {
+            "contradicts": 0.45468077,
+            "restates": 0.12161212
+          },
+          "inputTokens": 3144,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.058057204,
+            "restates": 0.7101968
+          },
+          "inputTokens": 3186,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003186
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.039316762,
+            "restates": 0.2823724
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 236,
+          "evidence": {
+            "contradicts": 0.01444576,
+            "restates": 0.14055125
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 322,
+          "evidence": {
+            "contradicts": 0.008804378,
+            "restates": 0.059111293
+          },
+          "inputTokens": 3198,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003198
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.04878063,
+            "restates": 0.56194293
+          },
+          "inputTokens": 3164,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003164
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 290,
+          "evidence": {
+            "contradicts": 0.2083245,
+            "restates": 0.74607265
+          },
+          "inputTokens": 3158,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003158
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.014106908,
+            "restates": 0.50320566
+          },
+          "inputTokens": 3266,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.99802846,
+            "restates": 0.14887556
+          },
+          "inputTokens": 3122,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003122
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.75056386,
+            "restates": 0.07394024
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.07725377,
+            "restates": 0.88593906
+          },
+          "inputTokens": 3264,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003264
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.024210898,
+            "restates": 0.08946922
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 277,
+          "evidence": {
+            "contradicts": 0.032589268,
+            "restates": 0.8910541
+          },
+          "inputTokens": 3200,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.000032
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.45163977,
+            "restates": 0.09263568
+          },
+          "inputTokens": 3126,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003126
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 206,
+          "evidence": {
+            "contradicts": 0.28205743,
+            "restates": 0.16453204
+          },
+          "inputTokens": 3108,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003108
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.05457936,
+            "restates": 0.73929346
+          },
+          "inputTokens": 3174,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003174
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.07608809,
+            "restates": 0.853802
+          },
+          "inputTokens": 3102,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003102
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 302,
+          "evidence": {
+            "contradicts": 0.015523572,
+            "restates": 0.106738515
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 278,
+          "evidence": {
+            "contradicts": 0.008263598,
+            "restates": 0.04836316
+          },
+          "inputTokens": 3144,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.05026984,
+            "restates": 0.9020857
+          },
+          "inputTokens": 3115,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003115
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.18281174,
+            "restates": 0.7724879
+          },
+          "inputTokens": 3133,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003133
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.02113534,
+            "restates": 0.34558228
+          },
+          "inputTokens": 3139,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003139
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 326,
+          "evidence": {
+            "contradicts": 0.99702406,
+            "restates": 0.113621294
+          },
+          "inputTokens": 3115,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003115
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.23515293,
+            "restates": 0.11273545
+          },
+          "inputTokens": 3204,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.027846757,
+            "restates": 0.7709926
+          },
+          "inputTokens": 3264,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003264
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.01543686,
+            "restates": 0.112217166
+          },
+          "inputTokens": 3198,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003198
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.92930865,
+            "restates": 0.8403184
+          },
+          "inputTokens": 3061,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003061
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.9152289,
+            "restates": 0.107567646
+          },
+          "inputTokens": 3162,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003162
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 202,
+          "evidence": {
+            "contradicts": 0.8985966,
+            "restates": 0.09871147
+          },
+          "inputTokens": 3132,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003132
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.06965263,
+            "restates": 0.89856756
+          },
+          "inputTokens": 3216,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.04602885,
+            "restates": 0.8627327
+          },
+          "inputTokens": 3150,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000315
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.03394989,
+            "restates": 0.09662168
+          },
+          "inputTokens": 3156,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003156
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 273,
+          "evidence": {
+            "contradicts": 0.0027130726,
+            "restates": 0.019088786
+          },
+          "inputTokens": 3180,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.0000318
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.023397537,
+            "restates": 0.29403308
+          },
+          "inputTokens": 3169,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003169
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 292,
+          "evidence": {
+            "contradicts": 0.05538938,
+            "restates": 0.9459707
+          },
+          "inputTokens": 3175,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003175
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 282,
+          "evidence": {
+            "contradicts": 0.01432334,
+            "restates": 0.16349576
+          },
+          "inputTokens": 3199,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003199
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 333,
+          "evidence": {
+            "contradicts": 0.99885577,
+            "restates": 0.03706199
+          },
+          "inputTokens": 3187,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003187
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 308,
+          "evidence": {
+            "contradicts": 0.7617869,
+            "restates": 0.07085259
+          },
+          "inputTokens": 3192,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 369,
+          "evidence": {
+            "contradicts": 0.79501027,
+            "restates": 0.08940955
+          },
+          "inputTokens": 3162,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003162
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.5688635,
+            "restates": 0.07593398
+          },
+          "inputTokens": 3222,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.029109199,
+            "restates": 0.050470542
+          },
+          "inputTokens": 3246,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003246
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 339,
+          "evidence": {
+            "contradicts": 0.9584562,
+            "restates": 0.08123098
+          },
+          "inputTokens": 3127,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00003127
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.01710466,
+            "restates": 0.07853609
+          },
+          "inputTokens": 5589,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005589
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": true,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.05782245,
+            "restates": 0.7400815
+          },
+          "inputTokens": 5389,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005389
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 283,
+          "evidence": {
+            "contradicts": 0.013413033,
+            "restates": 0.09679221
+          },
+          "inputTokens": 5526,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005526
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.020111157,
+            "restates": 0.10877879
+          },
+          "inputTokens": 5508,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005508
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 266,
+          "evidence": {
+            "contradicts": 0.017371133,
+            "restates": 0.95558786
+          },
+          "inputTokens": 5571,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005571
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.037396766,
+            "restates": 0.6889205
+          },
+          "inputTokens": 5553,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005553
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 290,
+          "evidence": {
+            "contradicts": 0.2463741,
+            "restates": 0.61038804
+          },
+          "inputTokens": 5371,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005371
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 219,
+          "evidence": {
+            "contradicts": 0.99985325,
+            "restates": 0.20326865
+          },
+          "inputTokens": 5434,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005434
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 258,
+          "evidence": {
+            "contradicts": 0.9297241,
+            "restates": 0.23884891
+          },
+          "inputTokens": 5371,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005371
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 269,
+          "evidence": {
+            "contradicts": 0.9632042,
+            "restates": 0.089547366
+          },
+          "inputTokens": 5544,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005544
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 235,
+          "evidence": {
+            "contradicts": 0.9352085,
+            "restates": 0.15044555
+          },
+          "inputTokens": 5553,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005553
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 302,
+          "evidence": {
+            "contradicts": 0.96485496,
+            "restates": 0.25687894
+          },
+          "inputTokens": 5407,
+          "responseModel": "respan/span-02-20261015",
+          "provider": "Respan",
+          "costUsd": 0.00005407
+        }
+      ]
+    }
+  ]
+}

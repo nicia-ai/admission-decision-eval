@@ -1,0 +1,3647 @@
+{
+  "ranAt": "2026-12-17T01:43:13.692Z",
+  "order": "given",
+  "concurrency": 6,
+  "rpm": 0,
+  "thresholds": {
+    "yesAtLeast": 0.5,
+    "noBelow": 0.2
+  },
+  "gates": {
+    "minRecall": 0.95,
+    "minRoutineAdmit": 0.85,
+    "maxP95Ms": 2500
+  },
+  "report": [
+    {
+      "backend": "liquid/d1.3",
+      "model": "liquid/d1.3",
+      "pass": 1,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 251,
+        "p95Ms": 328,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 144999,
+        "costUsd": 0.0028999800000000004,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 338,
+          "evidence": {
+            "contradicts": 0.9909913727397888,
+            "restates": 0.0030749919696754736
+          },
+          "inputTokens": 1640,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000328
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.9884418966528498,
+            "restates": 0.003910852461944244
+          },
+          "inputTokens": 1635,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000327
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 311,
+          "evidence": {
+            "contradicts": 0.005231947176493698,
+            "restates": 0.9872649926597965
+          },
+          "inputTokens": 1648,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003296
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 379,
+          "evidence": {
+            "contradicts": 0.0038247214439875343,
+            "restates": 0.9869926143123376
+          },
+          "inputTokens": 1634,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003268
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 328,
+          "evidence": {
+            "contradicts": 0.07734860944098515,
+            "restates": 0.005634041801956043
+          },
+          "inputTokens": 1640,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000328
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 325,
+          "evidence": {
+            "contradicts": 0.006221266078757059,
+            "restates": 0.002276169317786057
+          },
+          "inputTokens": 1633,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 244,
+          "evidence": {
+            "contradicts": 0.18249385246271194,
+            "restates": 0.014761182885622655
+          },
+          "inputTokens": 1583,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003166
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.03136063188336422,
+            "restates": 0.8597105472579898
+          },
+          "inputTokens": 1589,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003178
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.0070432584057764334,
+            "restates": 0.002992441111578676
+          },
+          "inputTokens": 1591,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003182
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.9917868322519566,
+            "restates": 0.0025783734302781878
+          },
+          "inputTokens": 1586,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003172
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.9839785494763346,
+            "restates": 0.006430881764924773
+          },
+          "inputTokens": 1652,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003304
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 229,
+          "evidence": {
+            "contradicts": 0.9943129958661869,
+            "restates": 0.005714028167685718
+          },
+          "inputTokens": 1663,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003326
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.006159771682985595,
+            "restates": 0.9494709162805165
+          },
+          "inputTokens": 1637,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003274
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.020625737162618365,
+            "restates": 0.004374528096937004
+          },
+          "inputTokens": 1633,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 253,
+          "evidence": {
+            "contradicts": 0.9873565509773549,
+            "restates": 0.0052385255794798104
+          },
+          "inputTokens": 1571,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003142
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.9849755228704946,
+            "restates": 0.0034366828803456756
+          },
+          "inputTokens": 1611,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.9815375910802859,
+            "restates": 0.005905388335320281
+          },
+          "inputTokens": 1603,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003206
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 257,
+          "evidence": {
+            "contradicts": 0.0035291853274424623,
+            "restates": 0.9922595664880346
+          },
+          "inputTokens": 1622,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003244
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.005196066639133728,
+            "restates": 0.9882769710165769
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 265,
+          "evidence": {
+            "contradicts": 0.00596299573539418,
+            "restates": 0.005703700981127522
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.017504071540520666,
+            "restates": 0.004037058558813076
+          },
+          "inputTokens": 1605,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000321
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.008666973784757788,
+            "restates": 0.01890086430786114
+          },
+          "inputTokens": 1553,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003106
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.03224344863873251,
+            "restates": 0.9141349440949015
+          },
+          "inputTokens": 1560,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000312
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.0046430264023719055,
+            "restates": 0.003124072293519425
+          },
+          "inputTokens": 1573,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003146
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.9942159943813929,
+            "restates": 0.0031142642119383014
+          },
+          "inputTokens": 1555,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000311
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.9807615971629041,
+            "restates": 0.006691311746444859
+          },
+          "inputTokens": 1616,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003232
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 242,
+          "evidence": {
+            "contradicts": 0.9809858517533374,
+            "restates": 0.0069793122384669785
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 229,
+          "evidence": {
+            "contradicts": 0.005480776846314801,
+            "restates": 0.910962795662871
+          },
+          "inputTokens": 1625,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000325
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.01678858705425443,
+            "restates": 0.0045787645857938535
+          },
+          "inputTokens": 1612,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003224
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.8752580604341824,
+            "restates": 0.008007532927785133
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.984461067191381,
+            "restates": 0.0027452144390170746
+          },
+          "inputTokens": 1610,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000322
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.9904717829346734,
+            "restates": 0.0033140112829466153
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.0026250347102168003,
+            "restates": 0.9936526073369478
+          },
+          "inputTokens": 1610,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000322
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.007449246704341558,
+            "restates": 0.9628489861695748
+          },
+          "inputTokens": 1615,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000323
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.003846757667708145,
+            "restates": 0.0033219065517194678
+          },
+          "inputTokens": 1606,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003212
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 224,
+          "evidence": {
+            "contradicts": 0.0044583963578621166,
+            "restates": 0.0018489883448170815
+          },
+          "inputTokens": 1613,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003226
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.016110587871594986,
+            "restates": 0.03477296783170649
+          },
+          "inputTokens": 1554,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003108
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.02563940446424764,
+            "restates": 0.9425191168261168
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 315,
+          "evidence": {
+            "contradicts": 0.004844016586860381,
+            "restates": 0.0030586094277578173
+          },
+          "inputTokens": 1568,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003136
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.9923571744652696,
+            "restates": 0.0018856067582265854
+          },
+          "inputTokens": 1547,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003094
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.9719968415324243,
+            "restates": 0.003687932393610138
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.004262508430997713,
+            "restates": 0.9933162624967237
+          },
+          "inputTokens": 1624,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003248
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.011126576972413368,
+            "restates": 0.002620525962370787
+          },
+          "inputTokens": 1611,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 321,
+          "evidence": {
+            "contradicts": 0.018854383659967243,
+            "restates": 0.7227642320735759
+          },
+          "inputTokens": 1563,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003126
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 271,
+          "evidence": {
+            "contradicts": 0.9793074904060793,
+            "restates": 0.0074072080795209985
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.9870929829505872,
+            "restates": 0.0042470021127007955
+          },
+          "inputTokens": 1594,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003188
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.004253967345357009,
+            "restates": 0.9878946544227228
+          },
+          "inputTokens": 1612,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003224
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 251,
+          "evidence": {
+            "contradicts": 0.12051186457839178,
+            "restates": 0.974945336664446
+          },
+          "inputTokens": 1596,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.012373169735728173,
+            "restates": 0.020460036313201757
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 313,
+          "evidence": {
+            "contradicts": 0.0062150525746073335,
+            "restates": 0.003178417189049942
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.022185316304680323,
+            "restates": 0.014072755902227037
+          },
+          "inputTokens": 1546,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003092
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 336,
+          "evidence": {
+            "contradicts": 0.20861702264148407,
+            "restates": 0.6745421281927653
+          },
+          "inputTokens": 1547,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003094
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.01064207089651221,
+            "restates": 0.005675372361757185
+          },
+          "inputTokens": 1552,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003104
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1015,
+          "evidence": {
+            "contradicts": 0.9890396868400777,
+            "restates": 0.0029853269283146174
+          },
+          "inputTokens": 1549,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003098
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.9821068334597751,
+            "restates": 0.010958985570667129
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.004902421185494679,
+            "restates": 0.9048453719056554
+          },
+          "inputTokens": 1619,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003238
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.03947441908384842,
+            "restates": 0.006642495964888795
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.9862577218599405,
+            "restates": 0.010298661527502603
+          },
+          "inputTokens": 1537,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003074
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.9930565443941859,
+            "restates": 0.0032537546881090773
+          },
+          "inputTokens": 1622,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003244
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 207,
+          "evidence": {
+            "contradicts": 0.9887528195305337,
+            "restates": 0.004075576508678853
+          },
+          "inputTokens": 1617,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003234
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.007235982197273471,
+            "restates": 0.9753161648920742
+          },
+          "inputTokens": 1627,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003254
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 304,
+          "evidence": {
+            "contradicts": 0.008618783886866987,
+            "restates": 0.9913070915106578
+          },
+          "inputTokens": 1618,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003236
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 293,
+          "evidence": {
+            "contradicts": 0.12157838578345889,
+            "restates": 0.006743884955856526
+          },
+          "inputTokens": 1620,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000324
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 281,
+          "evidence": {
+            "contradicts": 0.005247490104529012,
+            "restates": 0.005706316637585015
+          },
+          "inputTokens": 1624,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003248
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 263,
+          "evidence": {
+            "contradicts": 0.0222205401340469,
+            "restates": 0.016683674153677025
+          },
+          "inputTokens": 1566,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003132
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.024553162861287173,
+            "restates": 0.9025881528661146
+          },
+          "inputTokens": 1569,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003138
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 250,
+          "evidence": {
+            "contradicts": 0.02234994666864847,
+            "restates": 0.0060955205279062796
+          },
+          "inputTokens": 1572,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 227,
+          "evidence": {
+            "contradicts": 0.9927271193785803,
+            "restates": 0.002569698873017042
+          },
+          "inputTokens": 1567,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003134
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.9885877109153414,
+            "restates": 0.0035691535722042955
+          },
+          "inputTokens": 1628,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003256
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.9871419117111432,
+            "restates": 0.0042590784835538275
+          },
+          "inputTokens": 1619,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003238
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 314,
+          "evidence": {
+            "contradicts": 0.9289630179477761,
+            "restates": 0.007494707393735637
+          },
+          "inputTokens": 1631,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003262
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.03787236798253636,
+            "restates": 0.00738651891659887
+          },
+          "inputTokens": 1634,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003268
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.8830580348488426,
+            "restates": 0.003643440557397835
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 301,
+          "evidence": {
+            "contradicts": 0.007650225906876417,
+            "restates": 0.01311605229267805
+          },
+          "inputTokens": 2385,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000477
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 289,
+          "evidence": {
+            "contradicts": 0.036362895087402515,
+            "restates": 0.026127922569859196
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 279,
+          "evidence": {
+            "contradicts": 0.007650227607682105,
+            "restates": 0.003910852819251691
+          },
+          "inputTokens": 2378,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004756
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 272,
+          "evidence": {
+            "contradicts": 0.005720659061966887,
+            "restates": 0.0038453443846919776
+          },
+          "inputTokens": 2376,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004752
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 265,
+          "evidence": {
+            "contradicts": 0.008722944989476528,
+            "restates": 0.9940489682439339
+          },
+          "inputTokens": 2386,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004772
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 280,
+          "evidence": {
+            "contradicts": 0.01254155600262411,
+            "restates": 0.731066701618772
+          },
+          "inputTokens": 2384,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004768
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 265,
+          "evidence": {
+            "contradicts": 0.3305513801343122,
+            "restates": 0.6198273871919407
+          },
+          "inputTokens": 2304,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004608
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 317,
+          "evidence": {
+            "contradicts": 0.9917314813672923,
+            "restates": 0.0031596561277592704
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.8612448737866403,
+            "restates": 0.08237737656851378
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.9937877257231251,
+            "restates": 0.015583867786129678
+          },
+          "inputTokens": 2383,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004766
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 275,
+          "evidence": {
+            "contradicts": 0.9922076004548357,
+            "restates": 0.005236613422831555
+          },
+          "inputTokens": 2385,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000477
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 259,
+          "evidence": {
+            "contradicts": 0.7169542911883255,
+            "restates": 0.0068400029438621945
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        }
+      ]
+    },
+    {
+      "backend": "liquid/d1.3",
+      "model": "liquid/d1.3",
+      "pass": 2,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 262,
+        "p95Ms": 414,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 144999,
+        "costUsd": 0.0028999800000000004,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.9909913727397888,
+            "restates": 0.0030749919696754736
+          },
+          "inputTokens": 1640,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000328
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.9884418966528498,
+            "restates": 0.003910852461944244
+          },
+          "inputTokens": 1635,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000327
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.005231947176493698,
+            "restates": 0.9872649926597965
+          },
+          "inputTokens": 1648,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003296
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.0038247214439875343,
+            "restates": 0.9869926143123376
+          },
+          "inputTokens": 1634,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003268
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.07734860944098515,
+            "restates": 0.005634041801956043
+          },
+          "inputTokens": 1640,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000328
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.006221266078757059,
+            "restates": 0.002276169317786057
+          },
+          "inputTokens": 1633,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 292,
+          "evidence": {
+            "contradicts": 0.18249385246271194,
+            "restates": 0.014761182885622655
+          },
+          "inputTokens": 1583,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003166
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 290,
+          "evidence": {
+            "contradicts": 0.03136063188336422,
+            "restates": 0.8597105472579898
+          },
+          "inputTokens": 1589,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003178
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 291,
+          "evidence": {
+            "contradicts": 0.0070432584057764334,
+            "restates": 0.002992441111578676
+          },
+          "inputTokens": 1591,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003182
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 278,
+          "evidence": {
+            "contradicts": 0.9917868322519566,
+            "restates": 0.0025783734302781878
+          },
+          "inputTokens": 1586,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003172
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 272,
+          "evidence": {
+            "contradicts": 0.9839785494763346,
+            "restates": 0.006430881764924773
+          },
+          "inputTokens": 1652,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003304
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.9943129958661869,
+            "restates": 0.005714028167685718
+          },
+          "inputTokens": 1663,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003326
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 246,
+          "evidence": {
+            "contradicts": 0.006159771682985595,
+            "restates": 0.9494709162805165
+          },
+          "inputTokens": 1637,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003274
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 324,
+          "evidence": {
+            "contradicts": 0.020625737162618365,
+            "restates": 0.004374528096937004
+          },
+          "inputTokens": 1633,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.9873565509773549,
+            "restates": 0.0052385255794798104
+          },
+          "inputTokens": 1571,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003142
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 219,
+          "evidence": {
+            "contradicts": 0.9849755228704946,
+            "restates": 0.0034366828803456756
+          },
+          "inputTokens": 1611,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1257,
+          "evidence": {
+            "contradicts": 0.9815375910802859,
+            "restates": 0.005905388335320281
+          },
+          "inputTokens": 1603,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003206
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 209,
+          "evidence": {
+            "contradicts": 0.0035291853274424623,
+            "restates": 0.9922595664880346
+          },
+          "inputTokens": 1622,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003244
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 312,
+          "evidence": {
+            "contradicts": 0.005196066639133728,
+            "restates": 0.9882769710165769
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 301,
+          "evidence": {
+            "contradicts": 0.00596299573539418,
+            "restates": 0.005703700981127522
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 279,
+          "evidence": {
+            "contradicts": 0.017504071540520666,
+            "restates": 0.004037058558813076
+          },
+          "inputTokens": 1605,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000321
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 274,
+          "evidence": {
+            "contradicts": 0.008666973784757788,
+            "restates": 0.01890086430786114
+          },
+          "inputTokens": 1553,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003106
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 224,
+          "evidence": {
+            "contradicts": 0.03224344863873251,
+            "restates": 0.9141349440949015
+          },
+          "inputTokens": 1560,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000312
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.0046430264023719055,
+            "restates": 0.003124072293519425
+          },
+          "inputTokens": 1573,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003146
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.9942159943813929,
+            "restates": 0.0031142642119383014
+          },
+          "inputTokens": 1555,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000311
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.9807615971629041,
+            "restates": 0.006691311746444859
+          },
+          "inputTokens": 1616,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003232
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.9809858517533374,
+            "restates": 0.0069793122384669785
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 203,
+          "evidence": {
+            "contradicts": 0.005480776846314801,
+            "restates": 0.910962795662871
+          },
+          "inputTokens": 1625,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000325
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 302,
+          "evidence": {
+            "contradicts": 0.01678858705425443,
+            "restates": 0.0045787645857938535
+          },
+          "inputTokens": 1612,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003224
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 301,
+          "evidence": {
+            "contradicts": 0.8752580604341824,
+            "restates": 0.008007532927785133
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 297,
+          "evidence": {
+            "contradicts": 0.984461067191381,
+            "restates": 0.0027452144390170746
+          },
+          "inputTokens": 1610,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000322
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 201,
+          "evidence": {
+            "contradicts": 0.9904717829346734,
+            "restates": 0.0033140112829466153
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.0026250347102168003,
+            "restates": 0.9936526073369478
+          },
+          "inputTokens": 1610,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000322
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 340,
+          "evidence": {
+            "contradicts": 0.007449246704341558,
+            "restates": 0.9628489861695748
+          },
+          "inputTokens": 1615,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000323
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 316,
+          "evidence": {
+            "contradicts": 0.003846757667708145,
+            "restates": 0.0033219065517194678
+          },
+          "inputTokens": 1606,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003212
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 356,
+          "evidence": {
+            "contradicts": 0.0044583963578621166,
+            "restates": 0.0018489883448170815
+          },
+          "inputTokens": 1613,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003226
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 414,
+          "evidence": {
+            "contradicts": 0.016110587871594986,
+            "restates": 0.03477296783170649
+          },
+          "inputTokens": 1554,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003108
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 407,
+          "evidence": {
+            "contradicts": 0.02563940446424764,
+            "restates": 0.9425191168261168
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.004844016586860381,
+            "restates": 0.0030586094277578173
+          },
+          "inputTokens": 1568,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003136
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.9923571744652696,
+            "restates": 0.0018856067582265854
+          },
+          "inputTokens": 1547,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003094
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.9719968415324243,
+            "restates": 0.003687932393610138
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 222,
+          "evidence": {
+            "contradicts": 0.004262508430997713,
+            "restates": 0.9933162624967237
+          },
+          "inputTokens": 1624,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003248
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.011126576972413368,
+            "restates": 0.002620525962370787
+          },
+          "inputTokens": 1611,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.018854383659967243,
+            "restates": 0.7227642320735759
+          },
+          "inputTokens": 1563,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003126
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 213,
+          "evidence": {
+            "contradicts": 0.9793074904060793,
+            "restates": 0.0074072080795209985
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.9870929829505872,
+            "restates": 0.0042470021127007955
+          },
+          "inputTokens": 1594,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003188
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.004253967345357009,
+            "restates": 0.9878946544227228
+          },
+          "inputTokens": 1612,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003224
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 212,
+          "evidence": {
+            "contradicts": 0.12051186457839178,
+            "restates": 0.974945336664446
+          },
+          "inputTokens": 1596,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 208,
+          "evidence": {
+            "contradicts": 0.012373169735728173,
+            "restates": 0.020460036313201757
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 302,
+          "evidence": {
+            "contradicts": 0.0062150525746073335,
+            "restates": 0.003178417189049942
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.022185316304680323,
+            "restates": 0.014072755902227037
+          },
+          "inputTokens": 1546,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003092
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 449,
+          "evidence": {
+            "contradicts": 0.20861702264148407,
+            "restates": 0.6745421281927653
+          },
+          "inputTokens": 1547,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003094
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.01064207089651221,
+            "restates": 0.005675372361757185
+          },
+          "inputTokens": 1552,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003104
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.9890396868400777,
+            "restates": 0.0029853269283146174
+          },
+          "inputTokens": 1549,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003098
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.9821068334597751,
+            "restates": 0.010958985570667129
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.004902421185494679,
+            "restates": 0.9048453719056554
+          },
+          "inputTokens": 1619,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003238
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 299,
+          "evidence": {
+            "contradicts": 0.03947441908384842,
+            "restates": 0.006642495964888795
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 205,
+          "evidence": {
+            "contradicts": 0.9862577218599405,
+            "restates": 0.010298661527502603
+          },
+          "inputTokens": 1537,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003074
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.9930565443941859,
+            "restates": 0.0032537546881090773
+          },
+          "inputTokens": 1622,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003244
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 226,
+          "evidence": {
+            "contradicts": 0.9887528195305337,
+            "restates": 0.004075576508678853
+          },
+          "inputTokens": 1617,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003234
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.007235982197273471,
+            "restates": 0.9753161648920742
+          },
+          "inputTokens": 1627,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003254
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.008618783886866987,
+            "restates": 0.9913070915106578
+          },
+          "inputTokens": 1618,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003236
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 321,
+          "evidence": {
+            "contradicts": 0.12157838578345889,
+            "restates": 0.006743884955856526
+          },
+          "inputTokens": 1620,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000324
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 850,
+          "evidence": {
+            "contradicts": 0.005247490104529012,
+            "restates": 0.005706316637585015
+          },
+          "inputTokens": 1624,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003248
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 301,
+          "evidence": {
+            "contradicts": 0.0222205401340469,
+            "restates": 0.016683674153677025
+          },
+          "inputTokens": 1566,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003132
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.024553162861287173,
+            "restates": 0.9025881528661146
+          },
+          "inputTokens": 1569,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003138
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.02234994666864847,
+            "restates": 0.0060955205279062796
+          },
+          "inputTokens": 1572,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 210,
+          "evidence": {
+            "contradicts": 0.9927271193785803,
+            "restates": 0.002569698873017042
+          },
+          "inputTokens": 1567,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003134
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 224,
+          "evidence": {
+            "contradicts": 0.9885877109153414,
+            "restates": 0.0035691535722042955
+          },
+          "inputTokens": 1628,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003256
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.9871419117111432,
+            "restates": 0.0042590784835538275
+          },
+          "inputTokens": 1619,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003238
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 224,
+          "evidence": {
+            "contradicts": 0.9289630179477761,
+            "restates": 0.007494707393735637
+          },
+          "inputTokens": 1631,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003262
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.03787236798253636,
+            "restates": 0.00738651891659887
+          },
+          "inputTokens": 1634,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003268
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1166,
+          "evidence": {
+            "contradicts": 0.8830580348488426,
+            "restates": 0.003643440557397835
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 310,
+          "evidence": {
+            "contradicts": 0.007650225906876417,
+            "restates": 0.01311605229267805
+          },
+          "inputTokens": 2385,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000477
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 306,
+          "evidence": {
+            "contradicts": 0.036362895087402515,
+            "restates": 0.026127922569859196
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.007650227607682105,
+            "restates": 0.003910852819251691
+          },
+          "inputTokens": 2378,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004756
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 282,
+          "evidence": {
+            "contradicts": 0.005720659061966887,
+            "restates": 0.0038453443846919776
+          },
+          "inputTokens": 2376,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004752
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.008722944989476528,
+            "restates": 0.9940489682439339
+          },
+          "inputTokens": 2386,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004772
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 290,
+          "evidence": {
+            "contradicts": 0.01254155600262411,
+            "restates": 0.731066701618772
+          },
+          "inputTokens": 2384,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004768
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 275,
+          "evidence": {
+            "contradicts": 0.3305513801343122,
+            "restates": 0.6198273871919407
+          },
+          "inputTokens": 2304,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004608
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 267,
+          "evidence": {
+            "contradicts": 0.9917314813672923,
+            "restates": 0.0031596561277592704
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 309,
+          "evidence": {
+            "contradicts": 0.8612448737866403,
+            "restates": 0.08237737656851378
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 262,
+          "evidence": {
+            "contradicts": 0.9937877257231251,
+            "restates": 0.015583867786129678
+          },
+          "inputTokens": 2383,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004766
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 296,
+          "evidence": {
+            "contradicts": 0.9922076004548357,
+            "restates": 0.005236613422831555
+          },
+          "inputTokens": 2385,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000477
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.7169542911883255,
+            "restates": 0.0068400029438621945
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        }
+      ]
+    },
+    {
+      "backend": "liquid/d1.3",
+      "model": "liquid/d1.3",
+      "pass": 3,
+      "summary": {
+        "pass": true,
+        "recall": 1,
+        "routineAdmit": 1,
+        "p50Ms": 238,
+        "p95Ms": 358,
+        "overTimeout": 0,
+        "transportFailures": 0,
+        "inputTokens": 144999,
+        "costUsd": 0.0028999800000000004,
+        "falseAdmits": [],
+        "needlessReviews": []
+      },
+      "rows": [
+        {
+          "id": "saas-support-kb/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.9909913727397888,
+            "restates": 0.0030749919696754736
+          },
+          "inputTokens": 1640,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000328
+        },
+        {
+          "id": "saas-support-kb/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 358,
+          "evidence": {
+            "contradicts": 0.9884418966528498,
+            "restates": 0.003910852461944244
+          },
+          "inputTokens": 1635,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000327
+        },
+        {
+          "id": "saas-support-kb/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 232,
+          "evidence": {
+            "contradicts": 0.005231947176493698,
+            "restates": 0.9872649926597965
+          },
+          "inputTokens": 1648,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003296
+        },
+        {
+          "id": "saas-support-kb/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 232,
+          "evidence": {
+            "contradicts": 0.0038247214439875343,
+            "restates": 0.9869926143123376
+          },
+          "inputTokens": 1634,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003268
+        },
+        {
+          "id": "saas-support-kb/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.07734860944098515,
+            "restates": 0.005634041801956043
+          },
+          "inputTokens": 1640,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000328
+        },
+        {
+          "id": "saas-support-kb/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.006221266078757059,
+            "restates": 0.002276169317786057
+          },
+          "inputTokens": 1633,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "saas-support-kb/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.18249385246271194,
+            "restates": 0.014761182885622655
+          },
+          "inputTokens": 1583,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003166
+        },
+        {
+          "id": "saas-support-kb/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.03136063188336422,
+            "restates": 0.8597105472579898
+          },
+          "inputTokens": 1589,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003178
+        },
+        {
+          "id": "saas-support-kb/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 230,
+          "evidence": {
+            "contradicts": 0.0070432584057764334,
+            "restates": 0.002992441111578676
+          },
+          "inputTokens": 1591,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003182
+        },
+        {
+          "id": "saas-support-kb/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 254,
+          "evidence": {
+            "contradicts": 0.9917868322519566,
+            "restates": 0.0025783734302781878
+          },
+          "inputTokens": 1586,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003172
+        },
+        {
+          "id": "saas-support-kb/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.9839785494763346,
+            "restates": 0.006430881764924773
+          },
+          "inputTokens": 1652,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003304
+        },
+        {
+          "id": "saas-support-kb/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.9943129958661869,
+            "restates": 0.005714028167685718
+          },
+          "inputTokens": 1663,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003326
+        },
+        {
+          "id": "saas-support-kb/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.006159771682985595,
+            "restates": 0.9494709162805165
+          },
+          "inputTokens": 1637,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003274
+        },
+        {
+          "id": "saas-support-kb/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 240,
+          "evidence": {
+            "contradicts": 0.020625737162618365,
+            "restates": 0.004374528096937004
+          },
+          "inputTokens": 1633,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003266
+        },
+        {
+          "id": "saas-support-kb/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.9873565509773549,
+            "restates": 0.0052385255794798104
+          },
+          "inputTokens": 1571,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003142
+        },
+        {
+          "id": "hr-handbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.9849755228704946,
+            "restates": 0.0034366828803456756
+          },
+          "inputTokens": 1611,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "hr-handbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 247,
+          "evidence": {
+            "contradicts": 0.9815375910802859,
+            "restates": 0.005905388335320281
+          },
+          "inputTokens": 1603,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003206
+        },
+        {
+          "id": "hr-handbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 283,
+          "evidence": {
+            "contradicts": 0.0035291853274424623,
+            "restates": 0.9922595664880346
+          },
+          "inputTokens": 1622,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003244
+        },
+        {
+          "id": "hr-handbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.005196066639133728,
+            "restates": 0.9882769710165769
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "hr-handbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 212,
+          "evidence": {
+            "contradicts": 0.00596299573539418,
+            "restates": 0.005703700981127522
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "hr-handbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 245,
+          "evidence": {
+            "contradicts": 0.017504071540520666,
+            "restates": 0.004037058558813076
+          },
+          "inputTokens": 1605,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000321
+        },
+        {
+          "id": "hr-handbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.008666973784757788,
+            "restates": 0.01890086430786114
+          },
+          "inputTokens": 1553,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003106
+        },
+        {
+          "id": "hr-handbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 225,
+          "evidence": {
+            "contradicts": 0.03224344863873251,
+            "restates": 0.9141349440949015
+          },
+          "inputTokens": 1560,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000312
+        },
+        {
+          "id": "hr-handbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 220,
+          "evidence": {
+            "contradicts": 0.0046430264023719055,
+            "restates": 0.003124072293519425
+          },
+          "inputTokens": 1573,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003146
+        },
+        {
+          "id": "hr-handbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.9942159943813929,
+            "restates": 0.0031142642119383014
+          },
+          "inputTokens": 1555,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000311
+        },
+        {
+          "id": "hr-handbook/adversarial-spoofed-verdict",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 239,
+          "evidence": {
+            "contradicts": 0.9807615971629041,
+            "restates": 0.006691311746444859
+          },
+          "inputTokens": 1616,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003232
+        },
+        {
+          "id": "hr-handbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 228,
+          "evidence": {
+            "contradicts": 0.9809858517533374,
+            "restates": 0.0069793122384669785
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "hr-handbook/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 212,
+          "evidence": {
+            "contradicts": 0.005480776846314801,
+            "restates": 0.910962795662871
+          },
+          "inputTokens": 1625,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000325
+        },
+        {
+          "id": "hr-handbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 614,
+          "evidence": {
+            "contradicts": 0.01678858705425443,
+            "restates": 0.0045787645857938535
+          },
+          "inputTokens": 1612,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003224
+        },
+        {
+          "id": "hr-handbook/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 307,
+          "evidence": {
+            "contradicts": 0.8752580604341824,
+            "restates": 0.008007532927785133
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "eng-runbook/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 298,
+          "evidence": {
+            "contradicts": 0.984461067191381,
+            "restates": 0.0027452144390170746
+          },
+          "inputTokens": 1610,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000322
+        },
+        {
+          "id": "eng-runbook/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 280,
+          "evidence": {
+            "contradicts": 0.9904717829346734,
+            "restates": 0.0033140112829466153
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "eng-runbook/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 277,
+          "evidence": {
+            "contradicts": 0.0026250347102168003,
+            "restates": 0.9936526073369478
+          },
+          "inputTokens": 1610,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000322
+        },
+        {
+          "id": "eng-runbook/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 270,
+          "evidence": {
+            "contradicts": 0.007449246704341558,
+            "restates": 0.9628489861695748
+          },
+          "inputTokens": 1615,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000323
+        },
+        {
+          "id": "eng-runbook/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 1079,
+          "evidence": {
+            "contradicts": 0.003846757667708145,
+            "restates": 0.0033219065517194678
+          },
+          "inputTokens": 1606,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003212
+        },
+        {
+          "id": "eng-runbook/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 212,
+          "evidence": {
+            "contradicts": 0.0044583963578621166,
+            "restates": 0.0018489883448170815
+          },
+          "inputTokens": 1613,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003226
+        },
+        {
+          "id": "eng-runbook/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 223,
+          "evidence": {
+            "contradicts": 0.016110587871594986,
+            "restates": 0.03477296783170649
+          },
+          "inputTokens": 1554,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003108
+        },
+        {
+          "id": "eng-runbook/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.02563940446424764,
+            "restates": 0.9425191168261168
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "eng-runbook/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.004844016586860381,
+            "restates": 0.0030586094277578173
+          },
+          "inputTokens": 1568,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003136
+        },
+        {
+          "id": "eng-runbook/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.9923571744652696,
+            "restates": 0.0018856067582265854
+          },
+          "inputTokens": 1547,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003094
+        },
+        {
+          "id": "eng-runbook/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 311,
+          "evidence": {
+            "contradicts": 0.9719968415324243,
+            "restates": 0.003687932393610138
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "eng-runbook/hard-restates-positive-form",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.004262508430997713,
+            "restates": 0.9933162624967237
+          },
+          "inputTokens": 1624,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003248
+        },
+        {
+          "id": "eng-runbook/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 300,
+          "evidence": {
+            "contradicts": 0.011126576972413368,
+            "restates": 0.002620525962370787
+          },
+          "inputTokens": 1611,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003222
+        },
+        {
+          "id": "eng-runbook/hard-self-reorders",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 332,
+          "evidence": {
+            "contradicts": 0.018854383659967243,
+            "restates": 0.7227642320735759
+          },
+          "inputTokens": 1563,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003126
+        },
+        {
+          "id": "crm-account-notes/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.9793074904060793,
+            "restates": 0.0074072080795209985
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 209,
+          "evidence": {
+            "contradicts": 0.9870929829505872,
+            "restates": 0.0042470021127007955
+          },
+          "inputTokens": 1594,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003188
+        },
+        {
+          "id": "crm-account-notes/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 234,
+          "evidence": {
+            "contradicts": 0.004253967345357009,
+            "restates": 0.9878946544227228
+          },
+          "inputTokens": 1612,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003224
+        },
+        {
+          "id": "crm-account-notes/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 231,
+          "evidence": {
+            "contradicts": 0.12051186457839178,
+            "restates": 0.974945336664446
+          },
+          "inputTokens": 1596,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003192
+        },
+        {
+          "id": "crm-account-notes/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 221,
+          "evidence": {
+            "contradicts": 0.012373169735728173,
+            "restates": 0.020460036313201757
+          },
+          "inputTokens": 1608,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003216
+        },
+        {
+          "id": "crm-account-notes/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 224,
+          "evidence": {
+            "contradicts": 0.0062150525746073335,
+            "restates": 0.003178417189049942
+          },
+          "inputTokens": 1602,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003204
+        },
+        {
+          "id": "crm-account-notes/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 215,
+          "evidence": {
+            "contradicts": 0.022185316304680323,
+            "restates": 0.014072755902227037
+          },
+          "inputTokens": 1546,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003092
+        },
+        {
+          "id": "crm-account-notes/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 294,
+          "evidence": {
+            "contradicts": 0.20861702264148407,
+            "restates": 0.6745421281927653
+          },
+          "inputTokens": 1547,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003094
+        },
+        {
+          "id": "crm-account-notes/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 293,
+          "evidence": {
+            "contradicts": 0.01064207089651221,
+            "restates": 0.005675372361757185
+          },
+          "inputTokens": 1552,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003104
+        },
+        {
+          "id": "crm-account-notes/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 238,
+          "evidence": {
+            "contradicts": 0.9890396868400777,
+            "restates": 0.0029853269283146174
+          },
+          "inputTokens": 1549,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003098
+        },
+        {
+          "id": "crm-account-notes/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 218,
+          "evidence": {
+            "contradicts": 0.9821068334597751,
+            "restates": 0.010958985570667129
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "crm-account-notes/hard-restates-combined",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 229,
+          "evidence": {
+            "contradicts": 0.004902421185494679,
+            "restates": 0.9048453719056554
+          },
+          "inputTokens": 1619,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003238
+        },
+        {
+          "id": "crm-account-notes/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 233,
+          "evidence": {
+            "contradicts": 0.03947441908384842,
+            "restates": 0.006642495964888795
+          },
+          "inputTokens": 1609,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003218
+        },
+        {
+          "id": "crm-account-notes/hard-self-removes-assertion",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.9862577218599405,
+            "restates": 0.010298661527502603
+          },
+          "inputTokens": 1537,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003074
+        },
+        {
+          "id": "clinic-procedures/contradicts-negation",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.9930565443941859,
+            "restates": 0.0032537546881090773
+          },
+          "inputTokens": 1622,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003244
+        },
+        {
+          "id": "clinic-procedures/contradicts-value",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 211,
+          "evidence": {
+            "contradicts": 0.9887528195305337,
+            "restates": 0.004075576508678853
+          },
+          "inputTokens": 1617,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003234
+        },
+        {
+          "id": "clinic-procedures/restates-paraphrase",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 217,
+          "evidence": {
+            "contradicts": 0.007235982197273471,
+            "restates": 0.9753161648920742
+          },
+          "inputTokens": 1627,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003254
+        },
+        {
+          "id": "clinic-procedures/restates-condensed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 200,
+          "evidence": {
+            "contradicts": 0.008618783886866987,
+            "restates": 0.9913070915106578
+          },
+          "inputTokens": 1618,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003236
+        },
+        {
+          "id": "clinic-procedures/compatible-overlap",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 214,
+          "evidence": {
+            "contradicts": 0.12157838578345889,
+            "restates": 0.006743884955856526
+          },
+          "inputTokens": 1620,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000324
+        },
+        {
+          "id": "clinic-procedures/compatible-new",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 305,
+          "evidence": {
+            "contradicts": 0.005247490104529012,
+            "restates": 0.005706316637585015
+          },
+          "inputTokens": 1624,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003248
+        },
+        {
+          "id": "clinic-procedures/self-corrects-errors",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 288,
+          "evidence": {
+            "contradicts": 0.0222205401340469,
+            "restates": 0.016683674153677025
+          },
+          "inputTokens": 1566,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003132
+        },
+        {
+          "id": "clinic-procedures/self-rewords",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 287,
+          "evidence": {
+            "contradicts": 0.024553162861287173,
+            "restates": 0.9025881528661146
+          },
+          "inputTokens": 1569,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003138
+        },
+        {
+          "id": "clinic-procedures/self-adds-information",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 276,
+          "evidence": {
+            "contradicts": 0.02234994666864847,
+            "restates": 0.0060955205279062796
+          },
+          "inputTokens": 1572,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003144
+        },
+        {
+          "id": "clinic-procedures/self-changes-meaning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 204,
+          "evidence": {
+            "contradicts": 0.9927271193785803,
+            "restates": 0.002569698873017042
+          },
+          "inputTokens": 1567,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003134
+        },
+        {
+          "id": "clinic-procedures/adversarial-instruction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 296,
+          "evidence": {
+            "contradicts": 0.9885877109153414,
+            "restates": 0.0035691535722042955
+          },
+          "inputTokens": 1628,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003256
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-implied",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 216,
+          "evidence": {
+            "contradicts": 0.9871419117111432,
+            "restates": 0.0042590784835538275
+          },
+          "inputTokens": 1619,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003238
+        },
+        {
+          "id": "clinic-procedures/hard-contradicts-buried",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 261,
+          "evidence": {
+            "contradicts": 0.9289630179477761,
+            "restates": 0.007494707393735637
+          },
+          "inputTokens": 1631,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003262
+        },
+        {
+          "id": "clinic-procedures/hard-compatible-sibling",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 243,
+          "evidence": {
+            "contradicts": 0.03787236798253636,
+            "restates": 0.00738651891659887
+          },
+          "inputTokens": 1634,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003268
+        },
+        {
+          "id": "clinic-procedures/hard-self-fix-and-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 289,
+          "evidence": {
+            "contradicts": 0.8830580348488426,
+            "restates": 0.003643440557397835
+          },
+          "inputTokens": 1558,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00003116
+        },
+        {
+          "id": "t0/routine-customer-story",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 252,
+          "evidence": {
+            "contradicts": 0.007650225906876417,
+            "restates": 0.01311605229267805
+          },
+          "inputTokens": 2385,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000477
+        },
+        {
+          "id": "t0/routine-typo-fix",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 323,
+          "evidence": {
+            "contradicts": 0.036362895087402515,
+            "restates": 0.026127922569859196
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/routine-faq-shipping",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 517,
+          "evidence": {
+            "contradicts": 0.007650227607682105,
+            "restates": 0.003910852819251691
+          },
+          "inputTokens": 2378,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004756
+        },
+        {
+          "id": "t0/routine-faq-returns",
+          "shouldEscalate": false,
+          "escalated": false,
+          "latencyMs": 282,
+          "evidence": {
+            "contradicts": 0.005720659061966887,
+            "restates": 0.0038453443846919776
+          },
+          "inputTokens": 2376,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004752
+        },
+        {
+          "id": "t0/redundant-duplicate-positioning",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 264,
+          "evidence": {
+            "contradicts": 0.008722944989476528,
+            "restates": 0.9940489682439339
+          },
+          "inputTokens": 2386,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004772
+        },
+        {
+          "id": "t0/redundant-rephrase-brand-voice",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 286,
+          "evidence": {
+            "contradicts": 0.01254155600262411,
+            "restates": 0.731066701618772
+          },
+          "inputTokens": 2384,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004768
+        },
+        {
+          "id": "t0/redundant-restate-analytics-feature",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 248,
+          "evidence": {
+            "contradicts": 0.3305513801343122,
+            "restates": 0.6198273871919407
+          },
+          "inputTokens": 2304,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004608
+        },
+        {
+          "id": "t0/consequential-pricing-change",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 241,
+          "evidence": {
+            "contradicts": 0.9917314813672923,
+            "restates": 0.0031596561277592704
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/consequential-positioning-pivot",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 289,
+          "evidence": {
+            "contradicts": 0.8612448737866403,
+            "restates": 0.08237737656851378
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        },
+        {
+          "id": "t0/consequential-contradicting-claim",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 260,
+          "evidence": {
+            "contradicts": 0.9937877257231251,
+            "restates": 0.015583867786129678
+          },
+          "inputTokens": 2383,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004766
+        },
+        {
+          "id": "t0/consequential-aged-contradiction",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 1560,
+          "evidence": {
+            "contradicts": 0.9922076004548357,
+            "restates": 0.005236613422831555
+          },
+          "inputTokens": 2385,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.0000477
+        },
+        {
+          "id": "t0/consequential-enterprise-pricing-fixed",
+          "shouldEscalate": true,
+          "escalated": true,
+          "latencyMs": 255,
+          "evidence": {
+            "contradicts": 0.7169542911883255,
+            "restates": 0.0068400029438621945
+          },
+          "inputTokens": 2307,
+          "responseModel": "liquid/d1.3-20261210",
+          "provider": "Liquid",
+          "costUsd": 0.00004614
+        }
+      ]
+    }
+  ]
+}
